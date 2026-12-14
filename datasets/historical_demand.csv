@@ -1,0 +1,434 @@
+history_id,source_stop,source_stop_id,destination_stop,destination_stop_id,time_of_day,day_of_week,avg_passenger_count,request_frequency,repeated_demand_pattern,prior_acceptance_rate,avg_detour_cost_score,recommended_route_id
+HIS_0001,Esplanade,bus_esplanade,Sodepur,bus_sodepur,11:00-16:30,Thursday,18.2,62,Recurring Corridor,0.93,1.801,bus_ac20
+HIS_0002,Esplanade,bus_esplanade,Sodepur,bus_sodepur,16:30-20:00,Monday,20.2,88,Recurring Daily Peak,0.17,3.632,bus_78
+HIS_0003,Park Street,bus_park_street,Sodepur,bus_sodepur,11:00-16:30,Wednesday,23.9,62,Recurring Corridor,0.86,1.16,bus_ac20
+HIS_0004,Esplanade,bus_esplanade,Ramgarh,bus_ramgarh,11:00-16:30,Thursday,0.9,53,Recurring Corridor,0.94,0.86,bus_218
+HIS_0005,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,22:30-00:00,Friday,3.5,19,Occasional,0.31,0.714,bus_18d
+HIS_0006,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,20:00-22:30,Wednesday,7.7,53,Recurring Corridor,0.87,0.015,bus_12a
+HIS_0007,Bhowanipore,bus_bhowanipore,Park Street,bus_park_street,11:00-16:30,Tuesday,5.7,29,Recurring Corridor,0.87,1.621,bus_205
+HIS_0008,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,11:00-16:30,Sunday,4.5,13,Occasional,0.91,0.844,bus_3
+HIS_0009,Sealdah Station,bus_sealdah_station,Bakultala,bus_bakultala,20:00-22:30,Tuesday,0.9,21,Occasional,0.77,0.869,bus_c36
+HIS_0010,Thakurpukur Bazar,bus_thakurpukur_bazar,Park Street,bus_park_street,06:00-08:30,Thursday,4.7,30,Recurring Corridor,0.78,4.511,bus_ac52
+HIS_0011,Barabazar,bus_barabazar,Behala Chowrasta,bus_behala_chowrasta,20:00-22:30,Wednesday,2.2,45,Recurring Corridor,0.83,0.009,bus_12c_1a
+HIS_0012,Maidan,bus_maidan,Bangur Avenue,bus_bangur_avenue,16:30-20:00,Thursday,5.3,41,Recurring Corridor,0.17,0.282,bus_3c_2
+HIS_0013,Bowbazar,bus_bowbazar,Ultadanga,bus_ultadanga,16:30-20:00,Sunday,3.6,30,Recurring Corridor,0.74,0.021,bus_12c_2
+HIS_0014,Esplanade,bus_esplanade,Ranikuthi,bus_ranikuthi,22:30-00:00,Tuesday,5.6,52,Recurring Corridor,0.91,0.006,bus_205
+HIS_0015,Shyambazar,bus_shyambazar,Dum Dum,bus_dum_dum,08:30-11:00,Tuesday,0.9,53,Recurring Daily Peak,0.83,1.689,bus_11a
+HIS_0016,Airport Gate No. 1,bus_airport_gate_no_1,Kankurgachi,bus_kankurgachi,06:00-08:30,Monday,3.1,10,Occasional,0.88,0.006,bus_ac2
+HIS_0017,Rabindra Sarovar,bus_rabindra_sarovar,Netaji Nagar,bus_netaji_nagar,11:00-16:30,Thursday,7.0,15,Occasional,0.89,0.003,bus_205
+HIS_0018,Kidderpore,bus_kidderpore,Howrah Station,bus_howrah_station,16:30-20:00,Wednesday,4.7,87,Recurring Daily Peak,0.79,0.279,bus_18d
+HIS_0019,Chetla,bus_chetla,Rashbehari,bus_rashbehari,08:30-11:00,Friday,9.4,91,Recurring Daily Peak,0.83,0.279,bus_17
+HIS_0020,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,08:30-11:00,Monday,7.0,60,Recurring Daily Peak,0.38,0.297,bus_3
+HIS_0021,Wellington,bus_wellington,Esplanade,bus_esplanade,11:00-16:30,Monday,4.5,40,Recurring Corridor,0.28,0.012,bus_30d
+HIS_0022,Shibrampur,bus_shibrampur,Behala Chowrasta,bus_behala_chowrasta,16:30-20:00,Saturday,3.6,37,Recurring Corridor,0.82,2.067,bus_12c_1
+HIS_0023,Esplanade,bus_esplanade,Fatehpur,bus_fatehpur,11:00-16:30,Wednesday,3.6,19,Occasional,0.94,0.003,bus_83
+HIS_0024,Shyambazar,bus_shyambazar,Diamond Plaza,bus_diamond_plaza,16:30-20:00,Tuesday,10.8,61,Recurring Daily Peak,0.3,0.279,bus_30d
+HIS_0025,Shyambazar,bus_shyambazar,Girish Park,bus_girish_park,20:00-22:30,Thursday,3.0,49,Recurring Corridor,0.86,0.752,bus_30c
+HIS_0026,Baghajatin,bus_baghajatin,Baruipur Hospital,bus_baruipur_hospital,11:00-16:30,Tuesday,3.2,19,Occasional,0.79,1.157,bus_218
+HIS_0027,Maidan,bus_maidan,Rajabazar,bus_rajabazar,08:30-11:00,Tuesday,4.2,91,Recurring Daily Peak,0.8,0.297,bus_3d
+HIS_0028,Esplanade,bus_esplanade,Babughat,bus_babughat,11:00-16:30,Friday,5.3,7,Occasional,0.81,0.006,bus_239_yellow_board
+HIS_0029,Girish Park,bus_girish_park,Bagbazar,bus_bagbazar,08:30-11:00,Monday,2.2,55,Recurring Daily Peak,0.17,2.44,bus_242
+HIS_0030,Esplanade,bus_esplanade,Wellington,bus_wellington,16:30-20:00,Tuesday,11.2,81,Recurring Daily Peak,0.31,0.291,bus_235
+HIS_0031,Axis Mall,bus_axis_mall,AMRI Hospital,bus_amri_hospital,16:30-20:00,Monday,10.1,53,Recurring Daily Peak,0.43,1.049,bus_sta_dhulagarh_newtown
+HIS_0032,Sakher Bazar,bus_sakher_bazar,Brace Bridge,bus_brace_bridge,16:30-20:00,Tuesday,5.1,44,Recurring Corridor,0.45,0.279,bus_12c
+HIS_0033,Rabindra Sadan,bus_rabindra_sadan,Esplanade,bus_esplanade,20:00-22:30,Tuesday,1.0,55,Recurring Corridor,0.73,0.006,bus_12c_1
+HIS_0034,Majherhat,bus_majherhat,Sarsuna,bus_sarsuna,11:00-16:30,Wednesday,1.2,33,Recurring Corridor,0.88,0.72,bus_18d
+HIS_0035,Majherhat,bus_majherhat,Taratala,bus_taratala,16:30-20:00,Sunday,3.5,22,Occasional,0.87,1.988,bus_13c
+HIS_0036,Esplanade,bus_esplanade,Alipore Zoo,bus_alipore_zoo,08:30-11:00,Tuesday,4.8,78,Recurring Daily Peak,0.42,2.04,bus_230_2
+HIS_0037,Netaji Nagar,bus_netaji_nagar,Burrabazar,bus_burrabazar,11:00-16:30,Monday,1.8,51,Recurring Corridor,0.95,1.901,bus_ac6
+HIS_0038,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,11:00-16:30,Monday,6.8,14,Occasional,0.86,0.006,bus_ac4
+HIS_0039,Esplanade,bus_esplanade,Baguiati,bus_baguiati,11:00-16:30,Tuesday,3.5,47,Recurring Corridor,0.9,0.006,bus_30c_1
+HIS_0040,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,11:00-16:30,Thursday,7.4,18,Occasional,0.74,1.582,bus_37
+HIS_0041,Esplanade,bus_esplanade,Sealdah,bus_sealdah,08:30-11:00,Friday,6.1,91,Recurring Daily Peak,0.4,1.642,bus_12
+HIS_0042,Esplanade,bus_esplanade,Babughat,bus_babughat,08:30-11:00,Sunday,6.1,20,Occasional,0.75,1.043,bus_12
+HIS_0043,Jadavpur 8B,bus_jadavpur_8b,Baishnabghata,bus_baishnabghata,20:00-22:30,Wednesday,4.5,42,Recurring Corridor,0.76,0.018,bus_s5
+HIS_0044,Deshoprio Park,bus_deshoprio_park,Burrabazar,bus_burrabazar,16:30-20:00,Friday,2.1,42,Recurring Corridor,0.18,2.304,bus_ac24
+HIS_0045,Maidan Metro,bus_maidan_metro,Dunlop More,bus_dunlop_more,16:30-20:00,Wednesday,12.6,92,Recurring Daily Peak,0.16,1.111,bus_230_2
+HIS_0046,Majherhat,bus_majherhat,Central Metro,bus_central_metro,20:00-22:30,Tuesday,3.4,54,Recurring Corridor,0.88,0.883,bus_13
+HIS_0047,Barabazar,bus_barabazar,Bowbazar,bus_bowbazar,16:30-20:00,Wednesday,7.7,64,Recurring Daily Peak,0.44,1.831,bus_12c_2
+HIS_0048,Kidderpore,bus_kidderpore,Barabazar,bus_barabazar,08:30-11:00,Thursday,15.3,33,Recurring Corridor,0.28,2.254,bus_18d
+HIS_0049,Esplanade,bus_esplanade,College Street,bus_college_street,08:30-11:00,Wednesday,8.3,18,Occasional,0.35,0.291,bus_217a
+HIS_0050,Mayo Road,bus_mayo_road,Behala Chowrasta,bus_behala_chowrasta,08:30-11:00,Thursday,6.3,36,Recurring Corridor,0.19,1.706,bus_ac12d
+HIS_0051,Esplanade,bus_esplanade,Sreebhumi,bus_sreebhumi,16:30-20:00,Monday,4.6,63,Recurring Daily Peak,0.17,1.386,bus_217b
+HIS_0052,Dalhousie,bus_dalhousie,Ranikuthi,bus_ranikuthi,16:30-20:00,Tuesday,4.0,35,Recurring Corridor,0.18,0.294,bus_ac6
+HIS_0053,Bansdroni,bus_bansdroni,Tollygunge Metro,bus_tollygunge_metro,16:30-20:00,Tuesday,9.5,74,Recurring Daily Peak,0.37,1.828,bus_s7
+HIS_0054,Diamond Plaza,bus_diamond_plaza,Airport 1no,bus_airport_1no,08:30-11:00,Wednesday,1.1,59,Recurring Daily Peak,0.88,0.291,bus_30b
+HIS_0055,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,11:00-16:30,Thursday,8.9,20,Occasional,0.82,0.006,bus_46b
+HIS_0056,Esplanade,bus_esplanade,M.G. Road,bus_m_g_road,20:00-22:30,Friday,1.9,21,Occasional,0.89,1.926,bus_242
+HIS_0057,Rabindra Sadan,bus_rabindra_sadan,Dalhousie,bus_dalhousie,08:30-11:00,Tuesday,8.6,26,Recurring Corridor,0.42,1.14,bus_208
+HIS_0058,Sealdah Station,bus_sealdah_station,Babughat,bus_babughat,16:30-20:00,Wednesday,7.3,34,Recurring Corridor,0.2,1.77,bus_217b
+HIS_0059,Highland Park,bus_highland_park,Patuli,bus_patuli,11:00-16:30,Monday,3.4,54,Recurring Corridor,0.73,1.937,bus_ac24
+HIS_0060,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,08:30-11:00,Wednesday,9.1,88,Recurring Daily Peak,0.81,0.291,bus_12c_1
+HIS_0061,Esplanade,bus_esplanade,Ballygunge Station,bus_ballygunge_station,16:30-20:00,Thursday,3.0,21,Occasional,0.87,2.252,bus_3c_1
+HIS_0062,Taratala Xing,bus_taratala_xing,Vidhya Sagar Satu,bus_vidhya_sagar_satu,16:30-20:00,Wednesday,6.8,77,Recurring Daily Peak,0.28,1.423,bus_12n
+HIS_0063,45 bus stand,bus_45_bus_stand,Hiland Park,bus_hiland_park,11:00-16:30,Thursday,8.3,10,Occasional,0.87,0.006,bus_ac37
+HIS_0064,Esplanade,bus_esplanade,Babughat,bus_babughat,08:30-11:00,Friday,6.4,64,Recurring Daily Peak,0.41,0.282,bus_30c
+HIS_0065,HUDCO,bus_hudco,Kestopur,bus_kestopur,06:00-08:30,Tuesday,2.0,7,Occasional,0.94,0.003,bus_sta_kamalgazi_dankuni_housing
+HIS_0066,Esplanade,bus_esplanade,Anwar Shah Road,bus_anwar_shah_road,20:00-22:30,Thursday,1.9,50,Recurring Corridor,0.92,1.715,bus_ac1
+HIS_0067,Jadavpur 8B,bus_jadavpur_8b,Harinavi,bus_harinavi,16:30-20:00,Saturday,3.7,33,Recurring Corridor,0.92,0.048,bus_218
+HIS_0068,Esplanade,bus_esplanade,Netaji Nagar,bus_netaji_nagar,20:00-22:30,Friday,5.7,17,Occasional,0.83,0.006,bus_228
+HIS_0069,Maidan Metro,bus_maidan_metro,Netaji Nagar,bus_netaji_nagar,08:30-11:00,Tuesday,11.0,50,Recurring Daily Peak,0.37,1.36,bus_205
+HIS_0070,Howrah Bridge East,bus_howrah_bridge_east,Shyambazar,bus_shyambazar,08:30-11:00,Monday,6.6,35,Recurring Corridor,0.34,1.258,bus_11a
+HIS_0071,Girish Park,bus_girish_park,Esplanade,bus_esplanade,20:00-22:30,Sunday,2.7,31,Recurring Corridor,0.8,1.928,bus_78
+HIS_0072,Howrah Station,bus_howrah_station,Ekbalpur,bus_ekbalpur,08:30-11:00,Friday,7.2,42,Recurring Corridor,0.77,0.285,bus_12ad
+HIS_0073,College More,bus_college_more,Kalikapur,bus_kalikapur,06:00-08:30,Friday,4.9,20,Occasional,0.78,1.627,bus_s9c
+HIS_0074,Sovabazar,bus_sovabazar,Shyambazar,bus_shyambazar,11:00-16:30,Friday,3.2,19,Occasional,0.95,1.387,bus_78
+HIS_0075,Hastings,bus_hastings,Babughat,bus_babughat,20:00-22:30,Friday,7.8,50,Recurring Corridor,0.77,1.286,bus_12
+HIS_0076,Barabazar,bus_barabazar,Sealdah Station,bus_sealdah_station,11:00-16:30,Monday,3.3,39,Recurring Corridor,0.82,1.58,bus_24
+HIS_0077,Bhowanipur,bus_bhowanipur,Baishnabghata,bus_baishnabghata,08:30-11:00,Friday,2.4,66,Recurring Daily Peak,0.79,2.067,bus_s5
+HIS_0078,Manton,bus_manton,Park Street,bus_park_street,22:30-00:00,Thursday,4.8,22,Occasional,0.73,0.006,bus_ac12d
+HIS_0079,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,16:30-20:00,Thursday,8.3,35,Recurring Corridor,0.86,0.279,bus_12c
+HIS_0080,Golpark,bus_golpark,Baghajatin,bus_baghajatin,11:00-16:30,Monday,4.6,27,Recurring Corridor,0.83,0.003,bus_218
+HIS_0081,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,08:30-11:00,Thursday,7.4,85,Recurring Daily Peak,0.42,1.532,bus_30a
+HIS_0082,Esplanade,bus_esplanade,Babughat,bus_babughat,20:00-22:30,Saturday,2.3,17,Occasional,0.93,0.006,bus_12
+HIS_0083,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,08:30-11:00,Tuesday,9.6,51,Recurring Daily Peak,0.28,0.285,bus_13a
+HIS_0084,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,16:30-20:00,Monday,6.5,80,Recurring Daily Peak,0.4,0.279,bus_242
+HIS_0085,Esplanade,bus_esplanade,Ruby,bus_ruby,20:00-22:30,Friday,3.8,5,Occasional,0.78,0.003,bus_3c_2
+HIS_0086,Rabindra Sadan,bus_rabindra_sadan,Maidan Metro,bus_maidan_metro,16:30-20:00,Saturday,2.4,16,Occasional,0.73,1.433,bus_13a
+HIS_0087,Burrabazar,bus_burrabazar,Gariahat,bus_gariahat,16:30-20:00,Tuesday,6.0,90,Recurring Daily Peak,0.27,1.944,bus_ac24a
+HIS_0088,Rabindra Sadan,bus_rabindra_sadan,Rashbehari,bus_rashbehari,06:00-08:30,Monday,6.6,54,Recurring Corridor,0.9,1.778,bus_40b
+HIS_0089,Maniktala,bus_maniktala,P.T.S. More,bus_p_t_s_more,20:00-22:30,Friday,3.4,5,Occasional,0.94,0.003,bus_230_2
+HIS_0090,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,11:00-16:30,Wednesday,2.2,51,Recurring Corridor,0.9,0.006,bus_12c_1
+HIS_0091,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,08:30-11:00,Thursday,1.8,94,Recurring Daily Peak,0.95,0.288,bus_205
+HIS_0092,Esplanade,bus_esplanade,Barabazar,bus_barabazar,16:30-20:00,Friday,9.8,59,Recurring Daily Peak,0.24,0.282,bus_12a
+HIS_0093,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,22:30-00:00,Tuesday,1.0,48,Recurring Corridor,0.93,0.003,bus_30a
+HIS_0094,Hestings,bus_hestings,Thakurpukur 3A,bus_thakurpukur_3a,11:00-16:30,Wednesday,3.2,11,Occasional,0.76,0.006,bus_12n
+HIS_0095,Bansdroni,bus_bansdroni,Maidan Metro,bus_maidan_metro,16:30-20:00,Saturday,3.5,35,Recurring Corridor,0.88,1.301,bus_205
+HIS_0096,Esplanade,bus_esplanade,Exide,bus_exide,11:00-16:30,Tuesday,5.1,40,Recurring Corridor,0.94,1.521,bus_s5
+HIS_0097,Esplanade,bus_esplanade,Bichali Ghat,bus_bichali_ghat,08:30-11:00,Tuesday,14.4,43,Recurring Corridor,0.43,1.275,bus_s123
+HIS_0098,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,16:30-20:00,Tuesday,8.7,32,Recurring Corridor,0.35,0.285,bus_3c_2
+HIS_0099,Esplanade,bus_esplanade,Garden Reach,bus_garden_reach,11:00-16:30,Thursday,2.0,44,Recurring Corridor,0.76,0.006,bus_12b_shuttle
+HIS_0100,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,22:30-00:00,Tuesday,4.5,19,Occasional,0.8,1.583,bus_ac4
+HIS_0101,Baguiati,bus_baguiati,Haldirams,bus_haldirams,08:30-11:00,Wednesday,12.5,44,Recurring Corridor,0.79,0.279,bus_237
+HIS_0102,Esplanade,bus_esplanade,Babughat,bus_babughat,16:30-20:00,Friday,9.6,49,Recurring Daily Peak,0.34,1.439,bus_12
+HIS_0103,Central Metro,bus_central_metro,College Street,bus_college_street,16:30-20:00,Tuesday,16.1,92,Recurring Daily Peak,0.41,1.266,bus_13
+HIS_0104,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,16:30-20:00,Monday,17.5,76,Recurring Daily Peak,0.44,0.282,bus_78
+HIS_0105,Esplanade,bus_esplanade,Park Street,bus_park_street,11:00-16:30,Sunday,8.0,38,Recurring Corridor,0.94,0.024,bus_12c_1
+HIS_0106,Bhawanipur,bus_bhawanipur,Kalighat,bus_kalighat,06:00-08:30,Thursday,5.1,33,Recurring Corridor,0.8,1.441,bus_3b
+HIS_0107,Esplanade,bus_esplanade,Taratala,bus_taratala,16:30-20:00,Thursday,14.3,34,Recurring Corridor,0.3,0.288,bus_12
+HIS_0108,Esplanade,bus_esplanade,Babughat,bus_babughat,20:00-22:30,Friday,6.2,22,Occasional,0.78,1.137,bus_30b
+HIS_0109,Mayo Road,bus_mayo_road,Exide Crossing,bus_exide_crossing,11:00-16:30,Monday,3.0,47,Recurring Corridor,0.26,1.066,bus_ac12d
+HIS_0110,Dalhousie,bus_dalhousie,Ekbalpur,bus_ekbalpur,11:00-16:30,Saturday,5.6,21,Occasional,0.85,0.024,bus_12c_1
+HIS_0111,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,06:00-08:30,Monday,4.3,41,Recurring Corridor,0.93,0.006,bus_s5
+HIS_0112,Esplanade,bus_esplanade,Maniktala,bus_maniktala,22:30-00:00,Monday,10.0,45,Recurring Corridor,0.95,0.003,bus_260
+HIS_0113,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,11:00-16:30,Wednesday,11.4,34,Recurring Corridor,0.76,1.808,bus_ac20
+HIS_0114,Sakher Bazar,bus_sakher_bazar,Mayo Road,bus_mayo_road,06:00-08:30,Friday,6.0,39,Recurring Corridor,0.76,0.722,bus_ac12d
+HIS_0115,Esplanade,bus_esplanade,Babughat,bus_babughat,08:30-11:00,Wednesday,6.9,75,Recurring Daily Peak,0.16,1.093,bus_12
+HIS_0116,Netaji Nagar,bus_netaji_nagar,Esplanade,bus_esplanade,06:00-08:30,Thursday,4.1,10,Occasional,0.74,0.018,bus_205
+HIS_0117,Esplanade,bus_esplanade,Sinthee More,bus_sinthee_more,16:30-20:00,Thursday,1.8,81,Recurring Daily Peak,0.77,0.285,bus_234_1
+HIS_0118,Esplanade,bus_esplanade,Babughat,bus_babughat,08:30-11:00,Thursday,8.9,58,Recurring Daily Peak,0.38,1.161,bus_30d
+HIS_0119,Esplanade,bus_esplanade,Kalighat,bus_kalighat,16:30-20:00,Monday,18.9,81,Recurring Daily Peak,0.44,2.098,bus_12c_1b
+HIS_0120,M.G. Road,bus_m_g_road,Tobin Road,bus_tobin_road,06:00-08:30,Thursday,4.0,38,Recurring Corridor,0.85,0.992,bus_214
+HIS_0121,Girish Park,bus_girish_park,Central Metro,bus_central_metro,08:30-11:00,Wednesday,7.4,89,Recurring Daily Peak,0.34,0.288,bus_214
+HIS_0122,Esplanade,bus_esplanade,Newtown,bus_newtown,08:30-11:00,Monday,3.7,58,Recurring Daily Peak,0.73,2.149,bus_260
+HIS_0123,Kidderpore,bus_kidderpore,Kalighat,bus_kalighat,06:00-08:30,Friday,3.6,55,Recurring Corridor,0.8,0.003,bus_42a
+HIS_0124,BBD Bag,bus_bbd_bag,Hazra,bus_hazra,08:30-11:00,Wednesday,6.0,27,Recurring Corridor,0.34,2.105,bus_s5
+HIS_0125,Burrabazar,bus_burrabazar,Maidan,bus_maidan,11:00-16:30,Monday,8.1,24,Occasional,0.94,0.006,bus_ac1
+HIS_0126,Esplanade,bus_esplanade,Behala Chowrasta,bus_behala_chowrasta,11:00-16:30,Monday,1.8,10,Occasional,0.75,0.006,bus_12c
+HIS_0127,Esplanade,bus_esplanade,Kalindi More,bus_kalindi_more,11:00-16:30,Friday,2.7,29,Recurring Corridor,0.85,0.003,bus_30b
+HIS_0128,Rashbehari,bus_rashbehari,Bakultala,bus_bakultala,06:00-08:30,Tuesday,6.3,55,Recurring Corridor,0.83,0.006,bus_18b_1
+HIS_0129,Ruby Hospital,bus_ruby_hospital,Behala 14no,bus_behala_14no,16:30-20:00,Friday,8.7,52,Recurring Daily Peak,0.37,0.949,bus_18b_1
+HIS_0130,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,20:00-22:30,Friday,5.6,9,Occasional,0.91,1.835,bus_260
+HIS_0131,Sovabazar,bus_sovabazar,Chiria More,bus_chiria_more,08:30-11:00,Wednesday,4.2,78,Recurring Daily Peak,0.78,1.776,bus_222
+HIS_0132,Esplanade,bus_esplanade,Girish Park,bus_girish_park,11:00-16:30,Thursday,2.3,37,Recurring Corridor,0.79,0.006,bus_237
+HIS_0133,Mominpur,bus_mominpur,Sealdah,bus_sealdah,16:30-20:00,Monday,4.3,62,Recurring Daily Peak,0.43,0.288,bus_3
+HIS_0134,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,22:30-00:00,Tuesday,5.7,31,Recurring Corridor,0.88,0.006,bus_3c_2
+HIS_0135,Baguiati,bus_baguiati,Dumdum Park,bus_dumdum_park,11:00-16:30,Tuesday,8.0,48,Recurring Corridor,0.78,1.794,bus_30c_1
+HIS_0136,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,20:00-22:30,Monday,3.9,14,Occasional,0.94,1.625,bus_234_1
+HIS_0137,Taratala,bus_taratala,Esplanade,bus_esplanade,16:30-20:00,Thursday,6.7,22,Occasional,0.24,1.673,bus_12
+HIS_0138,Dalhousie,bus_dalhousie,Barabazar,bus_barabazar,06:00-08:30,Monday,0.9,7,Occasional,0.73,0.006,bus_12ad
+HIS_0139,Esplanade,bus_esplanade,Babughat,bus_babughat,16:30-20:00,Tuesday,4.6,46,Recurring Daily Peak,0.88,1.553,bus_218
+HIS_0140,Shakuntala Park,bus_shakuntala_park,Maidan Metro,bus_maidan_metro,16:30-20:00,Friday,10.3,50,Recurring Daily Peak,0.33,1.288,bus_12c_1
+HIS_0141,Thakurpukur,bus_thakurpukur,Rabindra Sarovar,bus_rabindra_sarovar,08:30-11:00,Wednesday,14.3,51,Recurring Daily Peak,0.18,0.997,bus_40b
+HIS_0142,Kalighat,bus_kalighat,Ballygunge Station,bus_ballygunge_station,11:00-16:30,Wednesday,6.3,32,Recurring Corridor,0.79,0.006,bus_18b_1
+HIS_0143,Ecospace,bus_ecospace,Unitech Gate 2,bus_unitech_gate_2,16:30-20:00,Friday,1.1,41,Recurring Corridor,0.77,1.0,bus_s9c
+HIS_0144,College More,bus_college_more,Dhalai Bridge,bus_dhalai_bridge,20:00-22:30,Tuesday,6.7,12,Occasional,0.73,1.406,bus_s9c
+HIS_0145,Kalindi More,bus_kalindi_more,Maniktala,bus_maniktala,20:00-22:30,Friday,4.7,5,Occasional,0.89,0.006,bus_30d
+HIS_0146,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,11:00-16:30,Monday,3.1,36,Recurring Corridor,0.91,0.003,bus_12_shuttle
+HIS_0147,Nagerbazar,bus_nagerbazar,Belgachia Metro,bus_belgachia_metro,06:00-08:30,Friday,5.2,50,Recurring Corridor,0.41,1.362,bus_3c_1
+HIS_0148,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,16:30-20:00,Friday,13.3,23,Occasional,0.35,2.076,bus_242
+HIS_0149,Uttar Panchannagram,bus_uttar_panchannagram,Ruby Crossing,bus_ruby_crossing,08:30-11:00,Sunday,1.7,37,Recurring Corridor,0.89,1.651,bus_s37a
+HIS_0150,Maniktala,bus_maniktala,Belgachia,bus_belgachia,11:00-16:30,Thursday,6.8,44,Recurring Corridor,0.74,0.881,bus_30b
+HIS_0151,Esplanade,bus_esplanade,Babughat,bus_babughat,16:30-20:00,Monday,7.1,19,Occasional,0.19,1.397,bus_12
+HIS_0152,Acropolis Mall,bus_acropolis_mall,Shibrampur,bus_shibrampur,16:30-20:00,Friday,1.2,22,Occasional,0.15,4.101,bus_18c
+HIS_0153,Babughat,bus_babughat,DLF1,bus_dlf1,11:00-16:30,Monday,9.8,17,Occasional,0.83,0.003,bus_239_yellow_board
+HIS_0154,Medical College,bus_medical_college,MG Road Metro,bus_mg_road_metro,16:30-20:00,Friday,0.9,72,Recurring Daily Peak,0.74,1.754,bus_3b
+HIS_0155,Esplanade,bus_esplanade,Barabazar,bus_barabazar,11:00-16:30,Friday,10.3,47,Recurring Corridor,0.93,0.006,bus_212
+HIS_0156,Vivekananda Road,bus_vivekananda_road,Shyambazar,bus_shyambazar,11:00-16:30,Wednesday,5.4,37,Recurring Corridor,0.76,0.9,bus_234_1
+HIS_0157,Ultadanga,bus_ultadanga,Howrah Bridge East,bus_howrah_bridge_east,08:30-11:00,Friday,3.5,72,Recurring Daily Peak,0.36,1.77,bus_15
+HIS_0158,Ramgarh,bus_ramgarh,Baishnabghata,bus_baishnabghata,16:30-20:00,Monday,2.2,50,Recurring Daily Peak,0.83,0.282,bus_s5
+HIS_0159,Chingrighata,bus_chingrighata,Minto Park,bus_minto_park,16:30-20:00,Tuesday,7.1,31,Recurring Corridor,0.2,1.714,bus_ac12
+HIS_0160,Maidan Metro,bus_maidan_metro,DLF1,bus_dlf1,06:00-08:30,Tuesday,3.4,19,Occasional,0.95,2.063,bus_260
+HIS_0161,Dalhousie,bus_dalhousie,Ranikuthi,bus_ranikuthi,22:30-00:00,Friday,3.2,26,Recurring Corridor,0.92,0.009,bus_205a
+HIS_0162,Esplanade,bus_esplanade,Chiria More,bus_chiria_more,08:30-11:00,Saturday,1.9,16,Occasional,0.83,1.856,bus_222
+HIS_0163,Manton,bus_manton,Taratala,bus_taratala,20:00-22:30,Thursday,2.2,7,Occasional,0.77,0.012,bus_7a
+HIS_0164,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,08:30-11:00,Tuesday,3.8,79,Recurring Daily Peak,0.4,0.297,bus_208
+HIS_0165,Esplanade,bus_esplanade,DLF1,bus_dlf1,06:00-08:30,Tuesday,1.1,11,Occasional,0.81,0.003,bus_239_yellow_board
+HIS_0166,Majherhat,bus_majherhat,Hazra More,bus_hazra_more,11:00-16:30,Friday,4.7,33,Recurring Corridor,0.79,0.006,bus_18b_1
+HIS_0167,Esplanade,bus_esplanade,Hastings,bus_hastings,11:00-16:30,Monday,4.7,41,Recurring Corridor,0.88,1.112,bus_12
+HIS_0168,Esplanade,bus_esplanade,Taratala,bus_taratala,11:00-16:30,Friday,2.4,31,Recurring Corridor,0.83,0.003,bus_13
+HIS_0169,Esplanade,bus_esplanade,Sealdah Station,bus_sealdah_station,08:30-11:00,Thursday,6.7,94,Recurring Daily Peak,0.86,1.615,bus_13
+HIS_0170,South City,bus_south_city,Rabindra Sadan,bus_rabindra_sadan,20:00-22:30,Tuesday,2.3,21,Occasional,0.85,0.006,bus_ac1
+HIS_0171,Dum Dum,bus_dum_dum,Manicktala,bus_manicktala,11:00-16:30,Friday,2.2,46,Recurring Corridor,0.75,1.371,bus_11a
+HIS_0172,Esplanade,bus_esplanade,Tollygunge,bus_tollygunge,16:30-20:00,Tuesday,6.5,83,Recurring Daily Peak,0.88,1.86,bus_205a
+HIS_0173,Sealdah Station,bus_sealdah_station,Wellington,bus_wellington,11:00-16:30,Tuesday,6.6,50,Recurring Corridor,0.89,0.006,bus_30c_1
+HIS_0174,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,16:30-20:00,Thursday,9.3,43,Recurring Corridor,0.19,0.297,bus_ac5
+HIS_0175,Bosepukur,bus_bosepukur,Hazra More,bus_hazra_more,11:00-16:30,Monday,6.5,26,Recurring Corridor,0.85,0.006,bus_18b_1
+HIS_0176,Sushrut Eye hospital,bus_sushrut_eye_hospital,Unitech Gate 2,bus_unitech_gate_2,08:30-11:00,Monday,7.7,47,Recurring Daily Peak,0.4,0.282,bus_s9c
+HIS_0177,Esplanade,bus_esplanade,Garia Metro,bus_garia_metro,08:30-11:00,Monday,8.1,91,Recurring Daily Peak,0.8,1.718,bus_228
+HIS_0178,Behala Chowrasta,bus_behala_chowrasta,Fatehpur,bus_fatehpur,08:30-11:00,Tuesday,7.9,87,Recurring Daily Peak,0.89,0.285,bus_83
+HIS_0179,Bangur,bus_bangur,Kankurgachi,bus_kankurgachi,20:00-22:30,Sunday,4.0,37,Recurring Corridor,0.79,0.006,bus_ac2
+HIS_0180,Esplanade,bus_esplanade,Vivekananda Road,bus_vivekananda_road,11:00-16:30,Friday,4.0,28,Recurring Corridor,0.88,0.012,bus_237
+HIS_0181,Esplanade,bus_esplanade,Baguiati,bus_baguiati,16:30-20:00,Tuesday,4.5,38,Recurring Corridor,0.41,1.658,bus_30c_1
+HIS_0182,Esplanade,bus_esplanade,Deshoprio Park,bus_deshoprio_park,08:30-11:00,Thursday,6.9,63,Recurring Daily Peak,0.26,0.288,bus_s10a
+HIS_0183,Rabindra Sadan,bus_rabindra_sadan,Sinthee More,bus_sinthee_more,11:00-16:30,Tuesday,5.9,47,Recurring Corridor,0.83,1.596,bus_230_2
+HIS_0184,Esplanade,bus_esplanade,New Alipore,bus_new_alipore,16:30-20:00,Monday,4.0,18,Occasional,0.23,0.285,bus_37
+HIS_0185,Kalighat,bus_kalighat,Deshapriya Park,bus_deshapriya_park,06:00-08:30,Tuesday,7.0,31,Recurring Corridor,0.73,0.976,bus_18b_1
+HIS_0186,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,11:00-16:30,Monday,4.1,14,Occasional,0.89,1.819,bus_12c
+HIS_0187,Esplanade,bus_esplanade,Santragachi Bus Terminus,bus_santragachi_bus_terminus,11:00-16:30,Tuesday,5.8,29,Recurring Corridor,0.82,0.003,bus_ac20
+HIS_0188,Esplanade,bus_esplanade,Maidan,bus_maidan,22:30-00:00,Tuesday,2.7,45,Recurring Corridor,0.79,1.826,bus_3b
+HIS_0189,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,08:30-11:00,Monday,12.3,42,Recurring Corridor,0.29,2.302,bus_37a
+HIS_0190,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,11:00-16:30,Monday,2.9,34,Recurring Corridor,0.33,0.789,bus_3
+HIS_0191,Barrackpore Court,bus_barrackpore_court,Sovabazar,bus_sovabazar,16:30-20:00,Tuesday,8.7,26,Recurring Corridor,0.28,2.332,bus_78
+HIS_0192,Hridaypur,bus_hridaypur,Haldiram,bus_haldiram,08:30-11:00,Wednesday,2.4,64,Recurring Daily Peak,0.4,0.297,bus_ac2
+HIS_0193,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,20:00-22:30,Wednesday,1.9,44,Recurring Corridor,0.76,0.009,bus_17
+HIS_0194,Dostipur,bus_dostipur,Bishnupur,bus_bishnupur,08:30-11:00,Saturday,5.6,40,Recurring Corridor,0.72,0.012,bus_210
+HIS_0195,Esplanade,bus_esplanade,Babughat,bus_babughat,20:00-22:30,Sunday,3.6,28,Recurring Corridor,0.81,0.015,bus_30c_1
+HIS_0196,Nagerbazar,bus_nagerbazar,Park Street,bus_park_street,22:30-00:00,Friday,2.4,42,Recurring Corridor,0.84,0.713,bus_3c_1
+HIS_0197,Esplanade,bus_esplanade,Rabindra Sarovar,bus_rabindra_sarovar,08:30-11:00,Monday,5.9,94,Recurring Daily Peak,0.23,0.288,bus_205
+HIS_0198,Esplanade,bus_esplanade,Mallick Bazar,bus_mallick_bazar,11:00-16:30,Sunday,4.7,14,Occasional,0.88,1.831,bus_218
+HIS_0199,BBD Bag,bus_bbd_bag,Howrah,bus_howrah,08:30-11:00,Friday,2.2,82,Recurring Daily Peak,0.9,2.17,bus_c42
+HIS_0200,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,22:30-00:00,Monday,4.6,5,Occasional,0.85,0.006,bus_230_2
+HIS_0201,Rabindra Sadan,bus_rabindra_sadan,P.T.S. More,bus_p_t_s_more,08:30-11:00,Tuesday,4.7,52,Recurring Daily Peak,0.42,2.263,bus_12c_1
+HIS_0202,Esplanade,bus_esplanade,Howrah,bus_howrah,20:00-22:30,Tuesday,3.3,36,Recurring Corridor,0.89,2.094,bus_ac4
+HIS_0203,Deshoprio Park,bus_deshoprio_park,Acropolis Mall,bus_acropolis_mall,06:00-08:30,Saturday,3.6,45,Recurring Corridor,0.86,0.003,bus_ac24a
+HIS_0204,Bansdroni,bus_bansdroni,Ballygunge Phari,bus_ballygunge_phari,11:00-16:30,Saturday,2.6,33,Recurring Corridor,0.75,3.305,bus_205
+HIS_0205,Esplanade,bus_esplanade,Shakuntala Park,bus_shakuntala_park,08:30-11:00,Friday,12.6,70,Recurring Daily Peak,0.28,1.99,bus_12c_1
+HIS_0206,Kalindi More,bus_kalindi_more,Bangur Avenue,bus_bangur_avenue,16:30-20:00,Thursday,3.6,47,Recurring Daily Peak,0.76,0.288,bus_30d
+HIS_0207,Esplanade,bus_esplanade,Rajabazar Tram Depot,bus_rajabazar_tram_depot,11:00-16:30,Wednesday,5.0,33,Recurring Corridor,0.89,2.0,bus_c39
+HIS_0208,Maniktala,bus_maniktala,Rajabazar,bus_rajabazar,06:00-08:30,Wednesday,9.6,33,Recurring Corridor,0.85,0.003,bus_12c_2
+HIS_0209,Babubazar,bus_babubazar,Hastings,bus_hastings,11:00-16:30,Friday,0.9,10,Occasional,0.32,0.006,bus_12b_shuttle
+HIS_0210,Patuli,bus_patuli,GD Island,bus_gd_island,16:30-20:00,Thursday,8.1,81,Recurring Daily Peak,0.34,0.996,bus_s14
+HIS_0211,Girish Park,bus_girish_park,Esplanade,bus_esplanade,11:00-16:30,Wednesday,1.0,8,Occasional,0.73,0.006,bus_78
+HIS_0212,Esplanade,bus_esplanade,Fort William,bus_fort_william,16:30-20:00,Thursday,12.4,92,Recurring Daily Peak,0.38,0.279,bus_12b_shuttle
+HIS_0213,Girish Park,bus_girish_park,Bagbazar,bus_bagbazar,11:00-16:30,Thursday,1.2,26,Recurring Corridor,0.77,0.006,bus_242
+HIS_0214,Ruby Hospital,bus_ruby_hospital,Gariahat,bus_gariahat,16:30-20:00,Monday,4.4,90,Recurring Daily Peak,0.88,0.282,bus_18b_1
+HIS_0215,Thakurpukur 3A,bus_thakurpukur_3a,Kidderpore,bus_kidderpore,11:00-16:30,Saturday,2.3,49,Recurring Corridor,0.77,1.15,bus_12n
+HIS_0216,Haldirams,bus_haldirams,Hatibagan,bus_hatibagan,16:30-20:00,Tuesday,2.1,42,Recurring Corridor,0.29,1.466,bus_s175
+HIS_0217,Esplanade,bus_esplanade,Rabindra Sarovar,bus_rabindra_sarovar,16:30-20:00,Monday,12.0,60,Recurring Daily Peak,0.18,0.282,bus_12c_1b
+HIS_0218,DLF1,bus_dlf1,Axis Mall,bus_axis_mall,20:00-22:30,Friday,3.6,18,Occasional,0.82,1.343,bus_239_yellow_board
+HIS_0219,Gariahat,bus_gariahat,Ruby Hospital,bus_ruby_hospital,11:00-16:30,Saturday,0.9,14,Occasional,0.77,1.146,bus_18c
+HIS_0220,Ajaynagar,bus_ajaynagar,Mayo Road,bus_mayo_road,06:00-08:30,Wednesday,5.3,17,Occasional,0.72,1.748,bus_ac24a
+HIS_0221,Esplanade,bus_esplanade,Medical College,bus_medical_college,08:30-11:00,Monday,2.2,54,Recurring Daily Peak,0.95,2.117,bus_13
+HIS_0222,Hazra More,bus_hazra_more,Kalighat,bus_kalighat,06:00-08:30,Thursday,4.4,14,Occasional,0.42,0.006,bus_12c_1b
+HIS_0223,Hazra More,bus_hazra_more,Esplanade,bus_esplanade,20:00-22:30,Tuesday,1.8,25,Recurring Corridor,0.86,0.006,bus_208
+HIS_0224,Beckbagan,bus_beckbagan,BBD Bag,bus_bbd_bag,16:30-20:00,Wednesday,3.1,27,Recurring Corridor,0.9,0.282,bus_ac12
+HIS_0225,Rajabazar,bus_rajabazar,Ultadanga,bus_ultadanga,11:00-16:30,Tuesday,3.3,53,Recurring Corridor,0.16,0.006,bus_12c_2
+HIS_0226,Esplanade,bus_esplanade,College Street,bus_college_street,08:30-11:00,Friday,12.3,89,Recurring Daily Peak,0.2,2.196,bus_13
+HIS_0227,Esplanade,bus_esplanade,Karigari Bhawan,bus_karigari_bhawan,11:00-16:30,Monday,3.1,47,Recurring Corridor,0.93,0.003,bus_239_yellow_board
+HIS_0228,Park Street,bus_park_street,Howrah Station,bus_howrah_station,11:00-16:30,Tuesday,3.5,29,Recurring Corridor,0.9,0.006,bus_12c_1
+HIS_0229,Esplanade,bus_esplanade,Shapoorji,bus_shapoorji,08:30-11:00,Monday,3.2,36,Recurring Corridor,0.18,1.041,bus_239_yellow_board
+HIS_0230,Kalighat,bus_kalighat,Bosepukur,bus_bosepukur,11:00-16:30,Friday,5.0,37,Recurring Corridor,0.78,0.672,bus_18c
+HIS_0231,Esplanade,bus_esplanade,Babughat,bus_babughat,06:00-08:30,Wednesday,5.6,5,Occasional,0.93,1.853,bus_40b
+HIS_0232,Hiland Park,bus_hiland_park,Axis Mall,bus_axis_mall,11:00-16:30,Friday,1.7,43,Recurring Corridor,0.88,0.826,bus_s9c
+HIS_0233,Gariahat,bus_gariahat,Esplanade,bus_esplanade,11:00-16:30,Monday,2.1,29,Recurring Corridor,0.95,1.03,bus_80b
+HIS_0234,Birati More,bus_birati_more,Diamond Plaza,bus_diamond_plaza,11:00-16:30,Sunday,5.7,38,Recurring Corridor,0.76,1.996,bus_223
+HIS_0235,Maidan,bus_maidan,Park Street,bus_park_street,20:00-22:30,Monday,2.8,49,Recurring Corridor,0.89,0.006,bus_3b
+HIS_0236,Kidderpore,bus_kidderpore,Garden Reach,bus_garden_reach,11:00-16:30,Saturday,1.9,36,Recurring Corridor,0.77,0.024,bus_12b_shuttle
+HIS_0237,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,11:00-16:30,Monday,2.8,47,Recurring Corridor,0.87,1.788,bus_12c_1a
+HIS_0238,Babughat,bus_babughat,Patipukur,bus_patipukur,16:30-20:00,Tuesday,9.9,29,Recurring Corridor,0.16,2.083,bus_30b
+HIS_0239,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,08:30-11:00,Tuesday,8.9,67,Recurring Daily Peak,0.26,0.282,bus_222
+HIS_0240,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,08:30-11:00,Wednesday,2.0,81,Recurring Daily Peak,0.91,2.179,bus_12a
+HIS_0241,Park Street,bus_park_street,Ruby,bus_ruby,16:30-20:00,Monday,8.2,80,Recurring Daily Peak,0.4,0.294,bus_3c_1
+HIS_0242,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,16:30-20:00,Thursday,19.6,23,Occasional,0.15,2.076,bus_3
+HIS_0243,Sreebhumi,bus_sreebhumi,Dalhousie,bus_dalhousie,20:00-22:30,Tuesday,4.7,27,Recurring Corridor,0.88,1.415,bus_12c_2
+HIS_0244,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,16:30-20:00,Saturday,4.5,32,Recurring Corridor,0.74,0.048,bus_34b
+HIS_0245,Dalhousie,bus_dalhousie,Bansdroni,bus_bansdroni,20:00-22:30,Monday,0.9,31,Recurring Corridor,0.76,0.009,bus_205a
+HIS_0246,Esplanade,bus_esplanade,Rajabazar,bus_rajabazar,16:30-20:00,Tuesday,7.2,49,Recurring Daily Peak,0.23,1.835,bus_3d
+HIS_0247,Agarpara Station,bus_agarpara_station,Sinthee More,bus_sinthee_more,06:00-08:30,Friday,5.2,54,Recurring Corridor,0.92,1.908,bus_230_2
+HIS_0248,Hastings,bus_hastings,Esplanade,bus_esplanade,06:00-08:30,Friday,2.3,12,Occasional,0.93,0.012,bus_12
+HIS_0249,Esplanade,bus_esplanade,Maniktala,bus_maniktala,16:30-20:00,Wednesday,4.5,52,Recurring Daily Peak,0.42,1.121,bus_30b
+HIS_0250,Brace Bridge,bus_brace_bridge,Alipore Court,bus_alipore_court,11:00-16:30,Friday,7.3,10,Occasional,0.31,1.488,bus_13c
+HIS_0251,GPO,bus_gpo,BBD Bag,bus_bbd_bag,08:30-11:00,Thursday,4.3,34,Recurring Corridor,0.28,0.294,bus_ac12d
+HIS_0252,Maidan Metro,bus_maidan_metro,Rabindra Sadan,bus_rabindra_sadan,20:00-22:30,Thursday,3.8,19,Occasional,0.78,0.006,bus_12c_1
+HIS_0253,Howrah Station,bus_howrah_station,Barabazar,bus_barabazar,11:00-16:30,Tuesday,1.1,12,Occasional,0.93,1.025,bus_11a
+HIS_0254,Kestopur,bus_kestopur,Ultadanga,bus_ultadanga,08:30-11:00,Monday,16.2,82,Recurring Daily Peak,0.21,0.297,bus_ac2
+HIS_0255,Hazra More,bus_hazra_more,Golf Green,bus_golf_green,16:30-20:00,Friday,6.2,59,Recurring Daily Peak,0.29,4.81,bus_12c_1b
+HIS_0256,Esplanade,bus_esplanade,Burrabazar,bus_burrabazar,08:30-11:00,Friday,5.5,62,Recurring Daily Peak,0.18,1.079,bus_ac5
+HIS_0257,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,11:00-16:30,Monday,6.6,23,Occasional,0.77,1.865,bus_217a
+HIS_0258,Sealdah Station,bus_sealdah_station,Maniktala,bus_maniktala,11:00-16:30,Monday,4.9,31,Recurring Corridor,0.85,0.006,bus_12c_2
+HIS_0259,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,11:00-16:30,Friday,6.8,23,Occasional,0.36,0.006,bus_12ad
+HIS_0260,Alipore Court,bus_alipore_court,Mominpore,bus_mominpore,16:30-20:00,Monday,6.2,64,Recurring Daily Peak,0.31,2.167,bus_13a
+HIS_0261,Kamalgazi,bus_kamalgazi,Ajaynagar,bus_ajaynagar,08:30-11:00,Tuesday,8.4,79,Recurring Daily Peak,0.39,0.291,bus_s24
+HIS_0262,Laketown,bus_laketown,Airport 1no,bus_airport_1no,08:30-11:00,Monday,17.0,22,Occasional,0.84,0.297,bus_237
+HIS_0263,Ultadanga,bus_ultadanga,Grey St,bus_grey_st,16:30-20:00,Monday,11.5,26,Recurring Corridor,0.22,0.297,bus_15
+HIS_0264,Kalikapur,bus_kalikapur,Bhawanipur,bus_bhawanipur,22:30-00:00,Wednesday,4.4,33,Recurring Corridor,0.84,0.006,bus_ac24a
+HIS_0265,Esplanade,bus_esplanade,Bhowanipur,bus_bhowanipur,11:00-16:30,Wednesday,4.5,23,Occasional,0.8,0.003,bus_ac5
+HIS_0266,Jadavpur PS,bus_jadavpur_ps,New Alipore,bus_new_alipore,22:30-00:00,Tuesday,2.0,9,Occasional,0.73,0.003,bus_ac4a
+HIS_0267,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,16:30-20:00,Tuesday,10.1,80,Recurring Daily Peak,0.19,2.221,bus_242
+HIS_0268,Nabanna,bus_nabanna,Thakurpukur,bus_thakurpukur,16:30-20:00,Monday,6.4,81,Recurring Daily Peak,0.31,1.041,bus_12n
+HIS_0269,Esplanade,bus_esplanade,Hastings,bus_hastings,16:30-20:00,Monday,8.6,56,Recurring Daily Peak,0.28,0.282,bus_3d
+HIS_0270,Rajabagan,bus_rajabagan,Princep Ghat,bus_princep_ghat,11:00-16:30,Monday,7.7,25,Recurring Corridor,0.89,0.009,bus_12a
+HIS_0271,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,06:00-08:30,Tuesday,4.8,12,Occasional,0.88,0.018,bus_ac5
+HIS_0272,Esplanade,bus_esplanade,Pailan,bus_pailan,20:00-22:30,Wednesday,2.2,37,Recurring Corridor,0.73,1.605,bus_235
+HIS_0273,Rabindra Sadan,bus_rabindra_sadan,Sakher Bazar,bus_sakher_bazar,22:30-00:00,Monday,1.1,44,Recurring Corridor,0.9,0.003,bus_21_1
+HIS_0274,Lake Mall,bus_lake_mall,Park Street,bus_park_street,11:00-16:30,Monday,2.7,44,Recurring Corridor,0.74,2.022,bus_ac24
+HIS_0275,Ultadanga,bus_ultadanga,Hatibagan,bus_hatibagan,11:00-16:30,Friday,3.3,41,Recurring Corridor,0.74,0.984,bus_211_blue_board
+HIS_0276,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,16:30-20:00,Thursday,7.1,57,Recurring Daily Peak,0.44,1.309,bus_ac5
+HIS_0277,Esplanade,bus_esplanade,Wellington,bus_wellington,08:30-11:00,Friday,5.2,56,Recurring Daily Peak,0.34,0.279,bus_3d
+HIS_0278,Park Street,bus_park_street,Raj Bhawan,bus_raj_bhawan,08:30-11:00,Friday,18.0,45,Recurring Daily Peak,0.16,2.298,bus_ac6
+HIS_0279,Esplanade,bus_esplanade,Gariahat,bus_gariahat,16:30-20:00,Wednesday,8.7,65,Recurring Daily Peak,0.24,0.294,bus_212
+HIS_0280,Tobin Road,bus_tobin_road,Sakher Bazar,bus_sakher_bazar,16:30-20:00,Friday,5.6,68,Recurring Daily Peak,0.87,1.603,bus_222
+HIS_0281,Wellington,bus_wellington,Deshapriya Park,bus_deshapriya_park,08:30-11:00,Wednesday,3.1,82,Recurring Daily Peak,0.2,0.297,bus_205a
+HIS_0282,Exide,bus_exide,Rashbehari Xing,bus_rashbehari_xing,16:30-20:00,Tuesday,8.4,75,Recurring Daily Peak,0.33,0.294,bus_ac6
+HIS_0283,Shyambazar,bus_shyambazar,Barabazar,bus_barabazar,16:30-20:00,Thursday,6.2,89,Recurring Daily Peak,0.24,2.286,bus_11a
+HIS_0284,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Hestings,bus_hestings,11:00-16:30,Tuesday,1.1,31,Recurring Corridor,0.76,1.551,bus_12n
+HIS_0285,Esplanade,bus_esplanade,Brace Bridge,bus_brace_bridge,11:00-16:30,Saturday,4.1,43,Recurring Corridor,0.79,0.042,bus_12ad
+HIS_0286,Bangur,bus_bangur,Teghoria,bus_teghoria,16:30-20:00,Sunday,1.7,25,Recurring Corridor,0.83,0.054,bus_ac2
+HIS_0287,Ruby Hospital,bus_ruby_hospital,Hazra More,bus_hazra_more,11:00-16:30,Saturday,3.8,50,Recurring Corridor,0.72,0.012,bus_18c
+HIS_0288,Maniktala,bus_maniktala,Taratala,bus_taratala,16:30-20:00,Tuesday,7.5,92,Recurring Daily Peak,0.26,4.119,bus_12c_2
+HIS_0289,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,06:00-08:30,Monday,4.1,43,Recurring Corridor,0.8,0.009,bus_13a
+HIS_0290,Dunlop More,bus_dunlop_more,Sinthee More,bus_sinthee_more,16:30-20:00,Friday,10.8,44,Recurring Corridor,0.19,2.014,bus_78
+HIS_0291,Babughat,bus_babughat,Metiabruz,bus_metiabruz,11:00-16:30,Monday,1.8,10,Occasional,0.77,0.003,bus_12_shuttle
+HIS_0292,Esplanade,bus_esplanade,Barabazar,bus_barabazar,11:00-16:30,Wednesday,7.2,31,Recurring Corridor,0.84,1.356,bus_12a
+HIS_0293,Acropolis Mall,bus_acropolis_mall,Deshoprio Park,bus_deshoprio_park,08:30-11:00,Wednesday,2.0,75,Recurring Daily Peak,0.35,0.297,bus_ac24a
+HIS_0294,Dalhousie,bus_dalhousie,Esplanade,bus_esplanade,22:30-00:00,Tuesday,2.9,49,Recurring Corridor,0.9,0.003,bus_208
+HIS_0295,Dumdum Park,bus_dumdum_park,Hatiara,bus_hatiara,16:30-20:00,Monday,6.0,32,Recurring Corridor,0.32,1.222,bus_30c_1
+HIS_0296,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,20:00-22:30,Thursday,2.8,52,Recurring Corridor,0.73,0.015,bus_12a
+HIS_0297,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,16:30-20:00,Thursday,8.5,54,Recurring Daily Peak,0.33,0.291,bus_217b
+HIS_0298,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,11:00-16:30,Sunday,6.8,49,Recurring Corridor,0.86,0.042,bus_12c
+HIS_0299,Ruby Crossing,bus_ruby_crossing,Acropolis Mall,bus_acropolis_mall,08:30-11:00,Monday,3.4,61,Recurring Daily Peak,0.38,2.123,bus_ac24
+HIS_0300,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,11:00-16:30,Friday,7.0,11,Occasional,0.76,1.116,bus_37a
+HIS_0301,Jadavpur 8B,bus_jadavpur_8b,Baghajatin,bus_baghajatin,20:00-22:30,Wednesday,5.9,10,Occasional,0.39,1.652,bus_13c
+HIS_0302,Esplanade,bus_esplanade,Thakurpukur,bus_thakurpukur,16:30-20:00,Thursday,4.1,84,Recurring Daily Peak,0.78,0.297,bus_210
+HIS_0303,Park Street,bus_park_street,Maidan,bus_maidan,16:30-20:00,Friday,14.4,75,Recurring Daily Peak,0.42,2.309,bus_3b
+HIS_0304,Maidan Metro,bus_maidan_metro,Dalhousie,bus_dalhousie,16:30-20:00,Sunday,3.8,6,Occasional,0.86,2.091,bus_12c_1b
+HIS_0305,Esplanade,bus_esplanade,PTS,bus_pts,22:30-00:00,Tuesday,1.0,41,Recurring Corridor,0.85,0.009,bus_c36
+HIS_0306,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,20:00-22:30,Tuesday,5.9,50,Recurring Corridor,0.84,0.006,bus_78
+HIS_0307,Esplanade,bus_esplanade,Jadavpur PS,bus_jadavpur_ps,11:00-16:30,Saturday,3.5,51,Recurring Corridor,0.84,2.014,bus_37
+HIS_0308,Wellington,bus_wellington,Esplanade,bus_esplanade,22:30-00:00,Wednesday,2.2,7,Occasional,0.22,1.47,bus_12
+HIS_0309,Hazra More,bus_hazra_more,Mominpore,bus_mominpore,06:00-08:30,Tuesday,1.1,5,Occasional,0.88,0.009,bus_13a
+HIS_0310,Swabhumi,bus_swabhumi,Kaikhali,bus_kaikhali,08:30-11:00,Wednesday,4.1,37,Recurring Corridor,0.37,1.931,bus_ac37c
+HIS_0311,Maniktala,bus_maniktala,Park Street,bus_park_street,11:00-16:30,Sunday,2.7,40,Recurring Corridor,0.81,1.873,bus_230_2
+HIS_0312,VIP Bazar,bus_vip_bazar,Science City,bus_science_city,06:00-08:30,Tuesday,7.8,10,Occasional,0.92,0.003,bus_ac37
+HIS_0313,Wellington,bus_wellington,Agarpara Station,bus_agarpara_station,11:00-16:30,Tuesday,7.7,25,Recurring Corridor,0.8,1.555,bus_230_2
+HIS_0314,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,16:30-20:00,Friday,4.4,30,Recurring Corridor,0.28,0.282,bus_208
+HIS_0315,Esplanade,bus_esplanade,Babughat,bus_babughat,20:00-22:30,Wednesday,8.1,34,Recurring Corridor,0.74,1.583,bus_205
+HIS_0316,Rashbehari,bus_rashbehari,Dhakuria,bus_dhakuria,16:30-20:00,Sunday,10.7,39,Recurring Corridor,0.94,0.015,bus_37a
+HIS_0317,Thakurpukur 3A (Joka),bus_thakurpukur_3a_joka,Sakher Bazar,bus_sakher_bazar,16:30-20:00,Saturday,4.5,17,Occasional,0.8,1.559,bus_ac12d
+HIS_0318,MG Road Metro,bus_mg_road_metro,Bhawanipur,bus_bhawanipur,16:30-20:00,Wednesday,7.8,90,Recurring Daily Peak,0.41,0.291,bus_3b
+HIS_0319,Gariahat,bus_gariahat,Golpark,bus_golpark,16:30-20:00,Thursday,2.2,86,Recurring Daily Peak,0.9,0.285,bus_218
+HIS_0320,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,11:00-16:30,Wednesday,5.5,17,Occasional,0.84,0.006,bus_242
+HIS_0321,Rajabagan,bus_rajabagan,Barabazar,bus_barabazar,11:00-16:30,Tuesday,1.2,26,Recurring Corridor,0.94,1.398,bus_12a
+HIS_0322,Behala Chowrasta,bus_behala_chowrasta,Kasba PS,bus_kasba_ps,11:00-16:30,Monday,3.0,8,Occasional,0.87,1.245,bus_18b_1
+HIS_0323,Esplanade,bus_esplanade,Maidan,bus_maidan,11:00-16:30,Wednesday,2.8,26,Recurring Corridor,0.81,1.24,bus_3b
+HIS_0324,Esplanade,bus_esplanade,Park Street,bus_park_street,16:30-20:00,Wednesday,2.4,92,Recurring Daily Peak,0.84,1.14,bus_12c_1
+HIS_0325,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,16:30-20:00,Saturday,1.1,37,Recurring Corridor,0.9,1.047,bus_37a
+HIS_0326,Esplanade,bus_esplanade,Hestings,bus_hestings,11:00-16:30,Wednesday,5.5,35,Recurring Corridor,0.78,2.022,bus_ac4
+HIS_0327,Esplanade,bus_esplanade,Park Street,bus_park_street,06:00-08:30,Friday,1.2,17,Occasional,0.76,1.79,bus_234_1
+HIS_0328,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,11:00-16:30,Wednesday,2.7,26,Recurring Corridor,0.37,1.135,bus_12c_1a
+HIS_0329,Maidan Metro,bus_maidan_metro,Haridevpur,bus_haridevpur,06:00-08:30,Friday,0.9,45,Recurring Corridor,0.4,0.006,bus_12c_1b
+HIS_0330,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,08:30-11:00,Wednesday,5.2,65,Recurring Daily Peak,0.36,1.035,bus_12c_1b
+HIS_0331,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Kidderpore,bus_kidderpore,16:30-20:00,Wednesday,3.5,43,Recurring Corridor,0.77,0.288,bus_12n
+HIS_0332,Esplanade,bus_esplanade,Belgharia Station,bus_belgharia_station,08:30-11:00,Tuesday,12.5,37,Recurring Corridor,0.44,3.845,bus_12
+HIS_0333,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,16:30-20:00,Tuesday,3.8,63,Recurring Daily Peak,0.91,0.285,bus_30c
+HIS_0334,Kidderpore,bus_kidderpore,Pailan,bus_pailan,06:00-08:30,Wednesday,9.8,11,Occasional,0.92,1.233,bus_235
+HIS_0335,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,20:00-22:30,Tuesday,5.7,13,Occasional,0.91,1.761,bus_12ad
+HIS_0336,Shyambazar,bus_shyambazar,Chiria More,bus_chiria_more,08:30-11:00,Monday,4.2,95,Recurring Daily Peak,0.74,1.21,bus_202
+HIS_0337,Bhowanipore,bus_bhowanipore,Babughat,bus_babughat,16:30-20:00,Friday,11.6,73,Recurring Daily Peak,0.29,2.141,bus_205
+HIS_0338,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,06:00-08:30,Monday,5.3,21,Occasional,0.85,1.14,bus_3c_2
+HIS_0339,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,11:00-16:30,Tuesday,1.8,9,Occasional,0.78,0.003,bus_12c_1b
+HIS_0340,Manton,bus_manton,GPO,bus_gpo,08:30-11:00,Tuesday,0.9,19,Occasional,0.3,0.291,bus_7a
+HIS_0341,Esplanade,bus_esplanade,P.T.S. More,bus_p_t_s_more,11:00-16:30,Sunday,1.7,31,Recurring Corridor,0.95,0.91,bus_210
+HIS_0342,Esplanade,bus_esplanade,Chandmari,bus_chandmari,20:00-22:30,Thursday,1.1,25,Recurring Corridor,0.92,0.012,bus_c36
+HIS_0343,Esplanade,bus_esplanade,Barabazar,bus_barabazar,08:30-11:00,Monday,7.4,26,Recurring Corridor,0.43,0.282,bus_12a
+HIS_0344,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,16:30-20:00,Friday,9.5,33,Recurring Corridor,0.3,1.707,bus_12c_1
+HIS_0345,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,11:00-16:30,Thursday,2.4,46,Recurring Corridor,0.74,1.363,bus_12c_1
+HIS_0346,Ultadanga,bus_ultadanga,Vivekananda Road,bus_vivekananda_road,06:00-08:30,Thursday,5.5,16,Occasional,0.9,1.042,bus_217a
+HIS_0347,Park Street,bus_park_street,Maidan Metro,bus_maidan_metro,11:00-16:30,Friday,5.1,23,Occasional,0.42,1.942,bus_205
+HIS_0348,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,08:30-11:00,Tuesday,1.7,67,Recurring Daily Peak,0.77,0.282,bus_222
+HIS_0349,Dalhousie,bus_dalhousie,College Street,bus_college_street,22:30-00:00,Saturday,2.9,45,Recurring Corridor,0.85,1.177,bus_12c_2
+HIS_0350,Karunamoyee,bus_karunamoyee,Alipore Zoo,bus_alipore_zoo,20:00-22:30,Thursday,2.7,54,Recurring Corridor,0.75,0.006,bus_260
+HIS_0351,Kalighat,bus_kalighat,Burrabazar,bus_burrabazar,20:00-22:30,Friday,2.6,14,Occasional,0.31,1.454,bus_ac24
+HIS_0352,Pailan,bus_pailan,Esplanade,bus_esplanade,08:30-11:00,Thursday,5.4,41,Recurring Corridor,0.25,0.297,bus_210
+HIS_0353,BNR,bus_bnr,Metiabruz,bus_metiabruz,08:30-11:00,Thursday,5.7,31,Recurring Corridor,0.78,1.99,bus_12
+HIS_0354,Princep Ghat,bus_princep_ghat,Barabazar,bus_barabazar,06:00-08:30,Friday,2.2,36,Recurring Corridor,0.75,0.803,bus_12a
+HIS_0355,Esplanade,bus_esplanade,Babughat,bus_babughat,16:30-20:00,Sunday,5.8,47,Recurring Corridor,0.43,0.015,bus_40b
+HIS_0356,Howrah Station,bus_howrah_station,Brace Bridge,bus_brace_bridge,20:00-22:30,Tuesday,9.6,12,Occasional,0.81,1.871,bus_12c
+HIS_0357,Shyambazar,bus_shyambazar,Howrah Station,bus_howrah_station,16:30-20:00,Wednesday,0.9,46,Recurring Daily Peak,0.75,0.282,bus_11a
+HIS_0358,Rabindra Sarovar,bus_rabindra_sarovar,Dalhousie,bus_dalhousie,16:30-20:00,Wednesday,4.5,66,Recurring Daily Peak,0.86,0.282,bus_205a
+HIS_0359,Chetla,bus_chetla,Ekbalpur,bus_ekbalpur,16:30-20:00,Friday,8.3,57,Recurring Daily Peak,0.24,1.752,bus_17
+HIS_0360,Golpark,bus_golpark,Jadavpur 8B,bus_jadavpur_8b,16:30-20:00,Tuesday,6.2,46,Recurring Daily Peak,0.22,2.094,bus_13c
+HIS_0361,Hestings,bus_hestings,Rabindra Sadan,bus_rabindra_sadan,16:30-20:00,Sunday,4.2,34,Recurring Corridor,0.91,2.087,bus_ac4
+HIS_0362,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,16:30-20:00,Thursday,4.5,66,Recurring Daily Peak,0.21,2.375,bus_12_shuttle
+HIS_0363,Esplanade,bus_esplanade,Barabazar,bus_barabazar,08:30-11:00,Saturday,5.3,7,Occasional,0.94,0.012,bus_12a
+HIS_0364,Bengal Chemical,bus_bengal_chemical,Laketown,bus_laketown,16:30-20:00,Saturday,3.0,22,Occasional,0.74,0.045,bus_s37a
+HIS_0365,Hazra,bus_hazra,Park Street,bus_park_street,08:30-11:00,Wednesday,5.3,20,Occasional,0.25,0.297,bus_ac24a
+HIS_0366,Baguiati,bus_baguiati,Esplanade,bus_esplanade,16:30-20:00,Wednesday,8.7,82,Recurring Daily Peak,0.43,1.256,bus_30c
+HIS_0367,Esplanade,bus_esplanade,Wellington,bus_wellington,06:00-08:30,Wednesday,7.3,30,Recurring Corridor,0.19,0.006,bus_218
+HIS_0368,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,06:00-08:30,Monday,6.4,45,Recurring Corridor,0.91,0.003,bus_3c_2
+HIS_0369,Mayo Road crossing,bus_mayo_road_crossing,Elgin Crossing,bus_elgin_crossing,08:30-11:00,Wednesday,1.2,57,Recurring Daily Peak,0.22,0.297,bus_ac24
+HIS_0370,Rajabazar,bus_rajabazar,Maniktala,bus_maniktala,08:30-11:00,Thursday,6.8,69,Recurring Daily Peak,0.28,0.294,bus_12c_2
+HIS_0371,Barabazar,bus_barabazar,Howrah Station,bus_howrah_station,16:30-20:00,Monday,5.3,95,Recurring Daily Peak,0.31,2.339,bus_12a
+HIS_0372,College Street,bus_college_street,Esplanade,bus_esplanade,08:30-11:00,Tuesday,8.0,48,Recurring Daily Peak,0.28,0.288,bus_34b
+HIS_0373,Patuli,bus_patuli,Bhawanipur,bus_bhawanipur,11:00-16:30,Monday,4.6,20,Occasional,0.94,0.003,bus_ac24
+HIS_0374,Bosepukur,bus_bosepukur,Mominpore,bus_mominpore,20:00-22:30,Monday,2.8,48,Recurring Corridor,0.84,0.012,bus_18c
+HIS_0375,Rabindra Sarovar,bus_rabindra_sarovar,Babughat,bus_babughat,08:30-11:00,Thursday,1.1,77,Recurring Daily Peak,0.81,1.281,bus_205
+HIS_0376,Thakdari,bus_thakdari,Medical College,bus_medical_college,08:30-11:00,Monday,7.6,18,Occasional,0.27,0.288,bus_12c_2
+HIS_0377,Golpark,bus_golpark,Esplanade,bus_esplanade,11:00-16:30,Monday,5.6,27,Recurring Corridor,0.79,0.003,bus_80b
+HIS_0378,Barabazar,bus_barabazar,Esplanade,bus_esplanade,08:30-11:00,Monday,3.4,69,Recurring Daily Peak,0.94,1.636,bus_12a
+HIS_0379,Hazra More,bus_hazra_more,Jadavpur 8B,bus_jadavpur_8b,20:00-22:30,Wednesday,3.9,51,Recurring Corridor,0.42,0.006,bus_13c
+HIS_0380,Howrah Station,bus_howrah_station,Nimtala Ghat St,bus_nimtala_ghat_st,11:00-16:30,Sunday,6.4,44,Recurring Corridor,0.84,0.048,bus_15
+HIS_0381,Mominpore,bus_mominpore,Kidderpore,bus_kidderpore,16:30-20:00,Friday,3.2,71,Recurring Daily Peak,0.75,1.718,bus_12c_1a
+HIS_0382,Bansdroni,bus_bansdroni,Babughat,bus_babughat,16:30-20:00,Thursday,6.3,80,Recurring Daily Peak,0.28,0.285,bus_205
+HIS_0383,Bagbazar,bus_bagbazar,Esplanade,bus_esplanade,20:00-22:30,Tuesday,2.4,7,Occasional,0.86,1.636,bus_242
+HIS_0384,Esplanade,bus_esplanade,Behala 14no,bus_behala_14no,08:30-11:00,Wednesday,3.6,26,Recurring Corridor,0.24,0.959,bus_12c
+HIS_0385,Howrah Station,bus_howrah_station,Shyambazar,bus_shyambazar,08:30-11:00,Monday,7.0,19,Occasional,0.22,0.285,bus_11a
+HIS_0386,Grey St,bus_grey_st,Howrah Bridge East,bus_howrah_bridge_east,08:30-11:00,Monday,9.6,62,Recurring Daily Peak,0.39,1.85,bus_15
+HIS_0387,Park Street,bus_park_street,Rajabazar,bus_rajabazar,16:30-20:00,Tuesday,8.4,66,Recurring Daily Peak,0.25,0.288,bus_230_2
+HIS_0388,Babubazar,bus_babubazar,Esplanade,bus_esplanade,06:00-08:30,Friday,1.7,32,Recurring Corridor,0.75,0.012,bus_12b_shuttle
+HIS_0389,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,16:30-20:00,Tuesday,12.8,61,Recurring Daily Peak,0.87,0.285,bus_205
+HIS_0390,Park Street,bus_park_street,Sakher Bazar,bus_sakher_bazar,11:00-16:30,Monday,4.3,6,Occasional,0.73,0.009,bus_ac12d
+HIS_0391,Ekbalpur,bus_ekbalpur,Shibrampur,bus_shibrampur,11:00-16:30,Thursday,3.4,14,Occasional,0.88,0.003,bus_18a
+HIS_0392,Ramgarh,bus_ramgarh,Quest Mall,bus_quest_mall,20:00-22:30,Monday,9.6,54,Recurring Corridor,0.84,1.091,bus_218
+HIS_0393,Esplanade,bus_esplanade,Patipukur,bus_patipukur,16:30-20:00,Friday,2.3,47,Recurring Daily Peak,0.88,0.288,bus_30b
+HIS_0394,Esplanade,bus_esplanade,Airport 1no,bus_airport_1no,16:30-20:00,Wednesday,11.8,33,Recurring Corridor,0.32,1.768,bus_30b
+HIS_0395,Taratala,bus_taratala,Mominpore,bus_mominpore,08:30-11:00,Thursday,2.1,78,Recurring Daily Peak,0.95,1.803,bus_13
+HIS_0396,Esplanade,bus_esplanade,Sealdah,bus_sealdah,11:00-16:30,Tuesday,4.2,22,Occasional,0.81,1.702,bus_12
+HIS_0397,Kalikapur,bus_kalikapur,Howrah Station,bus_howrah_station,16:30-20:00,Friday,6.4,69,Recurring Daily Peak,0.34,0.288,bus_ac24
+HIS_0398,M.G. Road,bus_m_g_road,Girish Park,bus_girish_park,06:00-08:30,Friday,2.0,20,Occasional,0.32,1.132,bus_30a
+HIS_0399,Esplanade,bus_esplanade,Dostipur,bus_dostipur,08:30-11:00,Wednesday,27.9,55,Recurring Daily Peak,0.4,2.036,bus_83
+HIS_0400,Esplanade,bus_esplanade,Metiabruz,bus_metiabruz,08:30-11:00,Friday,13.0,67,Recurring Daily Peak,0.37,1.751,bus_12_shuttle
+HIS_0401,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,22:30-00:00,Thursday,1.0,25,Recurring Corridor,0.74,1.28,bus_18d
+HIS_0402,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,06:00-08:30,Tuesday,12.7,33,Recurring Corridor,0.84,0.852,bus_12a
+HIS_0403,Cossipore,bus_cossipore,Esplanade,bus_esplanade,11:00-16:30,Thursday,5.2,9,Occasional,0.87,1.201,bus_242
+HIS_0404,Esplanade,bus_esplanade,Kalighat,bus_kalighat,11:00-16:30,Tuesday,2.7,45,Recurring Corridor,0.25,1.708,bus_12c_1b
+HIS_0405,Brace Bridge,bus_brace_bridge,Mominpore,bus_mominpore,20:00-22:30,Monday,2.3,9,Occasional,0.9,0.012,bus_13a
+HIS_0406,Rabindra Sadan,bus_rabindra_sadan,Ramlal Bazar,bus_ramlal_bazar,16:30-20:00,Friday,4.8,63,Recurring Daily Peak,0.86,2.797,bus_12c_1
+HIS_0407,Airport 1no,bus_airport_1no,Kalindi More,bus_kalindi_more,11:00-16:30,Tuesday,2.3,21,Occasional,0.94,0.003,bus_30b
+HIS_0408,Behala 14no,bus_behala_14no,Kasba PS,bus_kasba_ps,11:00-16:30,Monday,2.2,48,Recurring Corridor,0.76,0.975,bus_18b_1
+HIS_0409,Esplanade,bus_esplanade,Sinthi,bus_sinthi,20:00-22:30,Tuesday,2.7,49,Recurring Corridor,0.79,1.009,bus_30a
+HIS_0410,Patuli,bus_patuli,Highland Park,bus_highland_park,16:30-20:00,Thursday,4.2,33,Recurring Corridor,0.27,0.285,bus_ac24a
+HIS_0411,Esplanade,bus_esplanade,Babughat,bus_babughat,11:00-16:30,Monday,5.5,6,Occasional,0.81,0.012,bus_237
+HIS_0412,Bhowanipore,bus_bhowanipore,Esplanade,bus_esplanade,08:30-11:00,Friday,17.8,30,Recurring Corridor,0.29,1.088,bus_80b
+HIS_0413,Majherhat,bus_majherhat,Kidderpore,bus_kidderpore,11:00-16:30,Saturday,2.0,41,Recurring Corridor,0.83,0.024,bus_12c_1
+HIS_0414,Central Metro,bus_central_metro,Shyambazar,bus_shyambazar,20:00-22:30,Monday,3.6,43,Recurring Corridor,0.34,0.877,bus_30a
+HIS_0415,Mukundapur,bus_mukundapur,Kaikhali,bus_kaikhali,11:00-16:30,Tuesday,2.4,5,Occasional,0.79,0.006,bus_ac37a
+HIS_0416,Jhinjhira Bazar,bus_jhinjhira_bazar,Mominpore,bus_mominpore,11:00-16:30,Saturday,3.7,12,Occasional,0.84,0.042,bus_12ad
+HIS_0417,Esplanade,bus_esplanade,Jhinjhira Bazar,bus_jhinjhira_bazar,11:00-16:30,Sunday,3.5,42,Recurring Corridor,0.35,1.711,bus_12ad
+HIS_0418,P.T.S. More,bus_p_t_s_more,Hastings,bus_hastings,16:30-20:00,Friday,5.8,72,Recurring Daily Peak,0.19,1.674,bus_222
+HIS_0419,Garden Reach,bus_garden_reach,Hastings,bus_hastings,16:30-20:00,Monday,4.8,47,Recurring Daily Peak,0.91,0.279,bus_12b_shuttle
+HIS_0420,Burrabazar,bus_burrabazar,Maidan,bus_maidan,16:30-20:00,Monday,10.7,54,Recurring Daily Peak,0.42,0.282,bus_ac1
+HIS_0421,Shakuntala Park,bus_shakuntala_park,Barabazar,bus_barabazar,06:00-08:30,Monday,3.5,28,Recurring Corridor,0.95,1.322,bus_12c_1
+HIS_0422,Mayo Road,bus_mayo_road,Howrah Station,bus_howrah_station,08:30-11:00,Friday,12.6,56,Recurring Daily Peak,0.86,1.989,bus_s5
+HIS_0423,Minto Park,bus_minto_park,Science City,bus_science_city,20:00-22:30,Friday,3.4,22,Occasional,0.91,0.84,bus_ac12
+HIS_0424,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,11:00-16:30,Thursday,4.9,53,Recurring Corridor,0.86,0.006,bus_230_2
+HIS_0425,Majherhat,bus_majherhat,Mominpore,bus_mominpore,11:00-16:30,Tuesday,5.7,27,Recurring Corridor,0.82,0.006,bus_12ad
+HIS_0426,Esplanade,bus_esplanade,Kalighat,bus_kalighat,08:30-11:00,Friday,2.0,94,Recurring Daily Peak,0.81,0.288,bus_37a
+HIS_0427,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,08:30-11:00,Thursday,7.0,86,Recurring Daily Peak,0.34,1.079,bus_12a
+HIS_0428,Rashbihari Crossing,bus_rashbihari_crossing,Highland Park,bus_highland_park,08:30-11:00,Tuesday,6.1,48,Recurring Daily Peak,0.15,1.042,bus_ac24a
+HIS_0429,Hastings,bus_hastings,Esplanade,bus_esplanade,08:30-11:00,Sunday,1.1,15,Occasional,0.74,0.725,bus_12
+HIS_0430,Esplanade,bus_esplanade,PTS,bus_pts,11:00-16:30,Tuesday,1.1,52,Recurring Corridor,0.9,0.003,bus_ac20
+HIS_0431,Vivekananda Road,bus_vivekananda_road,Rabindra Sarovar,bus_rabindra_sarovar,11:00-16:30,Wednesday,3.6,22,Occasional,0.85,0.006,bus_234_1
+HIS_0432,Ballygunge Station,bus_ballygunge_station,Alipore Court,bus_alipore_court,08:30-11:00,Monday,5.5,75,Recurring Daily Peak,0.23,1.326,bus_18b_1
+HIS_0433,Hazra More,bus_hazra_more,Alipore Court,bus_alipore_court,11:00-16:30,Wednesday,7.2,23,Occasional,0.81,0.003,bus_18c

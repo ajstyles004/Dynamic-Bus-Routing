@@ -1,0 +1,46 @@
+{
+  "demand_scoring": [
+    "office_time_flag",
+    "total_passengers",
+    "requested_time_period",
+    "request_count",
+    "req_max_pax",
+    "historical_demand_freq",
+    "pax_per_request_ratio",
+    "req_mean_hour",
+    "cluster_time_window",
+    "hist_corridor_freq",
+    "hist_avg_detour_cost",
+    "hist_prior_acceptance_rate",
+    "day_type"
+  ],
+  "feasibility_prediction": [
+    "seat_margin",
+    "buses_needed_estimate",
+    "demand_score",
+    "hist_prior_acceptance_rate",
+    "total_passengers",
+    "route_max_seg_km",
+    "estimated_route_time_min",
+    "request_count"
+  ],
+  "detour_and_impact": [
+    "extra_distance_km",
+    "expected_occupancy_percent",
+    "detour_distance_ratio",
+    "added_stops_count",
+    "route_avg_seg_min"
+  ],
+  "operator_acceptance_ranker": [
+    "hist_prior_acceptance_rate",
+    "feasibility_score",
+    "seat_margin",
+    "buses_needed_estimate",
+    "demand_score",
+    "detour_cost_score",
+    "total_passengers",
+    "historical_demand_freq",
+    "impact_level",
+    "estimated_wait_time_min"
+  ]
+}

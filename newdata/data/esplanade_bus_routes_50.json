@@ -1,0 +1,3041 @@
+﻿[
+    {
+        "route_id":  "RT_001",
+        "route_code":  "78",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Barrackpore Court",
+                            "lat":  22.7674,
+                            "lon":  88.3712
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Chandni Chowk",
+                              "M.G. Road",
+                              "Girish Park",
+                              "Shyambazar",
+                              "Chiria More",
+                              "Dunlop",
+                              "Belghoria",
+                              "Sodepur",
+                              "Titagarh",
+                              "Barrackpore Court"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  25.4,
+        "baseline_travel_time_min":  78,
+        "uncertainty_buffer_min":  17.2,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.72,
+        "peak_occupancy_pct":  0.92,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Shyambazar",
+                                      "Dunlop",
+                                      "Sodepur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Street",
+                                      "Sinthi More",
+                                      "Khardah Station"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.84,
+                               "connectivity_gap_index":  0.58,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_002",
+        "route_code":  "AC-2",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "North-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Barasat",
+                            "lat":  22.7228,
+                            "lon":  88.4806
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Sealdah",
+                              "Maniktala",
+                              "Ultadanga",
+                              "Lake Town",
+                              "Bangur",
+                              "Baguiati",
+                              "Airport Gate 1",
+                              "Madhyamgram",
+                              "Barasat"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  27.8,
+        "baseline_travel_time_min":  82,
+        "uncertainty_buffer_min":  18,
+        "headway_min":  20,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.75,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Ultadanga",
+                                      "Airport Gate 1",
+                                      "Madhyamgram"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Street",
+                                      "Nagerbazar",
+                                      "Birati More"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.88,
+                               "connectivity_gap_index":  0.64,
+                               "avg_wait_tolerance_min":  15,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_003",
+        "route_code":  "46",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Kolkata Airport (Gate 1)",
+                            "lat":  22.642,
+                            "lon":  88.4312
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Chandni Chowk",
+                              "Central",
+                              "Girish Park",
+                              "Maniktala",
+                              "Ultadanga",
+                              "Lake Town",
+                              "Bangur",
+                              "Baguiati",
+                              "Kaikhali",
+                              "Kolkata Airport (Gate 1)"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  17.6,
+        "baseline_travel_time_min":  55,
+        "uncertainty_buffer_min":  12.1,
+        "headway_min":  12,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.7,
+        "peak_occupancy_pct":  0.88,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Maniktala",
+                                      "Ultadanga",
+                                      "Baguiati"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Kankurgachi",
+                                      "Dum Dum Park",
+                                      "Haldiram VIP Rd"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.86,
+                               "connectivity_gap_index":  0.52,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_004",
+        "route_code":  "AC-12",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Sapoorji Estate (New Town)",
+                            "lat":  22.5706,
+                            "lon":  88.5063
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Exide",
+                              "Park Circus",
+                              "Science City",
+                              "Chingrighata",
+                              "Technopolis",
+                              "Biswa Bangla Gate",
+                              "Narkel Bagan",
+                              "Eco Space",
+                              "Sapoorji Estate (New Town)"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  23.5,
+        "baseline_travel_time_min":  70,
+        "uncertainty_buffer_min":  15.4,
+        "headway_min":  18,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.74,
+        "peak_occupancy_pct":  0.91,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Circus",
+                                      "Science City",
+                                      "Biswa Bangla Gate"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Camac Street",
+                                      "Salt Lake Sector V",
+                                      "DLF Galleria"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.91,
+                               "connectivity_gap_index":  0.76,
+                               "avg_wait_tolerance_min":  15,
+                               "avg_extra_ride_tolerance_min":  11,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_005",
+        "route_code":  "14A",
+        "operator_type":  "WBTC_NonAC",
+        "corridor_zone":  "East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Karunamoyee (Salt Lake)",
+                            "lat":  22.5856,
+                            "lon":  88.4215
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Sealdah",
+                              "Beliaghata",
+                              "Phoolbagan",
+                              "Kankurgachi",
+                              "Tank No 8",
+                              "Baisakhi",
+                              "Karunamoyee (Salt Lake)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  12.4,
+        "baseline_travel_time_min":  44,
+        "uncertainty_buffer_min":  6.6,
+        "headway_min":  15,
+        "bus_capacity":  56,
+        "avg_occupancy_pct":  0.68,
+        "peak_occupancy_pct":  0.86,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Sealdah",
+                                      "Phoolbagan",
+                                      "Tank No 8"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Beleghata CIT More",
+                                      "City Centre 1",
+                                      "Central Park"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.78,
+                               "connectivity_gap_index":  0.55,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  46
+    },
+    {
+        "route_id":  "RT_006",
+        "route_code":  "S-12",
+        "operator_type":  "WBTC_NonAC",
+        "corridor_zone":  "East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Salt Lake Sector V (College More)",
+                            "lat":  22.5736,
+                            "lon":  88.4328
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Sealdah",
+                              "Beleghata",
+                              "EM Bypass",
+                              "Chingrighata",
+                              "Nicco Park",
+                              "SDF More",
+                              "Salt Lake Sector V (College More)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  14.2,
+        "baseline_travel_time_min":  48,
+        "uncertainty_buffer_min":  10.6,
+        "headway_min":  14,
+        "bus_capacity":  56,
+        "avg_occupancy_pct":  0.76,
+        "peak_occupancy_pct":  0.93,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Sealdah",
+                                      "Chingrighata",
+                                      "Nicco Park"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Street",
+                                      "Webel More",
+                                      "Wipro Crossing"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.89,
+                               "connectivity_gap_index":  0.62,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  46
+    },
+    {
+        "route_id":  "RT_007",
+        "route_code":  "AC-15",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Bantala IT Park",
+                            "lat":  22.5315,
+                            "lon":  88.498
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Sealdah",
+                              "Beleghata",
+                              "Chingrighata",
+                              "Dhapa",
+                              "Science City",
+                              "Bantala Leather Complex",
+                              "Bantala IT Park"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  19.8,
+        "baseline_travel_time_min":  62,
+        "uncertainty_buffer_min":  9.3,
+        "headway_min":  25,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.62,
+        "peak_occupancy_pct":  0.84,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Moulali",
+                                      "Chingrighata",
+                                      "Science City"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Circus",
+                                      "Sector V Ring Rd",
+                                      "Bantala Gate 2"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.74,
+                               "connectivity_gap_index":  0.81,
+                               "avg_wait_tolerance_min":  16,
+                               "avg_extra_ride_tolerance_min":  12,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_008",
+        "route_code":  "AC-1",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Jadavpur (8B)",
+                            "lat":  22.4955,
+                            "lon":  88.3709
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Maidan",
+                              "Rabindra Sadan",
+                              "Hazra",
+                              "Kalighat",
+                              "Rashbehari",
+                              "Gariahat",
+                              "Golpark",
+                              "Dhakuria",
+                              "Jadavpur (8B)"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  12.1,
+        "baseline_travel_time_min":  45,
+        "uncertainty_buffer_min":  9.9,
+        "headway_min":  12,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.77,
+        "peak_occupancy_pct":  0.92,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Street",
+                                      "Hazra",
+                                      "Gariahat"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Camac Street",
+                                      "Deshapriya Park",
+                                      "Selimpur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.9,
+                               "connectivity_gap_index":  0.44,
+                               "avg_wait_tolerance_min":  10,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_009",
+        "route_code":  "AC-5",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Garia Bus Stand",
+                            "lat":  22.466,
+                            "lon":  88.391
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Exide",
+                              "Hazra",
+                              "Gariahat",
+                              "Golpark",
+                              "Jadavpur",
+                              "Sulekha",
+                              "Baghajatin",
+                              "Garia Bus Stand"
+                          ],
+        "stop_count":  10,
+        "baseline_distance_km":  16.8,
+        "baseline_travel_time_min":  58,
+        "uncertainty_buffer_min":  12.8,
+        "headway_min":  15,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.75,
+        "peak_occupancy_pct":  0.91,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Exide",
+                                      "Gariahat",
+                                      "Jadavpur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Minto Park",
+                                      "Ballygunge Phari",
+                                      "Santoshpur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.87,
+                               "connectivity_gap_index":  0.53,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_010",
+        "route_code":  "AC-24",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "South-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Patuli",
+                            "lat":  22.473,
+                            "lon":  88.3895
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Exide",
+                              "Hazra",
+                              "Gariahat",
+                              "Kasba",
+                              "Ruby Hospital",
+                              "Kalikapur",
+                              "Ajay Nagar",
+                              "Patuli"
+                          ],
+        "stop_count":  10,
+        "baseline_distance_km":  17.5,
+        "baseline_travel_time_min":  60,
+        "uncertainty_buffer_min":  13.2,
+        "headway_min":  18,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.71,
+        "peak_occupancy_pct":  0.89,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Exide",
+                                      "Gariahat",
+                                      "Ruby Hospital"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Camac Street",
+                                      "Acropolis Mall",
+                                      "Baishnabghata"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.82,
+                               "connectivity_gap_index":  0.61,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_011",
+        "route_code":  "S-2",
+        "operator_type":  "WBTC_NonAC",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Kudghat (Tollygunge)",
+                            "lat":  22.4876,
+                            "lon":  88.3474
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Maidan",
+                              "Rabindra Sadan",
+                              "Hazra",
+                              "Rashbehari",
+                              "Tollygunge Phari",
+                              "Mahanayak Uttam Kumar",
+                              "Kudghat (Tollygunge)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  11.8,
+        "baseline_travel_time_min":  42,
+        "uncertainty_buffer_min":  6.3,
+        "headway_min":  12,
+        "bus_capacity":  56,
+        "avg_occupancy_pct":  0.73,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Street",
+                                      "Rashbehari",
+                                      "Tollygunge Phari"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Elgin Road",
+                                      "Southern Avenue",
+                                      "Netaji Nagar"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.81,
+                               "connectivity_gap_index":  0.49,
+                               "avg_wait_tolerance_min":  11,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  46
+    },
+    {
+        "route_id":  "RT_012",
+        "route_code":  "205",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Bansdroni",
+                            "lat":  22.4732,
+                            "lon":  88.3612
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Rabindra Sadan",
+                              "Hazra",
+                              "Kalighat",
+                              "Tollygunge",
+                              "Netaji Nagar",
+                              "Bansdroni"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  13.5,
+        "baseline_travel_time_min":  48,
+        "uncertainty_buffer_min":  10.6,
+        "headway_min":  10,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.76,
+        "peak_occupancy_pct":  0.94,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Rabindra Sadan",
+                                      "Kalighat",
+                                      "Tollygunge"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Bhawanipore",
+                                      "Ranikuthi",
+                                      "Naktala"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.83,
+                               "connectivity_gap_index":  0.56,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_013",
+        "route_code":  "L1",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Ramlal Bazar (Haltu)",
+                            "lat":  22.5015,
+                            "lon":  88.3898
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "AJC Bose Rd",
+                              "Hazra",
+                              "Rashbehari",
+                              "Gariahat",
+                              "Kasba",
+                              "Haltu",
+                              "Ramlal Bazar (Haltu)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  12.9,
+        "baseline_travel_time_min":  46,
+        "uncertainty_buffer_min":  6.9,
+        "headway_min":  14,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.66,
+        "peak_occupancy_pct":  0.85,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Hazra",
+                                      "Gariahat",
+                                      "Kasba"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Sarat Bose Rd",
+                                      "Garfa Main Rd",
+                                      "Purbachal"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.75,
+                               "connectivity_gap_index":  0.67,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_014",
+        "route_code":  "2/1",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Ballygunge Station",
+                            "lat":  22.5262,
+                            "lon":  88.3653
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "AJC Bose Rd",
+                              "Sarat Bose Rd",
+                              "Rashbehari",
+                              "Ekdalia",
+                              "Ballygunge Station"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  8.6,
+        "baseline_travel_time_min":  34,
+        "uncertainty_buffer_min":  5.1,
+        "headway_min":  12,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.64,
+        "peak_occupancy_pct":  0.82,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Street",
+                                      "Sarat Bose Rd",
+                                      "Rashbehari"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Camac Street",
+                                      "Lansdowne",
+                                      "Fern Road"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.72,
+                               "connectivity_gap_index":  0.46,
+                               "avg_wait_tolerance_min":  10,
+                               "avg_extra_ride_tolerance_min":  7,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_015",
+        "route_code":  "S-101/1",
+        "operator_type":  "Minibus",
+        "corridor_zone":  "South-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Garia Station",
+                            "lat":  22.4638,
+                            "lon":  88.4044
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Park Circus",
+                              "Ballygunge Phari",
+                              "Ruby Hospital",
+                              "Kalikapur",
+                              "Patuli",
+                              "Garia Station"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  18.2,
+        "baseline_travel_time_min":  62,
+        "uncertainty_buffer_min":  13.6,
+        "headway_min":  15,
+        "bus_capacity":  34,
+        "avg_occupancy_pct":  0.74,
+        "peak_occupancy_pct":  0.92,
+        "bus_access_class":  "Compact_Feeder_Access",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3.5,
+                                   "max_detour_time_min":  12,
+                                   "max_lateral_deviation_km":  1.5,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Circus",
+                                      "Ruby Hospital",
+                                      "Patuli"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "CIT Road",
+                                      "Anandapur",
+                                      "Panchasayar"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.8,
+                               "connectivity_gap_index":  0.72,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  32
+    },
+    {
+        "route_id":  "RT_016",
+        "route_code":  "47B",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Ruby Hospital (Kasba)",
+                            "lat":  22.5137,
+                            "lon":  88.4017
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Rabindra Sadan",
+                              "Hazra",
+                              "Rashbehari",
+                              "Gariahat",
+                              "Golpark",
+                              "Kasba",
+                              "Ruby Hospital (Kasba)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  13.2,
+        "baseline_travel_time_min":  49,
+        "uncertainty_buffer_min":  10.8,
+        "headway_min":  12,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.73,
+        "peak_occupancy_pct":  0.89,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Street",
+                                      "Gariahat",
+                                      "Kasba"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Minto Park",
+                                      "Ballygunge Place",
+                                      "Acropolis Mall"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.84,
+                               "connectivity_gap_index":  0.51,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_017",
+        "route_code":  "218",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Baruipur",
+                            "lat":  22.3596,
+                            "lon":  88.4316
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Park Circus",
+                              "Ballygunge",
+                              "Golpark",
+                              "Jadavpur",
+                              "Garia",
+                              "Kamalgazi",
+                              "Rajpur",
+                              "Sonarpur",
+                              "Baruipur"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  28.9,
+        "baseline_travel_time_min":  92,
+        "uncertainty_buffer_min":  20.2,
+        "headway_min":  16,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.79,
+        "peak_occupancy_pct":  0.95,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Park Circus",
+                                      "Jadavpur",
+                                      "Garia",
+                                      "Kamalgazi"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Street",
+                                      "Narendrapur",
+                                      "Subhasgram"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.89,
+                               "connectivity_gap_index":  0.74,
+                               "avg_wait_tolerance_min":  16,
+                               "avg_extra_ride_tolerance_min":  12,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_018",
+        "route_code":  "234/1",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Golf Green",
+                            "lat":  22.4932,
+                            "lon":  88.3607
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Rabindra Sadan",
+                              "Hazra",
+                              "Rashbehari",
+                              "Lake Gardens",
+                              "Prince Anwar Shah Rd",
+                              "Golf Green"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  11.2,
+        "baseline_travel_time_min":  40,
+        "uncertainty_buffer_min":  6,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.63,
+        "peak_occupancy_pct":  0.81,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Rabindra Sadan",
+                                      "Rashbehari",
+                                      "Prince Anwar Shah Rd"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Minto Park",
+                                      "South City Mall",
+                                      "Jodhpur Park"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.71,
+                               "connectivity_gap_index":  0.48,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_019",
+        "route_code":  "3B",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "New Alipore",
+                            "lat":  22.5094,
+                            "lon":  88.3346
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Rabindra Sadan",
+                              "Hazra",
+                              "Kalighat",
+                              "Chetla",
+                              "New Alipore"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  9.4,
+        "baseline_travel_time_min":  36,
+        "uncertainty_buffer_min":  5.4,
+        "headway_min":  14,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.61,
+        "peak_occupancy_pct":  0.8,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Rabindra Sadan",
+                                      "Kalighat",
+                                      "Chetla"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Alipore Zoo",
+                                      "Durgapur Bridge",
+                                      "Block B New Alipore"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.69,
+                               "connectivity_gap_index":  0.5,
+                               "avg_wait_tolerance_min":  11,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_020",
+        "route_code":  "AC-12D",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Joka (Diamond Park)",
+                            "lat":  22.4494,
+                            "lon":  88.3016
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Fort William",
+                              "Hastings",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Taratala",
+                              "Behala",
+                              "Sakher Bazar",
+                              "Thakurpukur",
+                              "Joka (Diamond Park)"
+                          ],
+        "stop_count":  10,
+        "baseline_distance_km":  16.9,
+        "baseline_travel_time_min":  56,
+        "uncertainty_buffer_min":  12.3,
+        "headway_min":  18,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.74,
+        "peak_occupancy_pct":  0.91,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Taratala",
+                                      "Behala",
+                                      "Thakurpukur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Street",
+                                      "Parnasree",
+                                      "IIM Joka"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.85,
+                               "connectivity_gap_index":  0.65,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_021",
+        "route_code":  "L3E",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Amtala",
+                            "lat":  22.3692,
+                            "lon":  88.2735
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Red Road",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Behala",
+                              "Thakurpukur",
+                              "Joka",
+                              "Pailan",
+                              "Bhasa",
+                              "Bishnupur",
+                              "Amtala"
+                          ],
+        "stop_count":  11,
+        "baseline_distance_km":  25.6,
+        "baseline_travel_time_min":  80,
+        "uncertainty_buffer_min":  17.6,
+        "headway_min":  20,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.77,
+        "peak_occupancy_pct":  0.93,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Behala",
+                                      "Thakurpukur",
+                                      "Pailan"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Taratala",
+                                      "Sarsuna",
+                                      "Bakrahati Rd"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.83,
+                               "connectivity_gap_index":  0.78,
+                               "avg_wait_tolerance_min":  16,
+                               "avg_extra_ride_tolerance_min":  12,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_022",
+        "route_code":  "12C",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Pailan",
+                            "lat":  22.4215,
+                            "lon":  88.2933
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Hastings",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Taratala",
+                              "Behala Chowrasta",
+                              "Sakher Bazar",
+                              "Thakurpukur",
+                              "Joka",
+                              "Pailan"
+                          ],
+        "stop_count":  10,
+        "baseline_distance_km":  19.4,
+        "baseline_travel_time_min":  64,
+        "uncertainty_buffer_min":  14.1,
+        "headway_min":  12,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.76,
+        "peak_occupancy_pct":  0.94,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Taratala",
+                                      "Thakurpukur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Alipore",
+                                      "Sarsuna",
+                                      "Silpara"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.84,
+                               "connectivity_gap_index":  0.66,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_023",
+        "route_code":  "18A",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Greenfield City (Maheshtala)",
+                            "lat":  22.4981,
+                            "lon":  88.2489
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Hastings",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Taratala",
+                              "Behala",
+                              "Behala Chowrasta",
+                              "Shakuntala Park",
+                              "Greenfield City (Maheshtala)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  16.2,
+        "baseline_travel_time_min":  54,
+        "uncertainty_buffer_min":  8.1,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.69,
+        "peak_occupancy_pct":  0.87,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Taratala",
+                                      "Behala Chowrasta"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Brace Bridge",
+                                      "Sarsuna",
+                                      "Batanagar"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.76,
+                               "connectivity_gap_index":  0.71,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_024",
+        "route_code":  "AC-4",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Parnasree",
+                            "lat":  22.5063,
+                            "lon":  88.3049
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Hastings",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Majerhat",
+                              "Taratala",
+                              "Parnasree"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  11.6,
+        "baseline_travel_time_min":  42,
+        "uncertainty_buffer_min":  6.3,
+        "headway_min":  18,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.67,
+        "peak_occupancy_pct":  0.85,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Mominpur",
+                                      "Taratala"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "New Alipore",
+                                      "Behala Tram Depot",
+                                      "Parnasree Pally"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.73,
+                               "connectivity_gap_index":  0.59,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_025",
+        "route_code":  "77A",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Budge Budge",
+                            "lat":  22.4687,
+                            "lon":  88.1818
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Hastings",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Taratala",
+                              "Brace Bridge",
+                              "Maheshtala",
+                              "Batanagar",
+                              "Nangi",
+                              "Budge Budge"
+                          ],
+        "stop_count":  10,
+        "baseline_distance_km":  24.7,
+        "baseline_travel_time_min":  78,
+        "uncertainty_buffer_min":  11.7,
+        "headway_min":  20,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.73,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Mominpur",
+                                      "Taratala",
+                                      "Batanagar"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Garden Reach",
+                                      "Akra",
+                                      "Birlapur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.79,
+                               "connectivity_gap_index":  0.8,
+                               "avg_wait_tolerance_min":  16,
+                               "avg_extra_ride_tolerance_min":  12,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_026",
+        "route_code":  "75",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Roypur (Bakrahat)",
+                            "lat":  22.408,
+                            "lon":  88.234
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Babughat",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Behala",
+                              "Thakurpukur",
+                              "Bakrahat",
+                              "Roypur (Bakrahat)"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  23.1,
+        "baseline_travel_time_min":  74,
+        "uncertainty_buffer_min":  11.1,
+        "headway_min":  25,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.65,
+        "peak_occupancy_pct":  0.83,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Behala",
+                                      "Thakurpukur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Sarsuna",
+                                      "Joka",
+                                      "Khariberia"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.7,
+                               "connectivity_gap_index":  0.84,
+                               "avg_wait_tolerance_min":  18,
+                               "avg_extra_ride_tolerance_min":  12,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_027",
+        "route_code":  "12",
+        "operator_type":  "Minibus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Badartala (Metiabruz)",
+                            "lat":  22.5482,
+                            "lon":  88.2736
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Babughat",
+                              "Hastings",
+                              "Kidderpore",
+                              "Khidirpur Crossing",
+                              "Garden Reach",
+                              "Metiabruz",
+                              "Badartala (Metiabruz)"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  11.3,
+        "baseline_travel_time_min":  41,
+        "uncertainty_buffer_min":  9,
+        "headway_min":  10,
+        "bus_capacity":  34,
+        "avg_occupancy_pct":  0.78,
+        "peak_occupancy_pct":  0.95,
+        "bus_access_class":  "Compact_Feeder_Access",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2.5,
+                                   "max_detour_time_min":  12,
+                                   "max_lateral_deviation_km":  1.5,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Hastings",
+                                      "Kidderpore",
+                                      "Garden Reach"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Watgunge",
+                                      "Dock East",
+                                      "Santoshpur Garden Reach"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.85,
+                               "connectivity_gap_index":  0.69,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  32
+    },
+    {
+        "route_id":  "RT_028",
+        "route_code":  "37",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Dhakuria",
+                            "lat":  22.5064,
+                            "lon":  88.3676
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Hastings",
+                              "Kidderpore",
+                              "Taratala",
+                              "New Alipore",
+                              "Tollygunge Phari",
+                              "Prince Anwar Shah Rd",
+                              "Jadavpur Thana",
+                              "Dhakuria"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  14.8,
+        "baseline_travel_time_min":  52,
+        "uncertainty_buffer_min":  7.8,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.68,
+        "peak_occupancy_pct":  0.86,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "New Alipore",
+                                      "Tollygunge Phari"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Chetla",
+                                      "Lake Gardens",
+                                      "Selimpur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.74,
+                               "connectivity_gap_index":  0.54,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_029",
+        "route_code":  "21",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "South-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Sakher Bazar (Barisha)",
+                            "lat":  22.4774,
+                            "lon":  88.3106
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Hastings",
+                              "Kidderpore",
+                              "Mominpur",
+                              "Taratala",
+                              "Behala Tram Depot",
+                              "Behala Chowrasta",
+                              "Sakher Bazar (Barisha)"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  13.9,
+        "baseline_travel_time_min":  49,
+        "uncertainty_buffer_min":  10.8,
+        "headway_min":  14,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.71,
+        "peak_occupancy_pct":  0.88,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Kidderpore",
+                                      "Taratala",
+                                      "Behala Chowrasta"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Parnasree",
+                                      "Sarsuna",
+                                      "Silpara"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.77,
+                               "connectivity_gap_index":  0.57,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_030",
+        "route_code":  "230",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Agarpara Station",
+                            "lat":  22.6836,
+                            "lon":  88.3834
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Moulali",
+                              "Sealdah",
+                              "Maniktala",
+                              "Shyambazar",
+                              "Dunlop",
+                              "Belghoria",
+                              "Agarpara Station"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  19.6,
+        "baseline_travel_time_min":  64,
+        "uncertainty_buffer_min":  14.1,
+        "headway_min":  14,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.73,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Moulali",
+                                      "Sealdah",
+                                      "Shyambazar",
+                                      "Dunlop"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "College Street",
+                                      "Sinthi More",
+                                      "Kamarhati"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.82,
+                               "connectivity_gap_index":  0.55,
+                               "avg_wait_tolerance_min":  13,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_031",
+        "route_code":  "30",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Madhyamgram",
+                            "lat":  22.6924,
+                            "lon":  88.4653
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "M.G. Road",
+                              "Maniktala",
+                              "Ultadanga",
+                              "Shyambazar",
+                              "Nagerbazar",
+                              "Airport",
+                              "Birati",
+                              "Madhyamgram"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  21.4,
+        "baseline_travel_time_min":  68,
+        "uncertainty_buffer_min":  15,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.74,
+        "peak_occupancy_pct":  0.91,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Maniktala",
+                                      "Shyambazar",
+                                      "Airport"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Belgachia",
+                                      "Dum Dum Cantonment",
+                                      "Michael Nagar"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.83,
+                               "connectivity_gap_index":  0.62,
+                               "avg_wait_tolerance_min":  14,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_032",
+        "route_code":  "30A",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Sinthi More",
+                            "lat":  22.6266,
+                            "lon":  88.3773
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "M.G. Road",
+                              "College Street",
+                              "Maniktala",
+                              "Shyambazar",
+                              "Chiria More",
+                              "Sinthi More"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  9.8,
+        "baseline_travel_time_min":  38,
+        "uncertainty_buffer_min":  5.7,
+        "headway_min":  12,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.69,
+        "peak_occupancy_pct":  0.87,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "M.G. Road",
+                                      "Shyambazar",
+                                      "Chiria More"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Girish Park",
+                                      "Paikpara",
+                                      "Baranagar"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.76,
+                               "connectivity_gap_index":  0.45,
+                               "avg_wait_tolerance_min":  11,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_033",
+        "route_code":  "34",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Dakshineswar (Ariadaha)",
+                            "lat":  22.6548,
+                            "lon":  88.3636
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Chandni Chowk",
+                              "Central",
+                              "Girish Park",
+                              "Shyambazar",
+                              "Chiria More",
+                              "Dunlop",
+                              "Ariadaha",
+                              "Dakshineswar (Ariadaha)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  14.6,
+        "baseline_travel_time_min":  50,
+        "uncertainty_buffer_min":  11,
+        "headway_min":  14,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.72,
+        "peak_occupancy_pct":  0.89,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Girish Park",
+                                      "Shyambazar",
+                                      "Dunlop"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Sobhabazar",
+                                      "Tobin Road",
+                                      "Bally Halt"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.8,
+                               "connectivity_gap_index":  0.53,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_034",
+        "route_code":  "34C",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Noapara (Baranagar)",
+                            "lat":  22.6401,
+                            "lon":  88.3838
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Moulali",
+                              "Sealdah",
+                              "Maniktala",
+                              "Shyambazar",
+                              "Sinthi",
+                              "Baranagar",
+                              "Noapara (Baranagar)"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  13.1,
+        "baseline_travel_time_min":  46,
+        "uncertainty_buffer_min":  6.9,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.67,
+        "peak_occupancy_pct":  0.85,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Sealdah",
+                                      "Shyambazar",
+                                      "Sinthi"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Rajabazar",
+                                      "Dunlop",
+                                      "Tobin Road"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.74,
+                               "connectivity_gap_index":  0.58,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_035",
+        "route_code":  "214",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Sajirhat",
+                            "lat":  22.6884,
+                            "lon":  88.4235
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Babughat",
+                              "C.R. Avenue",
+                              "Shyambazar",
+                              "Dunlop",
+                              "Belghoria",
+                              "Sodepur",
+                              "New Barrackpore",
+                              "Sajirhat"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  23.2,
+        "baseline_travel_time_min":  72,
+        "uncertainty_buffer_min":  10.8,
+        "headway_min":  18,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.7,
+        "peak_occupancy_pct":  0.88,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Shyambazar",
+                                      "Dunlop",
+                                      "Sodepur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "BT College",
+                                      "Madhyamgram Chowmatha",
+                                      "Ghola"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.77,
+                               "connectivity_gap_index":  0.73,
+                               "avg_wait_tolerance_min":  15,
+                               "avg_extra_ride_tolerance_min":  11,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_036",
+        "route_code":  "217",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Narayanpur (Rajarhat)",
+                            "lat":  22.6339,
+                            "lon":  88.4596
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Babughat",
+                              "C.R. Avenue",
+                              "Maniktala",
+                              "Ultadanga",
+                              "Lake Town",
+                              "Baguiati",
+                              "Kaikhali",
+                              "Narayanpur (Rajarhat)"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  19.5,
+        "baseline_travel_time_min":  62,
+        "uncertainty_buffer_min":  13.6,
+        "headway_min":  16,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.72,
+        "peak_occupancy_pct":  0.89,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Ultadanga",
+                                      "Baguiati",
+                                      "Kaikhali"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Kestopur",
+                                      "Chinar Park",
+                                      "Gopalpur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.81,
+                               "connectivity_gap_index":  0.75,
+                               "avg_wait_tolerance_min":  15,
+                               "avg_extra_ride_tolerance_min":  11,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_037",
+        "route_code":  "79D",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North-East",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Michael Nagar",
+                            "lat":  22.6685,
+                            "lon":  88.4368
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Babughat",
+                              "C.R. Avenue",
+                              "Shyambazar",
+                              "Nagerbazar",
+                              "Dum Dum Park",
+                              "Airport Gate 2",
+                              "Michael Nagar"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  19.1,
+        "baseline_travel_time_min":  60,
+        "uncertainty_buffer_min":  13.2,
+        "headway_min":  18,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.66,
+        "peak_occupancy_pct":  0.84,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Shyambazar",
+                                      "Nagerbazar",
+                                      "Airport Gate 2"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Jessore Road",
+                                      "Birati",
+                                      "Durganagar"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.73,
+                               "connectivity_gap_index":  0.68,
+                               "avg_wait_tolerance_min":  15,
+                               "avg_extra_ride_tolerance_min":  10,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_038",
+        "route_code":  "S-10",
+        "operator_type":  "WBTC_NonAC",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Nabanna (Shibpur)",
+                            "lat":  22.5624,
+                            "lon":  88.3164
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Mayo Road",
+                              "P.T.S.",
+                              "Vidyasagar Setu",
+                              "Mandirtala",
+                              "Nabanna (Shibpur)"
+                          ],
+        "stop_count":  6,
+        "baseline_distance_km":  6.8,
+        "baseline_travel_time_min":  24,
+        "uncertainty_buffer_min":  3.6,
+        "headway_min":  12,
+        "bus_capacity":  56,
+        "avg_occupancy_pct":  0.74,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "P.T.S.",
+                                      "Mandirtala"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Park Street",
+                                      "Hastings",
+                                      "Shibpur Tram Depot"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.86,
+                               "connectivity_gap_index":  0.42,
+                               "avg_wait_tolerance_min":  10,
+                               "avg_extra_ride_tolerance_min":  7,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  46
+    },
+    {
+        "route_id":  "RT_039",
+        "route_code":  "1",
+        "operator_type":  "Minibus",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Bandhaghat (Salkia)",
+                            "lat":  22.6015,
+                            "lon":  88.3484
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "B.B.D. Bag",
+                              "Strand Road",
+                              "Burrabazar",
+                              "Howrah Station",
+                              "Golabari",
+                              "Salkia",
+                              "Bandhaghat (Salkia)"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  7.9,
+        "baseline_travel_time_min":  32,
+        "uncertainty_buffer_min":  7,
+        "headway_min":  10,
+        "bus_capacity":  34,
+        "avg_occupancy_pct":  0.75,
+        "peak_occupancy_pct":  0.93,
+        "bus_access_class":  "Compact_Feeder_Access",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2.5,
+                                   "max_detour_time_min":  12,
+                                   "max_lateral_deviation_km":  1.5,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "B.B.D. Bag",
+                                      "Howrah Station",
+                                      "Salkia"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "M.G. Road",
+                                      "Howrah AC Market",
+                                      "Ghusuri"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.8,
+                               "connectivity_gap_index":  0.47,
+                               "avg_wait_tolerance_min":  10,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  32
+    },
+    {
+        "route_id":  "RT_040",
+        "route_code":  "3",
+        "operator_type":  "Minibus",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Kadamtala (Howrah)",
+                            "lat":  22.5892,
+                            "lon":  88.3095
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Mission Row",
+                              "B.B.D. Bag",
+                              "Howrah Station",
+                              "Howrah Maidan",
+                              "Panchanantala",
+                              "Kadamtala (Howrah)"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  8.8,
+        "baseline_travel_time_min":  35,
+        "uncertainty_buffer_min":  7.7,
+        "headway_min":  12,
+        "bus_capacity":  34,
+        "avg_occupancy_pct":  0.72,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Compact_Feeder_Access",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2.5,
+                                   "max_detour_time_min":  12,
+                                   "max_lateral_deviation_km":  1.5,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "B.B.D. Bag",
+                                      "Howrah Station",
+                                      "Howrah Maidan"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Dalhousie",
+                                      "Tikiapara",
+                                      "Bantra"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.78,
+                               "connectivity_gap_index":  0.51,
+                               "avg_wait_tolerance_min":  11,
+                               "avg_extra_ride_tolerance_min":  8,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  32
+    },
+    {
+        "route_id":  "RT_041",
+        "route_code":  "52",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Ramrajatala",
+                            "lat":  22.5801,
+                            "lon":  88.3018
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "B.B.D. Bag",
+                              "Howrah Station",
+                              "Howrah Maidan",
+                              "Betor",
+                              "Santragachi More",
+                              "Ramrajatala"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  10.4,
+        "baseline_travel_time_min":  40,
+        "uncertainty_buffer_min":  8.8,
+        "headway_min":  15,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.7,
+        "peak_occupancy_pct":  0.88,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Howrah Station",
+                                      "Howrah Maidan",
+                                      "Betor"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Shibpur",
+                                      "Ichapur",
+                                      "Kona More"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.75,
+                               "connectivity_gap_index":  0.56,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    },
+    {
+        "route_id":  "RT_042",
+        "route_code":  "55",
+        "operator_type":  "Minibus",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Botanical Garden (Shibpur)",
+                            "lat":  22.5594,
+                            "lon":  88.3054
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "B.B.D. Bag",
+                              "Barabazar",
+                              "Howrah Station",
+                              "Howrah Maidan",
+                              "Mandirtala",
+                              "Shibpur",
+                              "Botanical Garden (Shibpur)"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  9.7,
+        "baseline_travel_time_min":  38,
+        "uncertainty_buffer_min":  5.7,
+        "headway_min":  14,
+        "bus_capacity":  34,
+        "avg_occupancy_pct":  0.68,
+        "peak_occupancy_pct":  0.86,
+        "bus_access_class":  "Compact_Feeder_Access",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2.5,
+                                   "max_detour_time_min":  12,
+                                   "max_lateral_deviation_km":  1.5,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Howrah Station",
+                                      "Howrah Maidan",
+                                      "Mandirtala"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Nabanna",
+                                      "Bataitola",
+                                      "IIEST Shibpur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.73,
+                               "connectivity_gap_index":  0.6,
+                               "avg_wait_tolerance_min":  12,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  32
+    },
+    {
+        "route_id":  "RT_043",
+        "route_code":  "AC-20",
+        "operator_type":  "WBTC_AC",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Santragachi Station",
+                            "lat":  22.5831,
+                            "lon":  88.2827
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Park Street",
+                              "Rabindra Sadan",
+                              "P.T.S.",
+                              "Vidyasagar Setu",
+                              "Mandirtala",
+                              "Kona Expressway",
+                              "Santragachi Station"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  12.6,
+        "baseline_travel_time_min":  38,
+        "uncertainty_buffer_min":  5.7,
+        "headway_min":  20,
+        "bus_capacity":  46,
+        "avg_occupancy_pct":  0.76,
+        "peak_occupancy_pct":  0.92,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  3,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  7
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Rabindra Sadan",
+                                      "Vidyasagar Setu",
+                                      "Mandirtala"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Exide",
+                                      "Nabanna",
+                                      "Salap More"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.88,
+                               "connectivity_gap_index":  0.63,
+                               "avg_wait_tolerance_min":  13,
+                               "avg_extra_ride_tolerance_min":  9,
+                               "equity_priority_zone":  "Medium"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  68
+    },
+    {
+        "route_id":  "RT_044",
+        "route_code":  "E-6",
+        "operator_type":  "WBTC_Express",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Amta",
+                            "lat":  22.5764,
+                            "lon":  88.0124
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Exide",
+                              "P.T.S.",
+                              "Vidyasagar Setu",
+                              "Santragachi",
+                              "Ankurhati",
+                              "Dhulagarh",
+                              "Bargachia",
+                              "Amta"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  45.2,
+        "baseline_travel_time_min":  105,
+        "uncertainty_buffer_min":  10.5,
+        "headway_min":  30,
+        "bus_capacity":  52,
+        "avg_occupancy_pct":  0.71,
+        "peak_occupancy_pct":  0.88,
+        "bus_access_class":  "Major_Arterial_Only",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4.5,
+                                   "max_detour_time_min":  8,
+                                   "max_lateral_deviation_km":  0.8,
+                                   "max_onboard_delay_min":  5
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Santragachi",
+                                      "Dhulagarh",
+                                      "Bargachia"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Kona",
+                                      "Ranihati",
+                                      "Jagatballavpur"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.79,
+                               "connectivity_gap_index":  0.86,
+                               "avg_wait_tolerance_min":  18,
+                               "avg_extra_ride_tolerance_min":  14,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Low",
+        "est_operating_cost_inr_per_km":  54
+    },
+    {
+        "route_id":  "RT_045",
+        "route_code":  "E-7",
+        "operator_type":  "WBTC_Express",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Bagnan",
+                            "lat":  22.4648,
+                            "lon":  87.9718
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "P.T.S.",
+                              "Vidyasagar Setu",
+                              "Kona Expressway",
+                              "Dhulagarh",
+                              "Ranihati",
+                              "Uluberia",
+                              "Kulgachia",
+                              "Bagnan"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  52.4,
+        "baseline_travel_time_min":  115,
+        "uncertainty_buffer_min":  11.5,
+        "headway_min":  35,
+        "bus_capacity":  52,
+        "avg_occupancy_pct":  0.73,
+        "peak_occupancy_pct":  0.89,
+        "bus_access_class":  "Major_Arterial_Only",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4.5,
+                                   "max_detour_time_min":  8,
+                                   "max_lateral_deviation_km":  0.8,
+                                   "max_onboard_delay_min":  5
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Vidyasagar Setu",
+                                      "Dhulagarh",
+                                      "Uluberia"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Santragachi",
+                                      "Panchla",
+                                      "Bauria"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.81,
+                               "connectivity_gap_index":  0.88,
+                               "avg_wait_tolerance_min":  20,
+                               "avg_extra_ride_tolerance_min":  15,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Low",
+        "est_operating_cost_inr_per_km":  54
+    },
+    {
+        "route_id":  "RT_046",
+        "route_code":  "E-12",
+        "operator_type":  "WBTC_Express",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Udaynarayanpur",
+                            "lat":  22.7165,
+                            "lon":  87.981
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Vidyasagar Setu",
+                              "Santragachi",
+                              "Domjur",
+                              "Bargachia",
+                              "Munshirhat",
+                              "Udaynarayanpur"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  54,
+        "baseline_travel_time_min":  120,
+        "uncertainty_buffer_min":  12,
+        "headway_min":  40,
+        "bus_capacity":  52,
+        "avg_occupancy_pct":  0.64,
+        "peak_occupancy_pct":  0.82,
+        "bus_access_class":  "Major_Arterial_Only",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4.5,
+                                   "max_detour_time_min":  8,
+                                   "max_lateral_deviation_km":  0.8,
+                                   "max_onboard_delay_min":  5
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Santragachi",
+                                      "Domjur",
+                                      "Bargachia"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Salap",
+                                      "Makarah",
+                                      "Jangipara Crossing"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.68,
+                               "connectivity_gap_index":  0.9,
+                               "avg_wait_tolerance_min":  20,
+                               "avg_extra_ride_tolerance_min":  15,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Low",
+        "est_operating_cost_inr_per_km":  54
+    },
+    {
+        "route_id":  "RT_047",
+        "route_code":  "E-13",
+        "operator_type":  "WBTC_Express",
+        "corridor_zone":  "North-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Jangipara",
+                            "lat":  22.7351,
+                            "lon":  88.0574
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Vidyasagar Setu",
+                              "Santragachi",
+                              "Salap",
+                              "Domjur",
+                              "Jagatballavpur",
+                              "Jangipara"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  44.8,
+        "baseline_travel_time_min":  102,
+        "uncertainty_buffer_min":  10.2,
+        "headway_min":  35,
+        "bus_capacity":  52,
+        "avg_occupancy_pct":  0.66,
+        "peak_occupancy_pct":  0.84,
+        "bus_access_class":  "Major_Arterial_Only",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4.5,
+                                   "max_detour_time_min":  8,
+                                   "max_lateral_deviation_km":  0.8,
+                                   "max_onboard_delay_min":  5
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Santragachi",
+                                      "Salap",
+                                      "Domjur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Ankurhati",
+                                      "Begampur",
+                                      "Krishnanagar More"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.7,
+                               "connectivity_gap_index":  0.85,
+                               "avg_wait_tolerance_min":  18,
+                               "avg_extra_ride_tolerance_min":  14,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Low",
+        "est_operating_cost_inr_per_km":  54
+    },
+    {
+        "route_id":  "RT_048",
+        "route_code":  "E-14",
+        "operator_type":  "WBTC_Express",
+        "corridor_zone":  "North-West",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Furfura Sharif",
+                            "lat":  22.7523,
+                            "lon":  88.1496
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "C.R. Avenue",
+                              "Shyambazar",
+                              "Dunlop",
+                              "Dakshineswar",
+                              "Bally",
+                              "Dankuni",
+                              "Chanditala",
+                              "Furfura Sharif"
+                          ],
+        "stop_count":  9,
+        "baseline_distance_km":  39.5,
+        "baseline_travel_time_min":  95,
+        "uncertainty_buffer_min":  14.2,
+        "headway_min":  30,
+        "bus_capacity":  52,
+        "avg_occupancy_pct":  0.72,
+        "peak_occupancy_pct":  0.9,
+        "bus_access_class":  "Major_Arterial_Only",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4.5,
+                                   "max_detour_time_min":  8,
+                                   "max_lateral_deviation_km":  0.8,
+                                   "max_onboard_delay_min":  5
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Shyambazar",
+                                      "Dunlop",
+                                      "Dankuni"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Sinthi",
+                                      "Bally Halt",
+                                      "Janai Road"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.77,
+                               "connectivity_gap_index":  0.82,
+                               "avg_wait_tolerance_min":  18,
+                               "avg_extra_ride_tolerance_min":  13,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Medium",
+        "est_operating_cost_inr_per_km":  54
+    },
+    {
+        "route_id":  "RT_049",
+        "route_code":  "E-15",
+        "operator_type":  "WBTC_Express",
+        "corridor_zone":  "West_Howrah",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Gadiara",
+                            "lat":  22.216,
+                            "lon":  88.046
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Vidyasagar Setu",
+                              "Kona Expressway",
+                              "Dhulagarh",
+                              "Uluberia",
+                              "Shyampur",
+                              "Gadiara"
+                          ],
+        "stop_count":  7,
+        "baseline_distance_km":  68.5,
+        "baseline_travel_time_min":  145,
+        "uncertainty_buffer_min":  14.5,
+        "headway_min":  45,
+        "bus_capacity":  52,
+        "avg_occupancy_pct":  0.63,
+        "peak_occupancy_pct":  0.81,
+        "bus_access_class":  "Major_Arterial_Only",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  4.5,
+                                   "max_detour_time_min":  8,
+                                   "max_lateral_deviation_km":  0.8,
+                                   "max_onboard_delay_min":  5
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Dhulagarh",
+                                      "Uluberia",
+                                      "Shyampur"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "Panchla",
+                                      "Bagnan More",
+                                      "Garchumuk"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.66,
+                               "connectivity_gap_index":  0.92,
+                               "avg_wait_tolerance_min":  22,
+                               "avg_extra_ride_tolerance_min":  15,
+                               "equity_priority_zone":  "High"
+                           },
+        "traffic_congestion_risk":  "Low",
+        "est_operating_cost_inr_per_km":  54
+    },
+    {
+        "route_id":  "RT_050",
+        "route_code":  "2B",
+        "operator_type":  "Private_Bus",
+        "corridor_zone":  "North",
+        "origin":  {
+                       "stop_name":  "Esplanade",
+                       "lat":  22.5646,
+                       "lon":  88.3519
+                   },
+        "destination":  {
+                            "stop_name":  "Bagbazar",
+                            "lat":  22.6042,
+                            "lon":  88.3662
+                        },
+        "stop_sequence":  [
+                              "Esplanade",
+                              "Chandni Chowk",
+                              "Central",
+                              "M.G. Road",
+                              "Girish Park",
+                              "Sobhabazar",
+                              "Shyambazar",
+                              "Bagbazar"
+                          ],
+        "stop_count":  8,
+        "baseline_distance_km":  6.9,
+        "baseline_travel_time_min":  28,
+        "uncertainty_buffer_min":  6.2,
+        "headway_min":  10,
+        "bus_capacity":  58,
+        "avg_occupancy_pct":  0.71,
+        "peak_occupancy_pct":  0.89,
+        "bus_access_class":  "Standard_City_Corridor",
+        "detour_constraints":  {
+                                   "max_detour_distance_km":  2,
+                                   "max_detour_time_min":  10,
+                                   "max_lateral_deviation_km":  1.2,
+                                   "max_onboard_delay_min":  8
+                               },
+        "recovery_rejoin_stops":  [
+                                      "Central",
+                                      "Girish Park",
+                                      "Shyambazar"
+                                  ],
+        "candidate_detour_hubs":  [
+                                      "B.B.D. Bag",
+                                      "Kumartuli",
+                                      "Hatibagan"
+                                  ],
+        "demand_profile":  {
+                               "historical_demand_score":  0.79,
+                               "connectivity_gap_index":  0.4,
+                               "avg_wait_tolerance_min":  10,
+                               "avg_extra_ride_tolerance_min":  7,
+                               "equity_priority_zone":  "Standard"
+                           },
+        "traffic_congestion_risk":  "High",
+        "est_operating_cost_inr_per_km":  42
+    }
+]

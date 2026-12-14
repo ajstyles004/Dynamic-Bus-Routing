@@ -1,0 +1,192 @@
+{
+  "selected_features": {
+    "demand_scoring": [
+      "office_time_flag",
+      "total_passengers",
+      "requested_time_period",
+      "request_count",
+      "req_max_pax",
+      "historical_demand_freq",
+      "pax_per_request_ratio",
+      "req_mean_hour",
+      "cluster_time_window",
+      "hist_corridor_freq",
+      "hist_avg_detour_cost",
+      "hist_prior_acceptance_rate",
+      "day_type"
+    ],
+    "feasibility_prediction": [
+      "seat_margin",
+      "buses_needed_estimate",
+      "demand_score",
+      "hist_prior_acceptance_rate",
+      "total_passengers",
+      "route_max_seg_km",
+      "estimated_route_time_min",
+      "request_count"
+    ],
+    "detour_and_impact": [
+      "extra_distance_km",
+      "expected_occupancy_percent",
+      "detour_distance_ratio",
+      "added_stops_count",
+      "route_avg_seg_min"
+    ],
+    "operator_acceptance_ranker": [
+      "hist_prior_acceptance_rate",
+      "feasibility_score",
+      "seat_margin",
+      "buses_needed_estimate",
+      "demand_score",
+      "detour_cost_score",
+      "total_passengers",
+      "historical_demand_freq",
+      "impact_level",
+      "estimated_wait_time_min"
+    ]
+  },
+  "demand_score_regression": {
+    "selected_model": "XGBRegressor",
+    "feature_count": 13,
+    "candidates": {
+      "Ridge": {
+        "mae": 0.0082,
+        "rmse": 0.0191
+      },
+      "RandomForestRegressor": {
+        "mae": 0.0144,
+        "rmse": 0.0232
+      },
+      "XGBRegressor": {
+        "mae": 0.0093,
+        "rmse": 0.0176
+      }
+    }
+  },
+  "demand_priority_classification": {
+    "selected_model": "LogisticRegression",
+    "feature_count": 13,
+    "candidates": {
+      "LogisticRegression": {
+        "accuracy": 0.9689,
+        "macro_f1": 0.9602,
+        "roc_auc_ovr": 0.9964
+      },
+      "RandomForestClassifier": {
+        "accuracy": 0.9489,
+        "macro_f1": 0.9358,
+        "roc_auc_ovr": 0.9932
+      },
+      "XGBClassifier": {
+        "accuracy": 0.96,
+        "macro_f1": 0.9496,
+        "roc_auc_ovr": 0.9949
+      }
+    }
+  },
+  "feasibility_classification": {
+    "selected_model": "LogisticRegression",
+    "feature_count": 8,
+    "candidates": {
+      "LogisticRegression": {
+        "accuracy": 0.989,
+        "precision": 0.9891,
+        "recall": 0.9934,
+        "f1": 0.9912,
+        "roc_auc": 0.9989,
+        "confusion_matrix": [
+          [
+            266,
+            5
+          ],
+          [
+            3,
+            452
+          ]
+        ]
+      },
+      "RandomForestClassifier": {
+        "accuracy": 0.9876,
+        "precision": 0.9848,
+        "recall": 0.9956,
+        "f1": 0.9902,
+        "roc_auc": 0.9996,
+        "confusion_matrix": [
+          [
+            264,
+            7
+          ],
+          [
+            2,
+            453
+          ]
+        ]
+      },
+      "LGBMClassifier": {
+        "accuracy": 0.9848,
+        "precision": 0.9868,
+        "recall": 0.989,
+        "f1": 0.9879,
+        "roc_auc": 0.9995,
+        "confusion_matrix": [
+          [
+            265,
+            6
+          ],
+          [
+            5,
+            450
+          ]
+        ]
+      }
+    }
+  },
+  "detour_cost_regression": {
+    "selected_model": "Ridge",
+    "feature_count": 5,
+    "candidates": {
+      "Ridge": {
+        "mae": 0.0065,
+        "rmse": 0.0116,
+        "mape_pct": 0.65
+      },
+      "RandomForestRegressor": {
+        "mae": 0.0237,
+        "rmse": 0.0726,
+        "mape_pct": 1.14
+      },
+      "XGBRegressor": {
+        "mae": 0.0209,
+        "rmse": 0.0671,
+        "mape_pct": 1.31
+      }
+    }
+  },
+  "impact_classification": {
+    "selected_model": "RandomForestClassifier",
+    "feature_count": 5,
+    "accuracy": 0.9807,
+    "weighted_f1": 0.9799
+  },
+  "operator_acceptance_ranker": {
+    "selected_model": "LogisticRegression",
+    "feature_count": 10,
+    "candidates": {
+      "LogisticRegression": {
+        "accuracy": 0.96,
+        "f1": 0.9686,
+        "roc_auc": 0.9903
+      },
+      "RandomForestClassifier": {
+        "accuracy": 0.9644,
+        "f1": 0.9721,
+        "roc_auc": 0.9862
+      },
+      "LGBMClassifier": {
+        "accuracy": 0.9689,
+        "f1": 0.9756,
+        "roc_auc": 0.9882
+      }
+    }
+  }
+}

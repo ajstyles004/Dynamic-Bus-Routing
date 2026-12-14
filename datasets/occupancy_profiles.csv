@@ -1,0 +1,481 @@
+profile_id,route_id,route_name,route_type,corridor_zone,time_slot,slot_description,day_type,occupancy_profile,expected_occupancy_percent,office_time_flag,normal_time_flag,available_capacity_factor
+OCC_0001,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0002,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0003,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0004,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0005,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0006,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0007,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0008,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0009,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0010,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0011,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0012,bus_78,78,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0013,bus_ac20,AC-20,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0014,bus_ac20,AC-20,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0015,bus_ac20,AC-20,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0016,bus_ac20,AC-20,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0017,bus_ac20,AC-20,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0018,bus_ac20,AC-20,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0019,bus_ac20,AC-20,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0020,bus_ac20,AC-20,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0021,bus_ac20,AC-20,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0022,bus_ac20,AC-20,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0023,bus_ac20,AC-20,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0024,bus_ac20,AC-20,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0025,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0026,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0027,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0028,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0029,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0030,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0031,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0032,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),13,0,1,0.87
+OCC_0033,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0034,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0035,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0036,bus_3,3,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0037,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0038,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0039,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0040,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0041,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0042,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0043,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0044,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),17,0,1,0.83
+OCC_0045,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0046,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0047,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0048,bus_c36,C36,WBTC Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0049,bus_ac1,AC-1,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0050,bus_ac1,AC-1,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0051,bus_ac1,AC-1,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0052,bus_ac1,AC-1,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0053,bus_ac1,AC-1,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0054,bus_ac1,AC-1,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),17,0,1,0.83
+OCC_0055,bus_ac1,AC-1,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0056,bus_ac1,AC-1,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0057,bus_ac1,AC-1,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0058,bus_ac1,AC-1,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0059,bus_ac1,AC-1,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0060,bus_ac1,AC-1,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0061,bus_ac2,AC-2,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0062,bus_ac2,AC-2,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0063,bus_ac2,AC-2,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0064,bus_ac2,AC-2,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0065,bus_ac2,AC-2,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0066,bus_ac2,AC-2,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0067,bus_ac2,AC-2,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0068,bus_ac2,AC-2,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),18,0,1,0.82
+OCC_0069,bus_ac2,AC-2,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0070,bus_ac2,AC-2,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0071,bus_ac2,AC-2,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0072,bus_ac2,AC-2,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0073,bus_ac4,AC-4,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0074,bus_ac4,AC-4,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0075,bus_ac4,AC-4,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0076,bus_ac4,AC-4,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0077,bus_ac4,AC-4,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0078,bus_ac4,AC-4,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0079,bus_ac4,AC-4,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0080,bus_ac4,AC-4,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0081,bus_ac4,AC-4,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0082,bus_ac4,AC-4,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0083,bus_ac4,AC-4,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0084,bus_ac4,AC-4,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0085,bus_ac5,AC-5,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0086,bus_ac5,AC-5,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0087,bus_ac5,AC-5,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0088,bus_ac5,AC-5,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0089,bus_ac5,AC-5,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0090,bus_ac5,AC-5,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0091,bus_ac5,AC-5,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0092,bus_ac5,AC-5,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),8,0,1,0.92
+OCC_0093,bus_ac5,AC-5,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0094,bus_ac5,AC-5,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0095,bus_ac5,AC-5,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0096,bus_ac5,AC-5,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0097,bus_ac6,AC-6,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0098,bus_ac6,AC-6,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0099,bus_ac6,AC-6,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0100,bus_ac6,AC-6,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0101,bus_ac6,AC-6,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0102,bus_ac6,AC-6,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0103,bus_ac6,AC-6,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0104,bus_ac6,AC-6,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),15,0,1,0.85
+OCC_0105,bus_ac6,AC-6,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0106,bus_ac6,AC-6,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0107,bus_ac6,AC-6,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0108,bus_ac6,AC-6,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0109,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0110,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0111,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0112,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0113,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0114,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),13,0,1,0.87
+OCC_0115,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0116,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),10,0,1,0.9
+OCC_0117,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0118,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0119,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0120,bus_ac12,AC-12,AC,Salt Lake & New Town IT Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0121,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0122,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0123,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0124,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0125,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0126,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),17,0,1,0.83
+OCC_0127,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0128,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),14,0,1,0.86
+OCC_0129,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0130,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0131,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0132,bus_ac12d,AC-12D,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0133,bus_ac24,AC-24,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0134,bus_ac24,AC-24,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0135,bus_ac24,AC-24,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0136,bus_ac24,AC-24,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0137,bus_ac24,AC-24,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0138,bus_ac24,AC-24,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0139,bus_ac24,AC-24,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0140,bus_ac24,AC-24,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),10,0,1,0.9
+OCC_0141,bus_ac24,AC-24,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0142,bus_ac24,AC-24,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0143,bus_ac24,AC-24,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0144,bus_ac24,AC-24,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0145,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0146,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0147,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0148,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0149,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0150,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),10,0,1,0.9
+OCC_0151,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0152,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),20,0,1,0.8
+OCC_0153,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0154,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0155,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0156,bus_ac24a,AC-24A,AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0157,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0158,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0159,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0160,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0161,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0162,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),8,0,1,0.92
+OCC_0163,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0164,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0165,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0166,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0167,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0168,bus_s5,S-5,WBTC Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0169,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0170,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0171,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0172,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0173,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0174,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0175,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0176,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0177,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0178,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0179,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0180,bus_s9c,S-9C,WBTC Non-AC,Salt Lake & New Town IT Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0181,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0182,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0183,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0184,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0185,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0186,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0187,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0188,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),15,0,1,0.85
+OCC_0189,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0190,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0191,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0192,bus_s37a,S37A,WBTC Non-AC,Salt Lake & New Town IT Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0193,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0194,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0195,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0196,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0197,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0198,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),8,0,1,0.92
+OCC_0199,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0200,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0201,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0202,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0203,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0204,bus_12c_1,12C/1,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0205,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0206,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0207,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0208,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0209,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0210,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),18,0,1,0.82
+OCC_0211,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0212,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0213,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0214,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0215,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0216,bus_12,12,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0217,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0218,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0219,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0220,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0221,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0222,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),18,0,1,0.82
+OCC_0223,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0224,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),13,0,1,0.87
+OCC_0225,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0226,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0227,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0228,bus_13,13,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0229,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0230,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0231,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0232,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0233,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0234,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0235,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0236,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0237,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0238,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0239,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0240,bus_80b,80B,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0241,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0242,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0243,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0244,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0245,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0246,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),15,0,1,0.85
+OCC_0247,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0248,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0249,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0250,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0251,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0252,bus_12_shuttle,12 (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0253,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0254,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0255,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0256,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0257,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0258,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),15,0,1,0.85
+OCC_0259,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0260,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0261,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0262,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0263,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0264,bus_12a,12A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0265,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0266,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0267,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0268,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0269,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0270,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),14,0,1,0.86
+OCC_0271,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0272,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0273,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0274,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0275,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0276,bus_12ad,12AD,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0277,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0278,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0279,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0280,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0281,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0282,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),8,0,1,0.92
+OCC_0283,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0284,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),17,0,1,0.83
+OCC_0285,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0286,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0287,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0288,bus_12b_shuttle,12B (Shuttle),Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0289,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0290,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0291,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0292,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0293,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0294,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),14,0,1,0.86
+OCC_0295,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0296,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0297,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0298,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0299,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0300,bus_12c,12C,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0301,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0302,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0303,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0304,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0305,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0306,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),11,0,1,0.89
+OCC_0307,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0308,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),14,0,1,0.86
+OCC_0309,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0310,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0311,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0312,bus_12c_1a,12C/1A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0313,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0314,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0315,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0316,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0317,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0318,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0319,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0320,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0321,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0322,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0323,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0324,bus_12c_1b,12C/1B,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0325,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0326,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0327,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0328,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0329,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0330,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0331,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0332,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0333,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0334,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0335,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0336,bus_13a,13A,Private Non-AC,Central Kolkata (Esplanade-Park Street-Sealdah),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0337,bus_17,17,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0338,bus_17,17,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0339,bus_17,17,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0340,bus_17,17,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0341,bus_17,17,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0342,bus_17,17,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0343,bus_17,17,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0344,bus_17,17,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),17,0,1,0.83
+OCC_0345,bus_17,17,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0346,bus_17,17,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0347,bus_17,17,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0348,bus_17,17,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0349,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0350,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0351,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0352,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0353,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0354,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),18,0,1,0.82
+OCC_0355,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0356,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0357,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0358,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0359,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0360,bus_18a,18A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0361,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0362,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0363,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0364,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0365,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0366,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0367,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),93,1,0,0.07
+OCC_0368,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),9,0,1,0.91
+OCC_0369,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0370,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0371,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0372,bus_18d,18D,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0373,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0374,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0375,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),96,1,0,0.04
+OCC_0376,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0377,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0378,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0379,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0380,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0381,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0382,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0383,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0384,bus_205,205,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0385,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0386,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0387,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0388,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0389,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0390,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0391,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0392,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),21,0,1,0.79
+OCC_0393,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0394,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0395,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0396,bus_205a,205A,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0397,bus_208,208,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0398,bus_208,208,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0399,bus_208,208,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0400,bus_208,208,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0401,bus_208,208,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0402,bus_208,208,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0403,bus_208,208,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0404,bus_208,208,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),20,0,1,0.8
+OCC_0405,bus_208,208,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0406,bus_208,208,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0407,bus_208,208,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0408,bus_208,208,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0409,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0410,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0411,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0412,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0413,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0414,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),12,0,1,0.88
+OCC_0415,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),99,1,0,0.01
+OCC_0416,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),20,0,1,0.8
+OCC_0417,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0418,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0419,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0420,bus_210,210,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0421,bus_212,212,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0422,bus_212,212,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0423,bus_212,212,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0424,bus_212,212,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0425,bus_212,212,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0426,bus_212,212,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),13,0,1,0.87
+OCC_0427,bus_212,212,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0428,bus_212,212,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0429,bus_212,212,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0430,bus_212,212,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0431,bus_212,212,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0432,bus_212,212,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0433,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0434,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0435,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0436,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0437,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0438,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),9,0,1,0.91
+OCC_0439,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0440,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),14,0,1,0.86
+OCC_0441,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0442,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0443,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0444,bus_217a,217A,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0445,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),5,0,1,0.95
+OCC_0446,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0447,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0448,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99
+OCC_0449,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0450,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),8,0,1,0.92
+OCC_0451,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0452,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0453,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),6,0,1,0.94
+OCC_0454,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0455,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0456,bus_217b,217B,Private Non-AC,North Kolkata (Shyambazar-Barrackpore-Airport),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0457,bus_218,218,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),2,0,1,0.98
+OCC_0458,bus_218,218,Private Non-AC,Howrah-Central Corridor,06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0459,bus_218,218,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),97,1,0,0.03
+OCC_0460,bus_218,218,Private Non-AC,Howrah-Central Corridor,08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0461,bus_218,218,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),1,0,1,0.99
+OCC_0462,bus_218,218,Private Non-AC,Howrah-Central Corridor,11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),19,0,1,0.81
+OCC_0463,bus_218,218,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),95,1,0,0.05
+OCC_0464,bus_218,218,Private Non-AC,Howrah-Central Corridor,16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),16,0,1,0.84
+OCC_0465,bus_218,218,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0466,bus_218,218,Private Non-AC,Howrah-Central Corridor,20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0467,bus_218,218,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),2,0,1,0.98
+OCC_0468,bus_218,218,Private Non-AC,Howrah-Central Corridor,22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0469,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekday,Very Low (Normal Time),4,0,1,0.96
+OCC_0470,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),06:00-08:30,Early Morning (Normal),Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0471,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekday,Almost Full (~100% Office Peak),94,1,0,0.06
+OCC_0472,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),08:30-11:00,Morning Office Peak,Weekend,Very Low (1-2% Weekend Off-Peak),4,0,1,0.96
+OCC_0473,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0474,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),11:00-16:30,Midday Normal Time,Weekend,Low (Weekend Normal),18,0,1,0.82
+OCC_0475,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekday,Almost Full (~100% Office Peak),98,1,0,0.02
+OCC_0476,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),16:30-20:00,Evening Office Peak,Weekend,Low (Weekend Normal),22,0,1,0.78
+OCC_0477,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekday,Very Low (Normal Time),3,0,1,0.97
+OCC_0478,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),20:00-22:30,Late Evening Normal,Weekend,Very Low (1-2% Weekend Off-Peak),2,0,1,0.98
+OCC_0479,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekday,Very Low (1-2% Normal Time),3,0,1,0.97
+OCC_0480,bus_222,222,Private Non-AC,South Kolkata (Garia-Jadavpur-Gariahat),22:30-00:00,Night Off-Peak Normal,Weekend,Very Low (1-2% Weekend Off-Peak),1,0,1,0.99

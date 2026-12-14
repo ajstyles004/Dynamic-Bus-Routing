@@ -1,0 +1,25 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Test & runtime caches
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Runtime SQLite databases (seeded automatically from CSVs at startup)
+data/*.db
+data/*.sqlite*
+
+# Temporary adaptive retrain snapshots generated during test runs (keep artifacts/v1/)
+artifacts/v1_rev*/
+
+# Office & OS temporary files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+Thumbs.db
+.DS_Store

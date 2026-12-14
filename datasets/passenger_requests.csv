@@ -1,0 +1,1014 @@
+request_id,source_stop,source_stop_id,destination_stop,destination_stop_id,number_of_passengers,request_time,preferred_detour_time,requested_time_period,time_window,trip_type,office_time_flag,day_of_week,day_type,request_status,cluster_id
+REQ_00001,Esplanade,bus_esplanade,Sealdah,bus_sealdah,6,2026-10-06 14:05,14:15,Normal Time,11:00-16:30,Office Group Demand,0,Tuesday,Weekday,sent_to_operator,CLU_0001
+REQ_00002,Esplanade,bus_esplanade,Sodepur,bus_sodepur,8,2026-10-06 14:05,14:15,Normal Time,11:00-16:30,Office Group Demand,0,Tuesday,Weekday,sent_to_operator,CLU_0001
+REQ_00003,Esplanade,bus_esplanade,Belgharia,bus_belgharia,6,2026-10-06 14:05,14:15,Normal Time,11:00-16:30,Office Group Demand,0,Tuesday,Weekday,sent_to_operator,CLU_0001
+REQ_00004,Esplanade,bus_esplanade,Sodepur,bus_sodepur,9,2026-10-07 15:05,15:10,Normal Time,11:00-16:30,Office Group Demand,0,Wednesday,Weekday,sent_to_operator,CLU_0002
+REQ_00005,Esplanade,bus_esplanade,Belgharia,bus_belgharia,7,2026-10-07 15:05,15:10,Normal Time,11:00-16:30,Office Group Demand,0,Wednesday,Weekday,sent_to_operator,CLU_0002
+REQ_00006,Esplanade,bus_esplanade,Sealdah,bus_sealdah,4,2026-10-07 15:05,15:10,Normal Time,11:00-16:30,Office Group Demand,0,Wednesday,Weekday,sent_to_operator,CLU_0002
+REQ_00007,Esplanade,bus_esplanade,Sealdah,bus_sealdah,6,2026-10-08 18:05,18:15,Office Time,16:30-20:00,Office Group Demand,1,Thursday,Weekday,sent_to_operator,CLU_0003
+REQ_00008,Esplanade,bus_esplanade,Sodepur,bus_sodepur,8,2026-10-08 18:05,18:15,Office Time,16:30-20:00,Office Group Demand,1,Thursday,Weekday,sent_to_operator,CLU_0003
+REQ_00009,Esplanade,bus_esplanade,Belgharia,bus_belgharia,6,2026-10-08 18:05,18:15,Office Time,16:30-20:00,Office Group Demand,1,Thursday,Weekday,sent_to_operator,CLU_0003
+REQ_00010,Park Street,bus_park_street,Sealdah,bus_sealdah,6,2026-10-09 14:05,14:45,Normal Time,11:00-16:30,Office Group Demand,0,Friday,Weekday,sent_to_operator,CLU_0004
+REQ_00011,Park Street,bus_park_street,Sodepur,bus_sodepur,8,2026-10-09 14:05,14:45,Normal Time,11:00-16:30,Office Group Demand,0,Friday,Weekday,sent_to_operator,CLU_0004
+REQ_00012,Park Street,bus_park_street,Belgharia,bus_belgharia,6,2026-10-09 14:05,14:45,Normal Time,11:00-16:30,Office Group Demand,0,Friday,Weekday,sent_to_operator,CLU_0004
+REQ_00013,Esplanade,bus_esplanade,Ramgarh,bus_ramgarh,1,2026-11-11 15:21,14:15,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0005
+REQ_00014,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,1,2026-11-09 22:31,22:45,Normal Time,22:30-00:00,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0006
+REQ_00015,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-10-05 22:49,22:45,Normal Time,22:30-00:00,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0006
+REQ_00016,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,5,2026-10-27 21:53,21:30,Normal Time,20:00-22:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0007
+REQ_00017,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,3,2026-11-10 21:28,21:30,Normal Time,20:00-22:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0007
+REQ_00018,Bhowanipore,bus_bhowanipore,Park Street,bus_park_street,3,2026-10-06 12:09,12:30,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0008
+REQ_00019,Bhowanipore,bus_bhowanipore,Park Street,bus_park_street,1,2026-10-13 11:26,12:30,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0008
+REQ_00020,Bhowanipore,bus_bhowanipore,Park Street,bus_park_street,1,2026-10-06 12:53,12:30,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0008
+REQ_00021,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,1,2026-10-31 11:24,14:15,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0009
+REQ_00022,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,3,2026-11-14 12:53,14:15,Normal Time,11:00-16:30,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0009
+REQ_00023,Sealdah Station,bus_sealdah_station,Bakultala,bus_bakultala,1,2026-10-21 21:17,21:45,Normal Time,20:00-22:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0010
+REQ_00024,Thakurpukur Bazar,bus_thakurpukur_bazar,Park Street,bus_park_street,1,2026-10-06 06:15,06:00,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0011
+REQ_00025,Thakurpukur Bazar,bus_thakurpukur_bazar,Park Street,bus_park_street,1,2026-10-13 07:44,06:00,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0011
+REQ_00026,Thakurpukur Bazar,bus_thakurpukur_bazar,Park Street,bus_park_street,1,2026-11-03 06:49,06:00,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0011
+REQ_00027,Thakurpukur Bazar,bus_thakurpukur_bazar,Park Street,bus_park_street,1,2026-10-06 07:36,06:00,Normal Time,06:00-08:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0011
+REQ_00028,Barabazar,bus_barabazar,Behala Chowrasta,bus_behala_chowrasta,1,2026-10-23 20:32,20:00,Normal Time,20:00-22:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0012
+REQ_00029,Barabazar,bus_barabazar,Sakher Bazar,bus_sakher_bazar,1,2026-10-30 20:27,20:00,Normal Time,20:00-22:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0012
+REQ_00030,Maidan,bus_maidan,Bangur Avenue,bus_bangur_avenue,1,2026-10-28 17:48,18:15,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0013
+REQ_00031,Maidan,bus_maidan,Bangur Avenue,bus_bangur_avenue,4,2026-10-21 16:31,18:15,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0013
+REQ_00032,Bowbazar,bus_bowbazar,Sreebhumi,bus_sreebhumi,2,2026-10-31 17:44,16:15,Normal Time,16:30-20:00,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0014
+REQ_00033,Bowbazar,bus_bowbazar,Ultadanga,bus_ultadanga,2,2026-10-10 16:18,16:15,Normal Time,16:30-20:00,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0014
+REQ_00034,Esplanade,bus_esplanade,Ranikuthi,bus_ranikuthi,1,2026-10-06 22:20,22:45,Normal Time,22:30-00:00,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0015
+REQ_00035,Esplanade,bus_esplanade,Ranikuthi,bus_ranikuthi,5,2026-11-10 22:12,22:45,Normal Time,22:30-00:00,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0015
+REQ_00036,Shyambazar,bus_shyambazar,Dum Dum,bus_dum_dum,1,2026-10-06 10:34,08:30,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0016
+REQ_00037,Airport Gate No. 1,bus_airport_gate_no_1,Kankurgachi,bus_kankurgachi,1,2026-10-26 06:52,07:45,Normal Time,06:00-08:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0017
+REQ_00038,Airport Gate No. 1,bus_airport_gate_no_1,Manicktala,bus_manicktala,2,2026-10-05 06:09,07:45,Normal Time,06:00-08:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0017
+REQ_00039,Rabindra Sarovar,bus_rabindra_sarovar,Netaji Nagar,bus_netaji_nagar,5,2026-10-20 15:39,14:30,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0018
+REQ_00040,Rabindra Sarovar,bus_rabindra_sarovar,Netaji Nagar,bus_netaji_nagar,2,2026-10-13 12:16,14:30,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0018
+REQ_00041,Kidderpore,bus_kidderpore,Howrah Station,bus_howrah_station,4,2026-11-11 19:04,17:30,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0019
+REQ_00042,Kidderpore,bus_kidderpore,Howrah Station,bus_howrah_station,1,2026-10-21 17:27,17:30,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0019
+REQ_00043,Chetla,bus_chetla,Rashbehari,bus_rashbehari,2,2026-10-19 10:25,10:30,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0020
+REQ_00044,Chetla,bus_chetla,Rashbehari,bus_rashbehari,2,2026-10-05 10:02,10:30,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0020
+REQ_00045,Chetla,bus_chetla,Rashbehari,bus_rashbehari,4,2026-10-05 08:14,10:30,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0020
+REQ_00046,Esplanade,bus_esplanade,Moulali,bus_moulali,4,2026-11-13 09:05,09:30,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0021
+REQ_00047,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,2,2026-11-13 08:54,09:30,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0021
+REQ_00048,Wellington,bus_wellington,Esplanade,bus_esplanade,2,2026-10-08 15:29,13:00,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0022
+REQ_00049,Subodh Mullick Square,bus_wellington,Esplanade,bus_esplanade,2,2026-10-29 11:13,13:00,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0022
+REQ_00050,Shibrampur,bus_shibrampur,Behala Chowrasta,bus_behala_chowrasta,2,2026-10-11 17:53,17:30,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0023
+REQ_00051,Shibrampur,bus_shibrampur,Behala Chowrasta,bus_behala_chowrasta,1,2026-10-18 19:59,17:30,Normal Time,16:30-20:00,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0023
+REQ_00052,Esplanade,bus_esplanade,Fatehpur,bus_fatehpur,1,2026-10-29 13:59,15:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0024
+REQ_00053,Esplanade,bus_esplanade,Fatehpur,bus_fatehpur,1,2026-10-22 15:37,15:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0024
+REQ_00054,Esplanade,bus_esplanade,Fatehpur,bus_fatehpur,1,2026-10-29 13:21,15:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0024
+REQ_00055,Esplanade,bus_esplanade,Fatehpur,bus_fatehpur,1,2026-10-15 12:36,15:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0024
+REQ_00056,Shyambazar,bus_shyambazar,Diamond Plaza,bus_diamond_plaza,1,2026-11-04 18:55,17:45,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0025
+REQ_00057,Shyambazar,bus_shyambazar,Diamond Plaza,bus_diamond_plaza,2,2026-11-04 19:00,17:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0025
+REQ_00058,Shyambazar,bus_shyambazar,Nagerbazar,bus_nagerbazar,6,2026-10-14 16:30,17:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0025
+REQ_00059,Shyambazar,bus_shyambazar,M.G. Road,bus_m_g_road,2,2026-10-22 20:47,20:00,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0026
+REQ_00060,Shyambazar,bus_shyambazar,Girish Park,bus_girish_park,1,2026-11-12 20:28,20:00,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0026
+REQ_00061,Baghajatin,bus_baghajatin,Baruipur Hospital,bus_baruipur_hospital,1,2026-10-06 15:55,14:15,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0027
+REQ_00062,Baghajatin,bus_baghajatin,Baruipur Hospital,bus_baruipur_hospital,2,2026-10-13 14:58,14:15,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0027
+REQ_00063,Maidan,bus_maidan,Rajabazar,bus_rajabazar,2,2026-10-22 09:54,09:30,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0028
+REQ_00064,Maidan,bus_maidan,Maniktala,bus_maniktala,2,2026-10-29 08:15,09:30,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0028
+REQ_00065,Esplanade,bus_esplanade,Babughat,bus_babughat,3,2026-10-20 12:38,11:45,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0029
+REQ_00066,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-13 15:16,11:45,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0029
+REQ_00067,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-10 11:19,11:45,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0029
+REQ_00068,Girish Park,bus_girish_park,Bagbazar,bus_bagbazar,2,2026-10-23 08:16,10:30,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0030
+REQ_00069,Esplanade,bus_esplanade,Subodh Mullick Square,bus_wellington,2,2026-11-13 18:37,18:00,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0031
+REQ_00070,Esplanade,bus_esplanade,Wellington,bus_wellington,1,2026-10-16 19:01,18:00,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0031
+REQ_00071,Esplanade,bus_esplanade,Wellington,bus_wellington,6,2026-10-16 16:40,18:00,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0031
+REQ_00072,Esplanade,bus_esplanade,Wellington,bus_wellington,2,2026-10-16 16:02,18:00,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0031
+REQ_00073,Axis Mall,bus_axis_mall,AMRI Hospital,bus_amri_hospital,4,2026-10-28 19:17,19:15,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0032
+REQ_00074,Axis Mall,bus_axis_mall,AMRI Hospital,bus_amri_hospital,1,2026-10-28 17:54,19:15,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0032
+REQ_00075,Axis Mall,bus_axis_mall,Saltlake Stadium,bus_saltlake_stadium,4,2026-11-04 18:03,19:15,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0032
+REQ_00076,Sakher Bazar,bus_sakher_bazar,Brace Bridge,bus_brace_bridge,6,2026-10-15 16:53,18:15,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0033
+REQ_00077,Rabindra Sadan,bus_rabindra_sadan,Esplanade,bus_esplanade,1,2026-10-05 20:00,20:30,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0034
+REQ_00078,Majherhat,bus_majherhat,Sarsuna,bus_sarsuna,1,2026-10-19 15:37,11:45,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0035
+REQ_00079,Majherhat,bus_majherhat,Taratala,bus_taratala,3,2026-10-31 16:31,16:00,Normal Time,16:30-20:00,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0036
+REQ_00080,Majherhat,bus_majherhat,Brace Bridge,bus_brace_bridge,1,2026-11-07 17:04,16:00,Normal Time,16:30-20:00,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0036
+REQ_00081,Esplanade,bus_esplanade,Alipore Zoo,bus_alipore_zoo,2,2026-10-15 09:21,10:15,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0037
+REQ_00082,Esplanade,bus_esplanade,Alipore Zoo,bus_alipore_zoo,2,2026-11-12 08:20,10:15,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0037
+REQ_00083,Esplanade,bus_esplanade,Alipore Zoo,bus_alipore_zoo,1,2026-10-22 09:09,10:15,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0037
+REQ_00084,Netaji Nagar,bus_netaji_nagar,Burrabazar,bus_burrabazar,2,2026-10-30 13:55,11:30,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0038
+REQ_00085,Esplanade,bus_esplanade,Howrah Bridge South,bus_howrah_bridge_south,1,2026-10-12 14:54,13:30,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0039
+REQ_00086,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,2,2026-11-09 13:01,13:30,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0039
+REQ_00087,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,3,2026-10-19 13:00,13:30,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0039
+REQ_00088,Esplanade,bus_esplanade,Baguiati,bus_baguiati,1,2026-11-04 15:05,12:30,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0040
+REQ_00089,Esplanade,bus_esplanade,Ashwini Nagar,bus_ashwini_nagar,2,2026-10-07 11:17,12:30,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0040
+REQ_00090,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-10-19 11:14,15:45,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0041
+REQ_00091,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,5,2026-10-05 11:13,15:45,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0041
+REQ_00092,Esplanade,bus_esplanade,Sealdah,bus_sealdah,6,2026-10-23 08:25,10:15,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0042
+REQ_00093,Esplanade,bus_esplanade,Rajabazar,bus_rajabazar,1,2026-10-09 09:36,10:15,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0042
+REQ_00094,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-11 08:27,09:30,Normal Time,08:30-11:00,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0043
+REQ_00095,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-01 09:47,09:30,Normal Time,08:30-11:00,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0043
+REQ_00096,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-18 08:32,09:30,Normal Time,08:30-11:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0043
+REQ_00097,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-18 09:22,09:30,Normal Time,08:30-11:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0043
+REQ_00098,Jadavpur 8B,bus_jadavpur_8b,Baishnabghata,bus_baishnabghata,3,2026-11-09 21:55,21:45,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0044
+REQ_00099,Jadavpur 8B,bus_jadavpur_8b,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,1,2026-10-26 21:50,21:45,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0044
+REQ_00100,Deshoprio Park,bus_deshoprio_park,Burrabazar,bus_burrabazar,2,2026-11-02 16:28,16:45,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0045
+REQ_00101,Maidan Metro,bus_maidan_metro,Rathtala More,bus_rathtala_more,4,2026-10-30 17:23,16:15,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0046
+REQ_00102,Maidan Metro,bus_maidan_metro,Dunlop More,bus_dunlop_more,2,2026-10-23 16:50,16:15,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0046
+REQ_00103,Maidan Metro,bus_maidan_metro,Dunlop More,bus_dunlop_more,1,2026-10-09 19:18,16:15,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0046
+REQ_00104,Maidan Metro,bus_maidan_metro,Dunlop More,bus_dunlop_more,4,2026-11-06 17:21,16:15,Office Time,16:30-20:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0046
+REQ_00105,Majherhat,bus_majherhat,Central Metro,bus_central_metro,2,2026-11-12 20:41,21:30,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0047
+REQ_00106,Majherhat,bus_majherhat,Central Metro,bus_central_metro,1,2026-10-22 20:13,21:30,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0047
+REQ_00107,Barabazar,bus_barabazar,Bowbazar,bus_bowbazar,4,2026-11-03 19:09,16:30,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0048
+REQ_00108,Barabazar,bus_barabazar,Medical College,bus_medical_college,4,2026-10-13 19:02,16:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0048
+REQ_00109,Kidderpore,bus_kidderpore,Barabazar,bus_barabazar,8,2026-10-27 09:49,09:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0049
+REQ_00110,Kidderpore,bus_kidderpore,Barabazar,bus_barabazar,2,2026-10-27 08:52,09:15,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0049
+REQ_00111,Kidderpore,bus_kidderpore,Barabazar,bus_barabazar,1,2026-10-20 08:41,09:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0049
+REQ_00112,Kidderpore,bus_kidderpore,Barabazar,bus_barabazar,2,2026-10-06 10:54,09:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0049
+REQ_00113,Esplanade,bus_esplanade,College Street,bus_college_street,2,2026-10-30 10:23,09:30,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0050
+REQ_00114,Esplanade,bus_esplanade,College Street,bus_college_street,1,2026-10-16 08:20,09:30,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0050
+REQ_00115,Esplanade,bus_esplanade,College Street,bus_college_street,4,2026-10-16 08:02,09:30,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0050
+REQ_00116,Esplanade,bus_esplanade,College Street,bus_college_street,2,2026-10-16 10:30,09:30,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0050
+REQ_00117,Mayo Road,bus_mayo_road,Behala Chowrasta,bus_behala_chowrasta,6,2026-10-26 08:07,08:15,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0051
+REQ_00118,Mayo Road,bus_mayo_road,Behala Chowrasta,bus_behala_chowrasta,1,2026-11-02 10:15,08:15,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0051
+REQ_00119,Esplanade,bus_esplanade,Sreebhumi,bus_sreebhumi,2,2026-11-03 16:24,18:00,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0052
+REQ_00120,Esplanade,bus_esplanade,Laketown,bus_laketown,2,2026-10-20 18:47,18:00,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0052
+REQ_00121,Dalhousie,bus_dalhousie,Netaji Nagar,bus_netaji_nagar,4,2026-10-29 19:40,18:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0053
+REQ_00122,Bansdroni,bus_bansdroni,Tollygunge Metro,bus_tollygunge_metro,8,2026-11-03 19:16,18:30,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0054
+REQ_00123,Bansdroni,bus_bansdroni,Tollygunge Metro,bus_tollygunge_metro,1,2026-10-20 16:55,18:30,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0054
+REQ_00124,Bansdroni,bus_bansdroni,Tollygunge Metro,bus_tollygunge_metro,1,2026-10-20 19:56,18:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0054
+REQ_00125,Diamond Plaza,bus_diamond_plaza,Airport 1no,bus_airport_1no,1,2026-10-23 09:06,09:00,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0055
+REQ_00126,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,5,2026-10-07 11:42,13:45,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0056
+REQ_00127,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,3,2026-11-11 12:01,13:45,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0056
+REQ_00128,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,2,2026-10-28 11:08,13:45,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0056
+REQ_00129,Esplanade,bus_esplanade,M.G. Road,bus_m_g_road,1,2026-11-12 21:15,20:15,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0057
+REQ_00130,Esplanade,bus_esplanade,Girish Park,bus_girish_park,1,2026-11-05 21:58,20:15,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0057
+REQ_00131,Rabindra Sadan,bus_rabindra_sadan,Dalhousie,bus_dalhousie,8,2026-10-20 10:22,08:45,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0058
+REQ_00132,Sealdah Station,bus_sealdah_station,Babughat,bus_babughat,6,2026-10-15 19:01,16:15,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0059
+REQ_00133,Sealdah Station,bus_sealdah_station,Babughat,bus_babughat,2,2026-10-22 19:51,16:15,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0059
+REQ_00134,Highland Park,bus_highland_park,Patuli,bus_patuli,1,2026-10-21 11:28,15:00,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0060
+REQ_00135,Highland Park,bus_highland_park,Patuli,bus_patuli,2,2026-10-21 12:56,15:00,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0060
+REQ_00136,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,8,2026-10-21 08:16,10:15,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0061
+REQ_00137,Esplanade,bus_esplanade,Ballygunge Station,bus_ballygunge_station,2,2026-10-08 16:02,17:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0062
+REQ_00138,Esplanade,bus_esplanade,Ballygunge Station,bus_ballygunge_station,1,2026-10-15 19:39,17:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0062
+REQ_00139,Taratala Xing,bus_taratala_xing,Nabanna,bus_nabanna,1,2026-10-28 19:30,18:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0063
+REQ_00140,Taratala Xing,bus_taratala_xing,Nabanna,bus_nabanna,4,2026-10-21 18:46,18:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0063
+REQ_00141,Taratala Xing,bus_taratala_xing,Vidhya Sagar Satu,bus_vidhya_sagar_satu,1,2026-10-21 16:20,18:45,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0063
+REQ_00142,45 bus stand,bus_45_bus_stand,Hiland Park,bus_hiland_park,5,2026-11-10 13:12,12:15,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0064
+REQ_00143,45 bus stand,bus_45_bus_stand,Hiland Park,bus_hiland_park,2,2026-10-27 13:31,12:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0064
+REQ_00144,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-05 08:27,10:45,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0065
+REQ_00145,Esplanade,bus_esplanade,Babughat,bus_babughat,6,2026-11-09 09:48,10:45,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0065
+REQ_00146,HUDCO,bus_hudco,Teghoria,bus_teghoria,1,2026-10-22 07:35,07:00,Normal Time,06:00-08:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0066
+REQ_00147,HUDCO,bus_hudco,Kestopur,bus_kestopur,1,2026-11-05 07:32,07:00,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0066
+REQ_00148,Esplanade,bus_esplanade,Anwar Shah Road,bus_anwar_shah_road,2,2026-10-19 21:32,21:15,Normal Time,20:00-22:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0067
+REQ_00149,Jadavpur 8B,bus_jadavpur_8b,Harinavi,bus_harinavi,1,2026-11-15 17:46,16:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0068
+REQ_00150,Jadavpur 8B,bus_jadavpur_8b,Harinavi,bus_harinavi,2,2026-10-18 19:09,16:45,Normal Time,16:30-20:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0068
+REQ_00151,Jadavpur 8B,bus_jadavpur_8b,Harinavi,bus_harinavi,1,2026-11-15 16:12,16:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0068
+REQ_00152,Esplanade,bus_esplanade,Netaji Nagar,bus_netaji_nagar,2,2026-11-13 21:33,20:15,Normal Time,20:00-22:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0069
+REQ_00153,Esplanade,bus_esplanade,Netaji Nagar,bus_netaji_nagar,1,2026-11-06 21:34,20:15,Normal Time,20:00-22:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0069
+REQ_00154,Esplanade,bus_esplanade,Netaji Nagar,bus_netaji_nagar,3,2026-11-13 21:39,20:15,Normal Time,20:00-22:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0069
+REQ_00155,Maidan Metro,bus_maidan_metro,Netaji Nagar,bus_netaji_nagar,8,2026-11-10 09:18,09:45,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0070
+REQ_00156,Maidan Metro,bus_maidan_metro,Netaji Nagar,bus_netaji_nagar,2,2026-10-27 09:49,09:45,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0070
+REQ_00157,Maidan Metro,bus_maidan_metro,Netaji Nagar,bus_netaji_nagar,1,2026-11-10 08:22,09:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0070
+REQ_00158,Howrah Bridge East,bus_howrah_bridge_east,Chria,bus_chria,4,2026-11-05 08:40,10:15,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0071
+REQ_00159,Howrah Bridge East,bus_howrah_bridge_east,Chria,bus_chria,2,2026-11-12 09:06,10:15,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0071
+REQ_00160,Girish Park,bus_girish_park,Esplanade,bus_esplanade,1,2026-11-14 20:58,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0072
+REQ_00161,Girish Park,bus_girish_park,Esplanade,bus_esplanade,2,2026-10-17 20:58,20:30,Normal Time,20:00-22:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0072
+REQ_00162,Howrah Station,bus_howrah_station,Ekbalpur,bus_ekbalpur,1,2026-11-06 10:06,09:00,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0073
+REQ_00163,Howrah Station,bus_howrah_station,Ekbalpur,bus_ekbalpur,1,2026-11-13 10:33,09:00,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0073
+REQ_00164,Howrah Station,bus_howrah_station,Ekbalpur,bus_ekbalpur,6,2026-10-16 10:29,09:00,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0073
+REQ_00165,College More,bus_college_more,Mukundapur,bus_mukundapur,3,2026-10-29 07:32,07:15,Normal Time,06:00-08:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0074
+REQ_00166,College More,bus_college_more,Mukundapur,bus_mukundapur,2,2026-10-15 06:30,07:15,Normal Time,06:00-08:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0074
+REQ_00167,Sovabazar,bus_sovabazar,Chiria More,bus_chiria_more,1,2026-10-22 12:25,13:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0075
+REQ_00168,Sovabazar,bus_sovabazar,Shyambazar,bus_shyambazar,2,2026-10-22 13:39,13:15,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0075
+REQ_00169,Hastings,bus_hastings,Babughat,bus_babughat,2,2026-10-08 21:33,20:15,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0076
+REQ_00170,Hastings,bus_hastings,Esplanade,bus_esplanade,2,2026-10-08 20:36,20:15,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0076
+REQ_00171,Hastings,bus_hastings,Esplanade,bus_esplanade,3,2026-10-29 20:43,20:15,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0076
+REQ_00172,Barabazar,bus_barabazar,Sealdah Station,bus_sealdah_station,1,2026-10-05 14:16,15:45,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0077
+REQ_00173,Barabazar,bus_barabazar,Sealdah Station,bus_sealdah_station,2,2026-10-05 14:22,15:45,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0077
+REQ_00174,Bhowanipur,bus_bhowanipur,Baishnabghata,bus_baishnabghata,2,2026-10-27 09:55,10:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0078
+REQ_00175,Manton,bus_manton,Park Street,bus_park_street,2,2026-10-19 22:43,22:15,Normal Time,22:30-00:00,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0079
+REQ_00176,Manton,bus_manton,Park Street,bus_park_street,3,2026-10-12 22:22,22:15,Normal Time,22:30-00:00,Medical,0,Monday,Weekday,sent_to_operator,CLU_0079
+REQ_00177,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-07 16:28,16:15,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0080
+REQ_00178,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,4,2026-10-07 17:47,16:15,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0080
+REQ_00179,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-10-14 17:48,16:15,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0080
+REQ_00180,Golpark,bus_golpark,Baghajatin,bus_baghajatin,1,2026-10-15 15:14,13:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0081
+REQ_00181,Golpark,bus_golpark,Baghajatin,bus_baghajatin,1,2026-10-08 15:37,13:15,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0081
+REQ_00182,Golpark,bus_golpark,Baghajatin,bus_baghajatin,2,2026-10-29 15:31,13:15,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0081
+REQ_00183,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,1,2026-11-10 08:51,08:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0082
+REQ_00184,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,6,2026-11-03 09:26,08:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0082
+REQ_00185,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-07 20:55,20:00,Normal Time,20:00-22:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0083
+REQ_00186,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,6,2026-11-10 10:45,10:45,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0084
+REQ_00187,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,2,2026-10-13 10:20,10:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0084
+REQ_00188,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,2,2026-11-03 10:22,10:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0084
+REQ_00189,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,2,2026-11-04 17:47,18:30,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0085
+REQ_00190,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,1,2026-11-04 19:18,18:30,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0085
+REQ_00191,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,1,2026-10-14 19:36,18:30,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0085
+REQ_00192,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,2,2026-11-11 18:16,18:30,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0085
+REQ_00193,Esplanade,bus_esplanade,Ruby,bus_ruby,1,2026-11-11 20:48,20:00,Normal Time,20:00-22:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0086
+REQ_00194,Esplanade,bus_esplanade,Ruby,bus_ruby,3,2026-10-14 20:45,20:00,Normal Time,20:00-22:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0086
+REQ_00195,Rabindra Sadan,bus_rabindra_sadan,Park Street,bus_park_street,2,2026-11-07 18:01,19:00,Normal Time,16:30-20:00,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0087
+REQ_00196,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-10-28 19:36,19:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0088
+REQ_00197,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,8,2026-10-14 18:43,19:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0088
+REQ_00198,Burrabazar,bus_burrabazar,Gariahat,bus_gariahat,6,2026-10-08 16:14,19:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0089
+REQ_00199,Rabindra Sadan,bus_rabindra_sadan,Rashbehari,bus_rashbehari,2,2026-11-12 07:59,07:00,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0090
+REQ_00200,Rabindra Sadan,bus_rabindra_sadan,Rashbehari,bus_rashbehari,2,2026-11-05 07:43,07:00,Normal Time,06:00-08:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0090
+REQ_00201,Rabindra Sadan,bus_rabindra_sadan,Rashbehari,bus_rashbehari,2,2026-11-12 06:32,07:00,Normal Time,06:00-08:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0090
+REQ_00202,Rabindra Sadan,bus_rabindra_sadan,Rabindra Sarovar,bus_rabindra_sarovar,1,2026-10-08 07:38,07:00,Normal Time,06:00-08:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0090
+REQ_00203,Maniktala,bus_maniktala,Kolkata Police Training School,bus_p_t_s_more,2,2026-10-06 21:09,21:00,Normal Time,20:00-22:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0091
+REQ_00204,Maniktala,bus_maniktala,P.T.S. More,bus_p_t_s_more,2,2026-10-20 21:06,21:00,Normal Time,20:00-22:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0091
+REQ_00205,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,1,2026-10-06 15:38,14:00,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0092
+REQ_00206,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,1,2026-10-27 14:49,14:00,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0092
+REQ_00207,Esplanade,bus_esplanade,B. B. D. Bagh,bus_dalhousie,2,2026-10-13 10:40,08:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0093
+REQ_00208,Esplanade,bus_esplanade,Barabazar,bus_barabazar,6,2026-11-10 17:19,18:45,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0094
+REQ_00209,Esplanade,bus_esplanade,Barabazar,bus_barabazar,4,2026-10-27 18:11,18:45,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0094
+REQ_00210,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-11-10 19:36,18:45,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0094
+REQ_00211,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,1,2026-10-20 22:52,22:45,Normal Time,22:30-00:00,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0095
+REQ_00212,Hestings,bus_hestings,Thakurpukur 3A,bus_thakurpukur_3a,2,2026-11-09 14:34,14:45,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0096
+REQ_00213,Hestings,bus_hestings,Thakurpukur 3A,bus_thakurpukur_3a,1,2026-11-02 15:40,14:45,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0096
+REQ_00214,Bansdroni,bus_bansdroni,Park Street,bus_park_street,1,2026-10-18 17:28,18:45,Normal Time,16:30-20:00,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0097
+REQ_00215,Bansdroni,bus_bansdroni,Maidan Metro,bus_maidan_metro,3,2026-11-08 17:22,18:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0097
+REQ_00216,Esplanade,bus_esplanade,Exide,bus_exide,1,2026-11-10 14:20,15:45,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0098
+REQ_00217,Esplanade,bus_esplanade,Exide,bus_exide,3,2026-10-06 11:54,15:45,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0098
+REQ_00218,Esplanade,bus_esplanade,Exide,bus_exide,2,2026-10-13 12:33,15:45,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0098
+REQ_00219,Esplanade,bus_esplanade,Bichali Ghat,bus_bichali_ghat,6,2026-10-29 10:27,09:00,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0099
+REQ_00220,Esplanade,bus_esplanade,Metiabruz,bus_metiabruz,1,2026-10-22 10:51,09:00,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0099
+REQ_00221,Esplanade,bus_esplanade,Bichali Ghat,bus_bichali_ghat,6,2026-11-05 08:23,09:00,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0099
+REQ_00222,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,4,2026-11-12 18:58,18:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0100
+REQ_00223,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,4,2026-10-22 16:15,18:30,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0100
+REQ_00224,Esplanade,bus_esplanade,Garden Reach,bus_garden_reach,2,2026-10-12 12:20,15:15,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0101
+REQ_00225,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,1,2026-10-30 22:10,22:45,Normal Time,22:30-00:00,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0102
+REQ_00226,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,3,2026-10-16 22:02,22:45,Normal Time,22:30-00:00,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0102
+REQ_00227,Baguiati,bus_baguiati,Haldirams,bus_haldirams,2,2026-10-12 09:06,09:00,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0103
+REQ_00228,Baguiati,bus_baguiati,Haldirams,bus_haldirams,4,2026-10-19 08:28,09:00,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0103
+REQ_00229,Baguiati,bus_baguiati,Haldirams,bus_haldirams,6,2026-10-26 08:49,09:00,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0103
+REQ_00230,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-10-16 18:45,18:30,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0104
+REQ_00231,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-23 16:08,18:30,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0104
+REQ_00232,Esplanade,bus_esplanade,Babughat,bus_babughat,6,2026-10-23 17:44,18:30,Office Time,16:30-20:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0104
+REQ_00233,Central Metro,bus_central_metro,Sealdah Station,bus_sealdah_station,6,2026-10-05 19:32,19:45,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0105
+REQ_00234,Central Metro,bus_central_metro,College Street,bus_college_street,8,2026-10-19 19:31,19:45,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0105
+REQ_00235,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,8,2026-10-15 19:17,19:15,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0106
+REQ_00236,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,6,2026-10-22 17:36,19:15,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0106
+REQ_00237,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,6,2026-11-12 16:02,19:15,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0106
+REQ_00238,Esplanade,bus_esplanade,Elgin Road,bus_elgin_road,5,2026-10-25 11:41,12:30,Normal Time,11:00-16:30,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0107
+REQ_00239,Esplanade,bus_esplanade,Park Street,bus_park_street,1,2026-11-15 12:03,12:30,Normal Time,11:00-16:30,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0107
+REQ_00240,Esplanade,bus_esplanade,Park Street,bus_park_street,2,2026-10-18 14:41,12:30,Normal Time,11:00-16:30,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0107
+REQ_00241,Esplanade,bus_esplanade,Park Street,bus_park_street,1,2026-11-01 11:08,12:30,Normal Time,11:00-16:30,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0107
+REQ_00242,Bhawanipur,bus_bhawanipur,Kalighat,bus_kalighat,3,2026-10-12 07:49,06:00,Normal Time,06:00-08:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0108
+REQ_00243,Bhawanipur,bus_bhawanipur,Kalighat,bus_kalighat,2,2026-10-05 06:39,06:00,Normal Time,06:00-08:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0108
+REQ_00244,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-05 14:22,11:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0109
+REQ_00245,Esplanade,bus_esplanade,Ramnagar,bus_ramnagar,4,2026-10-15 19:18,16:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0110
+REQ_00246,Esplanade,bus_esplanade,Ramnagar,bus_ramnagar,6,2026-10-15 19:24,16:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0110
+REQ_00247,Esplanade,bus_esplanade,Ramnagar,bus_ramnagar,4,2026-10-08 16:23,16:30,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0110
+REQ_00248,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-16 20:59,20:00,Normal Time,20:00-22:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0111
+REQ_00249,Esplanade,bus_esplanade,Babughat,bus_babughat,5,2026-10-30 21:40,20:00,Normal Time,20:00-22:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0111
+REQ_00250,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-30 20:40,20:00,Normal Time,20:00-22:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0111
+REQ_00251,Mayo Road,bus_mayo_road,Exide Crossing,bus_exide_crossing,2,2026-10-14 11:15,11:30,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0112
+REQ_00252,Mayo Road,bus_mayo_road,Exide Crossing,bus_exide_crossing,1,2026-11-04 15:03,11:30,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0112
+REQ_00253,Dalhousie,bus_dalhousie,Ekbalpur,bus_ekbalpur,3,2026-11-15 11:49,13:15,Normal Time,11:00-16:30,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0113
+REQ_00254,Dalhousie,bus_dalhousie,Ekbalpur,bus_ekbalpur,2,2026-10-25 15:40,13:15,Normal Time,11:00-16:30,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0113
+REQ_00255,Dalhousie,bus_dalhousie,Ekbalpur,bus_ekbalpur,1,2026-11-08 12:23,13:15,Normal Time,11:00-16:30,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0113
+REQ_00256,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-28 06:11,06:00,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0114
+REQ_00257,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-11-11 07:14,06:00,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0114
+REQ_00258,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-11-11 07:17,06:00,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0114
+REQ_00259,Esplanade,bus_esplanade,Maniktala,bus_maniktala,3,2026-10-23 22:05,22:45,Normal Time,22:30-00:00,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0115
+REQ_00260,Esplanade,bus_esplanade,Khanna Cinema,bus_khanna_cinema,1,2026-11-06 22:47,22:45,Normal Time,22:30-00:00,Medical,0,Friday,Weekday,sent_to_operator,CLU_0115
+REQ_00261,Esplanade,bus_esplanade,Maniktala,bus_maniktala,2,2026-10-30 22:46,22:45,Normal Time,22:30-00:00,Medical,0,Friday,Weekday,sent_to_operator,CLU_0115
+REQ_00262,Esplanade,bus_esplanade,Khanna Cinema,bus_khanna_cinema,5,2026-10-09 22:34,22:45,Normal Time,22:30-00:00,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0115
+REQ_00263,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,5,2026-10-12 13:05,14:00,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0116
+REQ_00264,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,5,2026-11-02 14:44,14:00,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0116
+REQ_00265,Sakher Bazar,bus_sakher_bazar,Mayo Road,bus_mayo_road,3,2026-10-29 07:20,06:15,Normal Time,06:00-08:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0117
+REQ_00266,Sakher Bazar,bus_sakher_bazar,Mayo Road,bus_mayo_road,1,2026-10-15 06:49,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0117
+REQ_00267,Sakher Bazar,bus_sakher_bazar,BBD Bag,bus_bbd_bag,1,2026-10-29 07:26,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0117
+REQ_00268,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-23 08:05,09:00,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0118
+REQ_00269,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-23 09:32,09:00,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0118
+REQ_00270,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-10-23 08:01,09:00,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0118
+REQ_00271,Netaji Nagar,bus_netaji_nagar,Esplanade,bus_esplanade,1,2026-10-26 07:43,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0119
+REQ_00272,Netaji Nagar,bus_netaji_nagar,Esplanade,bus_esplanade,2,2026-10-19 06:01,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0119
+REQ_00273,Netaji Nagar,bus_netaji_nagar,Esplanade,bus_esplanade,1,2026-11-09 07:51,06:15,Normal Time,06:00-08:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0119
+REQ_00274,Esplanade,bus_esplanade,Tobin Road,bus_tobin_road,1,2026-10-14 18:17,19:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0120
+REQ_00275,Esplanade,bus_esplanade,Sinthee More,bus_sinthee_more,1,2026-11-04 17:41,19:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0120
+REQ_00276,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-11-02 08:24,10:15,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0121
+REQ_00277,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-02 09:22,10:15,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0121
+REQ_00278,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-26 09:11,10:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0121
+REQ_00279,Esplanade,bus_esplanade,Rashbehari,bus_rashbehari,1,2026-11-04 16:48,17:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0122
+REQ_00280,Esplanade,bus_esplanade,Kalighat,bus_kalighat,8,2026-10-28 18:59,17:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0122
+REQ_00281,Esplanade,bus_esplanade,Rashbehari,bus_rashbehari,4,2026-11-11 18:58,17:00,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0122
+REQ_00282,Esplanade,bus_esplanade,Rashbehari,bus_rashbehari,4,2026-11-04 17:36,17:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0122
+REQ_00283,M.G. Road,bus_m_g_road,Tobin Road,bus_tobin_road,3,2026-10-22 06:58,07:15,Normal Time,06:00-08:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0123
+REQ_00284,M.G. Road,bus_m_g_road,Tobin Road,bus_tobin_road,1,2026-10-15 06:49,07:15,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0123
+REQ_00285,Girish Park,bus_girish_park,Central Metro,bus_central_metro,8,2026-11-09 09:11,08:45,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0124
+REQ_00286,Esplanade,bus_esplanade,Newtown,bus_newtown,4,2026-11-06 08:11,08:45,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0125
+REQ_00287,Kidderpore,bus_kidderpore,Kalighat,bus_kalighat,2,2026-10-06 07:28,07:15,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0126
+REQ_00288,Kidderpore,bus_kidderpore,Kalighat,bus_kalighat,1,2026-10-13 06:22,07:15,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0126
+REQ_00289,BBD Bag,bus_bbd_bag,Hazra,bus_hazra,2,2026-10-07 09:50,09:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0127
+REQ_00290,BBD Bag,bus_bbd_bag,Hazra,bus_hazra,4,2026-11-11 08:10,09:30,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0127
+REQ_00291,Burrabazar,bus_burrabazar,Maidan,bus_maidan,5,2026-10-26 11:27,15:00,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0128
+REQ_00292,Burrabazar,bus_burrabazar,Maidan,bus_maidan,1,2026-10-05 11:21,15:00,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0128
+REQ_00293,Burrabazar,bus_burrabazar,Maidan,bus_maidan,1,2026-11-02 15:16,15:00,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0128
+REQ_00294,Esplanade,bus_esplanade,Bakultala,bus_bakultala,1,2026-10-12 13:05,13:45,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0129
+REQ_00295,Esplanade,bus_esplanade,Behala Chowrasta,bus_behala_chowrasta,1,2026-10-26 14:31,13:45,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0129
+REQ_00296,Esplanade,bus_esplanade,Bangur Avenue,bus_bangur_avenue,2,2026-10-05 11:42,13:00,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0130
+REQ_00297,Esplanade,bus_esplanade,Kalindi More,bus_kalindi_more,1,2026-11-02 12:35,13:00,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0130
+REQ_00298,Rashbehari,bus_rashbehari,Shakuntala Park,bus_shakuntala_park,2,2026-10-14 06:13,06:15,Normal Time,06:00-08:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0131
+REQ_00299,Rashbehari,bus_rashbehari,Shakuntala Park,bus_shakuntala_park,1,2026-11-11 07:12,06:15,Normal Time,06:00-08:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0131
+REQ_00300,Rashbehari,bus_rashbehari,Bakultala,bus_bakultala,1,2026-11-11 06:05,06:15,Normal Time,06:00-08:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0131
+REQ_00301,Rashbehari,bus_rashbehari,Bakultala,bus_bakultala,2,2026-10-21 07:58,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0131
+REQ_00302,Ruby Hospital,bus_ruby_hospital,Behala 14no,bus_behala_14no,1,2026-10-22 18:56,16:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0132
+REQ_00303,Ruby Hospital,bus_ruby_hospital,14 No Bus Stop,bus_behala_14no,2,2026-10-29 16:11,16:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0132
+REQ_00304,Ruby Hospital,bus_ruby_hospital,Behala 14no,bus_behala_14no,4,2026-11-12 19:02,16:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0132
+REQ_00305,Ruby Hospital,bus_ruby_hospital,Behala 14no,bus_behala_14no,2,2026-10-15 16:47,16:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0132
+REQ_00306,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,2,2026-10-23 21:46,20:15,Normal Time,20:00-22:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0133
+REQ_00307,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,1,2026-10-30 20:58,20:15,Normal Time,20:00-22:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0133
+REQ_00308,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,2,2026-10-23 20:32,20:15,Normal Time,20:00-22:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0133
+REQ_00309,Sovabazar,bus_sovabazar,Sinthee More,bus_sinthee_more,1,2026-10-19 10:12,08:15,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0134
+REQ_00310,Sovabazar,bus_sovabazar,Chiria More,bus_chiria_more,2,2026-10-26 10:59,08:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0134
+REQ_00311,Sovabazar,bus_sovabazar,Chiria More,bus_chiria_more,1,2026-10-26 10:28,08:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0134
+REQ_00312,Esplanade,bus_esplanade,Girish Park,bus_girish_park,2,2026-11-10 12:17,15:15,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0135
+REQ_00313,Mominpur,bus_mominpur,Sealdah,bus_sealdah,4,2026-11-12 18:27,18:30,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0136
+REQ_00314,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,1,2026-10-05 22:17,22:30,Normal Time,22:30-00:00,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0137
+REQ_00315,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,1,2026-11-09 22:12,22:30,Normal Time,22:30-00:00,Medical,0,Monday,Weekday,sent_to_operator,CLU_0137
+REQ_00316,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,1,2026-10-05 22:42,22:30,Normal Time,22:30-00:00,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0137
+REQ_00317,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,2,2026-11-09 22:18,22:30,Normal Time,22:30-00:00,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0137
+REQ_00318,Baguiati,bus_baguiati,Dumdum Park,bus_dumdum_park,3,2026-11-13 13:32,15:45,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0138
+REQ_00319,Baguiati,bus_baguiati,Dumdum Park,bus_dumdum_park,3,2026-11-13 15:11,15:45,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0138
+REQ_00320,Baguiati,bus_baguiati,Dumdum Park,bus_dumdum_park,1,2026-10-16 13:46,15:45,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0138
+REQ_00321,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,1,2026-11-11 20:30,21:45,Normal Time,20:00-22:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0139
+REQ_00322,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,3,2026-10-28 21:26,21:45,Normal Time,20:00-22:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0139
+REQ_00323,Taratala,bus_taratala,Esplanade,bus_esplanade,1,2026-11-10 16:00,19:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0140
+REQ_00324,Taratala,bus_taratala,Esplanade,bus_esplanade,4,2026-10-13 17:31,19:30,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0140
+REQ_00325,Taratala,bus_taratala,Wellington,bus_wellington,2,2026-10-27 19:24,19:30,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0140
+REQ_00326,Dalhousie,bus_dalhousie,Barabazar,bus_barabazar,1,2026-10-28 07:10,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0141
+REQ_00327,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-10-14 19:01,19:30,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0142
+REQ_00328,Shakuntala Park,bus_shakuntala_park,Maidan Metro,bus_maidan_metro,4,2026-11-02 16:38,19:30,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0143
+REQ_00329,Shakuntala Park,bus_shakuntala_park,Maidan Metro,bus_maidan_metro,4,2026-11-09 16:03,19:30,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0143
+REQ_00330,Shakuntala Park,bus_shakuntala_park,Maidan Metro,bus_maidan_metro,1,2026-10-26 19:07,19:30,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0143
+REQ_00331,Thakurpukur,bus_thakurpukur,Rabindra Sarovar,bus_rabindra_sarovar,6,2026-11-04 10:39,10:15,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0144
+REQ_00332,Thakurpukur,bus_thakurpukur,Rabindra Sarovar,bus_rabindra_sarovar,6,2026-10-28 08:38,10:15,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0144
+REQ_00333,Kalighat,bus_kalighat,Kasba PS,bus_kasba_ps,1,2026-10-05 11:53,14:30,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0145
+REQ_00334,Kalighat,bus_kalighat,Kasba PS,bus_kasba_ps,1,2026-11-02 11:46,14:30,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0145
+REQ_00335,Kalighat,bus_kalighat,Ballygunge Station,bus_ballygunge_station,2,2026-10-26 13:16,14:30,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0145
+REQ_00336,Kalighat,bus_kalighat,Kasba PS,bus_kasba_ps,3,2026-10-05 13:23,14:30,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0145
+REQ_00337,Ecospace,bus_ecospace,Unitech Gate 2,bus_unitech_gate_2,1,2026-11-13 16:23,18:45,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0146
+REQ_00338,College More,bus_college_more,Kamalgazi,bus_kamalgazi,2,2026-10-14 20:26,20:00,Normal Time,20:00-22:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0147
+REQ_00339,College More,bus_college_more,Dhalai Bridge,bus_dhalai_bridge,2,2026-10-14 21:49,20:00,Normal Time,20:00-22:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0147
+REQ_00340,College More,bus_college_more,Dhalai Bridge,bus_dhalai_bridge,3,2026-11-11 20:30,20:00,Normal Time,20:00-22:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0147
+REQ_00341,Kalindi More,bus_kalindi_more,Maniktala,bus_maniktala,2,2026-11-09 20:27,20:30,Normal Time,20:00-22:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0148
+REQ_00342,Kalindi More,bus_kalindi_more,Maniktala,bus_maniktala,2,2026-11-09 21:09,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0148
+REQ_00343,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,2,2026-11-02 14:25,13:00,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0149
+REQ_00344,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,1,2026-10-26 15:28,13:00,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0149
+REQ_00345,Nagerbazar,bus_nagerbazar,Belgachia Metro,bus_belgachia_metro,2,2026-11-11 07:21,06:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0150
+REQ_00346,Nagerbazar,bus_nagerbazar,Belgachia Metro,bus_belgachia_metro,3,2026-10-28 07:35,06:30,Normal Time,06:00-08:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0150
+REQ_00347,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,4,2026-10-06 17:31,18:30,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0151
+REQ_00348,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,6,2026-11-10 19:06,18:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0151
+REQ_00349,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,4,2026-10-13 16:59,18:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0151
+REQ_00350,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,1,2026-10-13 18:06,18:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0151
+REQ_00351,Uttar Panchannagram,bus_uttar_panchannagram,Ruby Crossing,bus_ruby_crossing,1,2026-11-08 09:59,10:00,Normal Time,08:30-11:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0152
+REQ_00352,Uttar Panchannagram,bus_uttar_panchannagram,Ruby Crossing,bus_ruby_crossing,1,2026-10-18 08:24,10:00,Normal Time,08:30-11:00,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0152
+REQ_00353,Maniktala,bus_maniktala,Belgachia,bus_belgachia,2,2026-11-11 15:19,12:15,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0153
+REQ_00354,Maniktala,bus_maniktala,Belgachia,bus_belgachia,5,2026-11-11 12:12,12:15,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0153
+REQ_00355,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-04 19:43,16:30,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0154
+REQ_00356,Esplanade,bus_esplanade,Babughat,bus_babughat,6,2026-11-04 18:56,16:30,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0154
+REQ_00357,Acropolis Mall,bus_acropolis_mall,Sarada Park,bus_sarada_park,1,2026-10-20 17:48,18:30,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0155
+REQ_00358,Babughat,bus_babughat,DLF1,bus_dlf1,5,2026-10-30 14:50,13:00,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0156
+REQ_00359,Babughat,bus_babughat,DLF1,bus_dlf1,5,2026-10-09 11:47,13:00,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0156
+REQ_00360,Medical College,bus_medical_college,MG Road Metro,bus_mg_road_metro,1,2026-10-15 16:24,17:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0157
+REQ_00361,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-11-09 15:53,11:15,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0158
+REQ_00362,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-10-19 11:50,11:15,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0158
+REQ_00363,Esplanade,bus_esplanade,Barabazar,bus_barabazar,5,2026-11-02 11:50,11:15,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0158
+REQ_00364,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-10-05 13:14,11:15,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0158
+REQ_00365,Vivekananda Road,bus_vivekananda_road,Shyambazar,bus_shyambazar,1,2026-11-11 15:58,11:00,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0159
+REQ_00366,Vivekananda Road,bus_vivekananda_road,Shyambazar,bus_shyambazar,2,2026-10-21 14:58,11:00,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0159
+REQ_00367,Vivekananda Road,bus_vivekananda_road,Shyambazar,bus_shyambazar,2,2026-10-21 11:58,11:00,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0159
+REQ_00368,Ultadanga,bus_ultadanga,Howrah Bridge East,bus_howrah_bridge_east,4,2026-10-13 10:40,10:00,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0160
+REQ_00369,Ramgarh,bus_ramgarh,Baishnabghata,bus_baishnabghata,2,2026-10-07 16:03,17:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0161
+REQ_00370,Chingrighata,bus_chingrighata,Minto Park,bus_minto_park,2,2026-11-11 16:48,16:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0162
+REQ_00371,Chingrighata,bus_chingrighata,Minto Park,bus_minto_park,4,2026-10-07 18:59,16:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0162
+REQ_00372,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-28 18:40,17:15,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0163
+REQ_00373,Maidan Metro,bus_maidan_metro,DLF1,bus_dlf1,1,2026-11-09 07:13,06:30,Normal Time,06:00-08:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0164
+REQ_00374,Maidan Metro,bus_maidan_metro,DLF1,bus_dlf1,3,2026-11-02 06:10,06:30,Normal Time,06:00-08:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0164
+REQ_00375,Dalhousie,bus_dalhousie,Ranikuthi,bus_ranikuthi,1,2026-11-06 22:21,22:30,Normal Time,22:30-00:00,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0165
+REQ_00376,B. B. D. Bagh,bus_dalhousie,Netaji Nagar,bus_netaji_nagar,2,2026-10-16 22:31,22:30,Normal Time,22:30-00:00,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0165
+REQ_00377,Esplanade,bus_esplanade,Chiria More,bus_chiria_more,1,2026-11-15 10:21,08:45,Normal Time,08:30-11:00,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0166
+REQ_00378,Esplanade,bus_esplanade,Chiria More,bus_chiria_more,1,2026-10-25 09:35,08:45,Normal Time,08:30-11:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0166
+REQ_00379,Manton,bus_manton,Taratala,bus_taratala,2,2026-11-03 21:49,20:00,Normal Time,20:00-22:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0167
+REQ_00380,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-10-07 09:23,10:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0168
+REQ_00381,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-11-04 10:10,10:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0168
+REQ_00382,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-11-04 10:42,10:30,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0168
+REQ_00383,Esplanade,bus_esplanade,DLF1,bus_dlf1,1,2026-10-07 06:41,07:45,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0169
+REQ_00384,Majherhat,bus_majherhat,Hazra More,bus_hazra_more,3,2026-11-04 14:22,11:30,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0170
+REQ_00385,Majherhat,bus_majherhat,Hazra More,bus_hazra_more,2,2026-11-04 11:32,11:30,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0170
+REQ_00386,Esplanade,bus_esplanade,Hastings,bus_hastings,1,2026-10-06 14:43,11:15,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0171
+REQ_00387,Esplanade,bus_esplanade,Hastings,bus_hastings,2,2026-11-10 14:01,11:15,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0171
+REQ_00388,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,2,2026-10-13 12:40,11:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0171
+REQ_00389,Esplanade,bus_esplanade,Brace Bridge,bus_brace_bridge,2,2026-10-29 14:10,13:00,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0172
+REQ_00390,Esplanade,bus_esplanade,Sealdah Station,bus_sealdah_station,1,2026-10-28 08:06,09:00,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0173
+REQ_00391,Esplanade,bus_esplanade,Sealdah Station,bus_sealdah_station,1,2026-11-04 10:26,09:00,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0173
+REQ_00392,Esplanade,bus_esplanade,Sealdah Station,bus_sealdah_station,4,2026-10-14 09:57,09:00,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0173
+REQ_00393,South City,bus_south_city,Rabindra Sadan,bus_rabindra_sadan,1,2026-10-08 21:14,20:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0174
+REQ_00394,South City,bus_south_city,Rabindra Sadan,bus_rabindra_sadan,1,2026-11-05 20:27,20:45,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0174
+REQ_00395,Dum Dum,bus_dum_dum,Manicktala,bus_manicktala,1,2026-10-08 14:41,11:00,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0175
+REQ_00396,Dum Dum,bus_dum_dum,Manicktala,bus_manicktala,1,2026-10-22 11:09,11:00,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0175
+REQ_00397,Esplanade,bus_esplanade,Malancha Cinema,bus_malancha_cinema,2,2026-10-27 18:19,19:45,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0176
+REQ_00398,Esplanade,bus_esplanade,Tollygunge,bus_tollygunge,4,2026-11-10 17:54,19:45,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0176
+REQ_00399,Esplanade,bus_esplanade,Malancha Cinema,bus_malancha_cinema,1,2026-11-10 17:06,19:45,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0176
+REQ_00400,Sealdah Station,bus_sealdah_station,Wellington,bus_wellington,1,2026-10-19 12:23,11:15,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0177
+REQ_00401,Sealdah Station,bus_sealdah_station,Wellington,bus_wellington,5,2026-10-26 15:41,11:15,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0177
+REQ_00402,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Bhowanipur,bus_bhowanipur,4,2026-11-03 17:39,18:15,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0178
+REQ_00403,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,2,2026-11-10 16:10,18:15,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0178
+REQ_00404,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,4,2026-10-20 19:25,18:15,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0178
+REQ_00405,Bosepukur,bus_bosepukur,Alipore Court,bus_alipore_court,5,2026-10-30 14:36,13:30,Normal Time,11:00-16:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0179
+REQ_00406,Bosepukur,bus_bosepukur,Hazra More,bus_hazra_more,1,2026-10-09 15:04,13:30,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0179
+REQ_00407,Sushrut Eye hospital,bus_sushrut_eye_hospital,Unitech Gate 2,bus_unitech_gate_2,8,2026-10-30 10:29,09:45,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0180
+REQ_00408,Sushrut Eye hospital,bus_sushrut_eye_hospital,Unitech Gate 2,bus_unitech_gate_2,1,2026-10-30 10:50,09:45,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0180
+REQ_00409,Esplanade,bus_esplanade,Mahamayatala,bus_mahamayatala,8,2026-10-30 09:22,10:30,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0181
+REQ_00410,Behala Chowrasta,bus_behala_chowrasta,Dostipur,bus_dostipur,6,2026-11-06 09:09,09:15,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0182
+REQ_00411,Behala Chowrasta,bus_behala_chowrasta,Dostipur,bus_dostipur,1,2026-11-13 09:39,09:15,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0182
+REQ_00412,Bangur,bus_bangur,Manicktala,bus_manicktala,3,2026-11-07 21:25,21:45,Normal Time,20:00-22:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0183
+REQ_00413,Bangur,bus_bangur,Kankurgachi,bus_kankurgachi,1,2026-11-07 21:30,21:45,Normal Time,20:00-22:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0183
+REQ_00414,Esplanade,bus_esplanade,Vivekananda Road,bus_vivekananda_road,1,2026-10-22 15:55,11:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0184
+REQ_00415,Esplanade,bus_esplanade,Maniktala,bus_maniktala,1,2026-10-22 14:39,11:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0184
+REQ_00416,Esplanade,bus_esplanade,Vivekananda Road,bus_vivekananda_road,2,2026-10-15 14:44,11:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0184
+REQ_00417,Esplanade,bus_esplanade,Baguiati,bus_baguiati,1,2026-11-12 17:30,17:45,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0185
+REQ_00418,Esplanade,bus_esplanade,Ashwini Nagar,bus_ashwini_nagar,2,2026-11-12 18:50,17:45,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0185
+REQ_00419,Esplanade,bus_esplanade,Baguiati,bus_baguiati,2,2026-11-05 16:25,17:45,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0185
+REQ_00420,Esplanade,bus_esplanade,Deshoprio Park,bus_deshoprio_park,2,2026-10-23 10:38,10:30,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0186
+REQ_00421,Esplanade,bus_esplanade,Deshoprio Park,bus_deshoprio_park,4,2026-11-06 08:49,10:30,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0186
+REQ_00422,Rabindra Sadan,bus_rabindra_sadan,Sinthee More,bus_sinthee_more,2,2026-10-29 11:05,12:30,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0187
+REQ_00423,Rabindra Sadan,bus_rabindra_sadan,Sinthee More,bus_sinthee_more,1,2026-11-12 13:45,12:30,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0187
+REQ_00424,Rabindra Sadan,bus_rabindra_sadan,Sinthee More,bus_sinthee_more,1,2026-10-29 13:47,12:30,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0187
+REQ_00425,Rabindra Sadan,bus_rabindra_sadan,Sinthee More,bus_sinthee_more,1,2026-10-08 12:46,12:30,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0187
+REQ_00426,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-07 08:16,09:00,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0188
+REQ_00427,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-10-28 09:14,09:00,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0188
+REQ_00428,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,1,2026-11-04 08:01,09:00,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0188
+REQ_00429,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,2,2026-10-28 09:55,09:00,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0188
+REQ_00430,Esplanade,bus_esplanade,New Alipore,bus_new_alipore,2,2026-10-15 16:28,18:30,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0189
+REQ_00431,Esplanade,bus_esplanade,New Alipore,bus_new_alipore,2,2026-10-22 17:19,18:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0189
+REQ_00432,Kalighat,bus_kalighat,Gariahat,bus_gariahat,1,2026-10-21 06:50,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0190
+REQ_00433,Kalighat,bus_kalighat,Deshapriya Park,bus_deshapriya_park,1,2026-11-04 07:25,07:30,Normal Time,06:00-08:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0190
+REQ_00434,Kalighat,bus_kalighat,Gariahat,bus_gariahat,2,2026-10-28 07:14,07:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0190
+REQ_00435,Kalighat,bus_kalighat,Gariahat,bus_gariahat,2,2026-11-04 07:18,07:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0190
+REQ_00436,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-14 11:34,14:15,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0191
+REQ_00437,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-07 13:17,14:15,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0191
+REQ_00438,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-11-11 11:14,14:15,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0191
+REQ_00439,Esplanade,bus_esplanade,Santragachi Bus Terminus,bus_santragachi_bus_terminus,1,2026-10-14 11:17,11:30,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0192
+REQ_00440,Esplanade,bus_esplanade,Santragachi Bus Terminus,bus_santragachi_bus_terminus,1,2026-10-28 12:12,11:30,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0192
+REQ_00441,Esplanade,bus_esplanade,Santragachi Bus Terminus,bus_santragachi_bus_terminus,3,2026-10-07 11:49,11:30,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0192
+REQ_00442,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,2,2026-11-11 22:16,22:30,Normal Time,22:30-00:00,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0193
+REQ_00443,Esplanade,bus_esplanade,Maidan,bus_maidan,1,2026-10-07 22:07,22:30,Normal Time,22:30-00:00,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0193
+REQ_00444,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,1,2026-10-07 08:10,10:45,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0194
+REQ_00445,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,4,2026-11-11 08:03,10:45,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0194
+REQ_00446,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,4,2026-10-07 08:31,10:45,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0194
+REQ_00447,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,2,2026-11-11 09:51,10:45,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0194
+REQ_00448,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,2,2026-10-21 14:17,14:15,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0195
+REQ_00449,Esplanade,bus_esplanade,Moulali,bus_moulali,1,2026-10-21 13:34,14:15,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0195
+REQ_00450,Barrackpore Court,bus_barrackpore_court,Girish Park,bus_girish_park,4,2026-11-06 17:39,16:45,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0196
+REQ_00451,Barrackpore Court,bus_barrackpore_court,Sovabazar,bus_sovabazar,4,2026-10-09 16:33,16:45,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0196
+REQ_00452,Hridaypur,bus_hridaypur,Haldiram,bus_haldiram,2,2026-11-09 10:16,10:45,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0197
+REQ_00453,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,2,2026-10-28 21:50,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0198
+REQ_00454,Dostipur,bus_dostipur,Khariberia,bus_khariberia,2,2026-10-18 10:40,10:45,Normal Time,08:30-11:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0199
+REQ_00455,Dostipur,bus_dostipur,Bishnupur,bus_bishnupur,2,2026-11-15 08:49,10:45,Normal Time,08:30-11:00,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0199
+REQ_00456,Dostipur,bus_dostipur,Bishnupur,bus_bishnupur,2,2026-11-01 08:10,10:45,Normal Time,08:30-11:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0199
+REQ_00457,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-11-14 21:52,21:30,Normal Time,20:00-22:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0200
+REQ_00458,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-07 20:24,21:30,Normal Time,20:00-22:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0200
+REQ_00459,Nagerbazar,bus_nagerbazar,Maidan,bus_maidan,1,2026-11-11 22:58,22:15,Normal Time,22:30-00:00,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0201
+REQ_00460,Nagerbazar,bus_nagerbazar,Maidan,bus_maidan,1,2026-10-14 22:16,22:15,Normal Time,22:30-00:00,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0201
+REQ_00461,Esplanade,bus_esplanade,Tollygunge,bus_tollygunge,6,2026-11-12 10:36,09:45,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0202
+REQ_00462,Esplanade,bus_esplanade,Mallick Bazar,bus_mallick_bazar,1,2026-10-17 15:59,14:45,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0203
+REQ_00463,Esplanade,bus_esplanade,Mallick Bazar,bus_mallick_bazar,2,2026-10-10 13:33,14:45,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0203
+REQ_00464,Esplanade,bus_esplanade,Mallick Bazar,bus_mallick_bazar,2,2026-10-24 15:44,14:45,Normal Time,11:00-16:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0203
+REQ_00465,BBD Bag,bus_bbd_bag,Howrah,bus_howrah,1,2026-10-07 09:36,09:15,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0204
+REQ_00466,BBD Bag,bus_bbd_bag,Howrah,bus_howrah,1,2026-10-28 09:05,09:15,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0204
+REQ_00467,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-20 14:20,15:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0205
+REQ_00468,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-27 14:23,15:15,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0205
+REQ_00469,Chiria More,bus_chiria_more,Park Street,bus_park_street,3,2026-10-15 22:09,22:45,Normal Time,22:30-00:00,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0206
+REQ_00470,Chiria More,bus_chiria_more,Park Street,bus_park_street,1,2026-11-05 22:55,22:45,Normal Time,22:30-00:00,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0206
+REQ_00471,Rabindra Sadan,bus_rabindra_sadan,P.T.S. More,bus_p_t_s_more,4,2026-10-12 10:44,08:30,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0207
+REQ_00472,Rabindra Sadan,bus_rabindra_sadan,Kolkata Police Training School,bus_p_t_s_more,1,2026-10-05 09:12,08:30,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0207
+REQ_00473,Esplanade,bus_esplanade,Howrah,bus_howrah,1,2026-11-12 21:14,20:00,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0208
+REQ_00474,Esplanade,bus_esplanade,Howrah,bus_howrah,2,2026-11-12 20:57,20:00,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0208
+REQ_00475,Deshoprio Park,bus_deshoprio_park,Acropolis Mall,bus_acropolis_mall,2,2026-10-10 07:43,07:30,Normal Time,06:00-08:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0209
+REQ_00476,Deshoprio Park,bus_deshoprio_park,Acropolis Mall,bus_acropolis_mall,1,2026-11-07 07:51,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0209
+REQ_00477,Bansdroni,bus_bansdroni,Quest Mall,bus_quest_mall,1,2026-11-14 15:55,14:15,Normal Time,11:00-16:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0210
+REQ_00478,Bansdroni,bus_bansdroni,Ballygunge Phari,bus_ballygunge_phari,2,2026-10-31 13:58,14:15,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0210
+REQ_00479,Esplanade,bus_esplanade,Shakuntala Park,bus_shakuntala_park,6,2026-10-13 10:59,10:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0211
+REQ_00480,Esplanade,bus_esplanade,Shakuntala Park,bus_shakuntala_park,1,2026-11-03 10:46,10:15,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0211
+REQ_00481,Esplanade,bus_esplanade,Shibrampur,bus_shibrampur,6,2026-10-13 10:01,10:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0211
+REQ_00482,Kalindi More,bus_kalindi_more,Bangur Avenue,bus_bangur_avenue,4,2026-10-20 17:38,17:00,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0212
+REQ_00483,Esplanade,bus_esplanade,Rajabazar Tram Depot,bus_rajabazar_tram_depot,2,2026-10-16 12:12,12:45,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0213
+REQ_00484,Esplanade,bus_esplanade,Rajabazar Tram Depot,bus_rajabazar_tram_depot,1,2026-10-09 13:26,12:45,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0213
+REQ_00485,Esplanade,bus_esplanade,Rajabazar Tram Depot,bus_rajabazar_tram_depot,2,2026-10-16 12:04,12:45,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0213
+REQ_00486,Maniktala,bus_maniktala,Rajabazar,bus_rajabazar,5,2026-11-04 06:33,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0214
+REQ_00487,Maniktala,bus_maniktala,Rajabazar,bus_rajabazar,3,2026-10-07 06:33,07:30,Normal Time,06:00-08:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0214
+REQ_00488,Maniktala,bus_maniktala,Rajabazar,bus_rajabazar,1,2026-10-28 06:12,07:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0214
+REQ_00489,Esplanade,bus_esplanade,Babughat,bus_babughat,6,2026-10-28 16:46,17:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0215
+REQ_00490,Babubazar,bus_babubazar,Hastings,bus_hastings,1,2026-10-21 12:45,15:15,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0216
+REQ_00491,Patuli,bus_patuli,GD Island,bus_gd_island,1,2026-10-15 18:36,17:45,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0217
+REQ_00492,Patuli,bus_patuli,GD Island,bus_gd_island,1,2026-10-15 17:49,17:45,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0217
+REQ_00493,Patuli,bus_patuli,Sushrut Eye hospital,bus_sushrut_eye_hospital,4,2026-10-29 18:40,17:45,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0217
+REQ_00494,Patuli,bus_patuli,Sushrut,bus_sushrut_eye_hospital,1,2026-10-22 16:29,17:45,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0217
+REQ_00495,Girish Park,bus_girish_park,Esplanade,bus_esplanade,1,2026-11-04 13:39,15:00,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0218
+REQ_00496,Esplanade,bus_esplanade,Hastings,bus_hastings,8,2026-10-15 18:39,16:00,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0219
+REQ_00497,Esplanade,bus_esplanade,Fort William,bus_fort_william,4,2026-11-05 17:29,16:00,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0219
+REQ_00498,Girish Park,bus_girish_park,Bagbazar,bus_bagbazar,1,2026-10-14 11:44,14:00,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0220
+REQ_00499,Ruby Hospital,bus_ruby_hospital,Gariahat,bus_gariahat,4,2026-11-09 18:27,16:45,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0221
+REQ_00500,Ruby Hospital,bus_ruby_hospital,Gariahat,bus_gariahat,1,2026-11-02 18:59,16:45,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0221
+REQ_00501,Thakurpukur 3A,bus_thakurpukur_3a,Hestings,bus_hestings,1,2026-10-10 12:51,12:00,Normal Time,11:00-16:30,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0222
+REQ_00502,Thakurpukur 3A,bus_thakurpukur_3a,Kidderpore,bus_kidderpore,1,2026-11-07 12:00,12:00,Normal Time,11:00-16:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0222
+REQ_00503,Haldirams,bus_haldirams,Hatibagan,bus_hatibagan,2,2026-11-05 16:53,18:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0223
+REQ_00504,Esplanade,bus_esplanade,Rabindra Sarovar,bus_rabindra_sarovar,6,2026-11-13 16:53,19:30,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0224
+REQ_00505,Esplanade,bus_esplanade,Rabindra Sarovar,bus_rabindra_sarovar,4,2026-10-23 16:13,19:30,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0224
+REQ_00506,DLF1,bus_dlf1,Axis Mall,bus_axis_mall,3,2026-10-22 21:45,21:15,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0225
+REQ_00507,DLF1,bus_dlf1,Axis Mall,bus_axis_mall,1,2026-10-15 21:28,21:15,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0225
+REQ_00508,Gariahat,bus_gariahat,Ruby Hospital,bus_ruby_hospital,1,2026-10-31 15:19,14:15,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0226
+REQ_00509,Ajaynagar,bus_ajaynagar,BBD Bag,bus_bbd_bag,3,2026-10-06 07:29,06:00,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0227
+REQ_00510,Ajoynagar,bus_ajaynagar,BBD Bag,bus_bbd_bag,2,2026-11-10 06:20,06:00,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0227
+REQ_00511,Esplanade,bus_esplanade,College Street,bus_college_street,2,2026-10-20 09:09,10:00,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0228
+REQ_00512,Hazra More,bus_hazra_more,Kalighat,bus_kalighat,1,2026-10-26 06:45,06:00,Normal Time,06:00-08:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0229
+REQ_00513,Hazra More,bus_hazra_more,Kalighat,bus_kalighat,1,2026-10-12 06:59,06:00,Normal Time,06:00-08:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0229
+REQ_00514,Hazra More,bus_hazra_more,Kalighat,bus_kalighat,1,2026-11-09 07:06,06:00,Normal Time,06:00-08:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0229
+REQ_00515,Hazra More,bus_hazra_more,Kalighat,bus_kalighat,2,2026-10-26 07:14,06:00,Normal Time,06:00-08:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0229
+REQ_00516,Hazra More,bus_hazra_more,Esplanade,bus_esplanade,1,2026-10-30 20:18,20:00,Normal Time,20:00-22:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0230
+REQ_00517,Hazra More,bus_hazra_more,Esplanade,bus_esplanade,1,2026-10-09 21:52,20:00,Normal Time,20:00-22:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0230
+REQ_00518,Beckbagan,bus_beckbagan,GPO,bus_gpo,1,2026-11-11 19:50,19:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0231
+REQ_00519,Beckbagan,bus_beckbagan,BBD Bag,bus_bbd_bag,2,2026-11-11 17:11,19:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0231
+REQ_00520,Rajabazar,bus_rajabazar,Ultadanga,bus_ultadanga,2,2026-11-02 14:20,14:00,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0232
+REQ_00521,Rajabazar,bus_rajabazar,Ultadanga,bus_ultadanga,1,2026-10-12 12:56,14:00,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0232
+REQ_00522,Esplanade,bus_esplanade,College Street,bus_college_street,6,2026-10-22 09:45,09:30,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0233
+REQ_00523,Esplanade,bus_esplanade,College Street,bus_college_street,4,2026-11-05 10:25,09:30,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0233
+REQ_00524,Esplanade,bus_esplanade,College Street,bus_college_street,1,2026-11-05 08:00,09:30,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0233
+REQ_00525,Esplanade,bus_esplanade,Karigari Bhawan,bus_karigari_bhawan,2,2026-11-12 12:30,14:45,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0234
+REQ_00526,Esplanade,bus_esplanade,Sukhobrishti More,bus_sukhobrishti_more,1,2026-10-22 14:09,14:45,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0234
+REQ_00527,Park Street,bus_park_street,Howrah Station,bus_howrah_station,1,2026-10-30 14:57,12:00,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0235
+REQ_00528,Park Street,bus_park_street,Howrah Station,bus_howrah_station,2,2026-10-30 15:27,12:00,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0235
+REQ_00529,Esplanade,bus_esplanade,Shapoorji,bus_shapoorji,1,2026-10-09 10:30,09:30,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0236
+REQ_00530,Esplanade,bus_esplanade,Shapoorji,bus_shapoorji,2,2026-11-06 09:44,09:30,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0236
+REQ_00531,Kalighat,bus_kalighat,Bosepukur,bus_bosepukur,2,2026-11-11 11:43,12:45,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0237
+REQ_00532,Kalighat,bus_kalighat,Bosepukur,bus_bosepukur,3,2026-11-04 11:30,12:45,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0237
+REQ_00533,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-27 06:36,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0238
+REQ_00534,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-20 06:18,07:30,Normal Time,06:00-08:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0238
+REQ_00535,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-11-03 06:54,07:30,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0238
+REQ_00536,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-11-03 07:17,07:30,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0238
+REQ_00537,Hiland Park,bus_hiland_park,Narkelbagan,bus_narkelbagan,2,2026-10-08 13:05,12:45,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0239
+REQ_00538,Gariahat,bus_gariahat,Esplanade,bus_esplanade,1,2026-10-20 11:03,12:30,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0240
+REQ_00539,Gariahat,bus_gariahat,Esplanade,bus_esplanade,1,2026-10-27 13:30,12:30,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0240
+REQ_00540,Birati More,bus_birati_more,Bangur Avenue,bus_bangur_avenue,2,2026-10-24 14:39,15:00,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0241
+REQ_00541,Birati More,bus_birati_more,Diamond Plaza,bus_diamond_plaza,1,2026-10-10 13:41,15:00,Normal Time,11:00-16:30,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0241
+REQ_00542,Birati More,bus_birati_more,Diamond Plaza,bus_diamond_plaza,2,2026-10-17 15:49,15:00,Normal Time,11:00-16:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0241
+REQ_00543,Esplanade,bus_esplanade,Wellington,bus_wellington,4,2026-10-22 17:02,16:00,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0242
+REQ_00544,Maidan,bus_maidan,Park Street,bus_park_street,3,2026-11-02 20:57,20:45,Normal Time,20:00-22:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0243
+REQ_00545,Kidderpore,bus_kidderpore,Ramnagar,bus_ramnagar,1,2026-10-10 14:24,13:30,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0244
+REQ_00546,Kidderpore,bus_kidderpore,Garden Reach,bus_garden_reach,1,2026-10-24 12:28,13:30,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0244
+REQ_00547,Esplanade,bus_esplanade,B. B. D. Bagh,bus_dalhousie,1,2026-11-12 13:49,11:45,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0245
+REQ_00548,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-11-12 11:59,11:45,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0245
+REQ_00549,Babughat,bus_babughat,Patipukur,bus_patipukur,1,2026-11-12 19:07,19:00,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0246
+REQ_00550,Babughat,bus_babughat,Patipukur,bus_patipukur,8,2026-10-22 18:25,19:00,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0246
+REQ_00551,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,8,2026-11-13 08:19,10:00,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0247
+REQ_00552,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-10-07 10:41,08:15,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0248
+REQ_00553,Park Street,bus_park_street,Ruby,bus_ruby,8,2026-11-03 17:47,17:45,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0249
+REQ_00554,Park Street,bus_park_street,Ruby,bus_ruby,1,2026-10-06 16:47,17:45,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0249
+REQ_00555,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,6,2026-10-05 16:07,16:45,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0250
+REQ_00556,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,4,2026-10-05 17:27,16:45,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0250
+REQ_00557,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,8,2026-11-09 19:20,16:45,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0250
+REQ_00558,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,2,2026-10-12 18:53,16:45,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0250
+REQ_00559,Esplanade,bus_esplanade,Brace Bridge,bus_brace_bridge,3,2026-11-09 15:24,12:00,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0251
+REQ_00560,Sreebhumi,bus_sreebhumi,B.B.D. Bag,bus_dalhousie,2,2026-10-29 20:11,21:15,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0252
+REQ_00561,Sreebhumi,bus_sreebhumi,Dalhousie,bus_dalhousie,2,2026-11-05 20:40,21:15,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0252
+REQ_00562,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,2,2026-10-25 16:12,17:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0253
+REQ_00563,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,2,2026-11-01 19:11,17:45,Normal Time,16:30-20:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0253
+REQ_00564,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,1,2026-11-15 18:18,17:45,Normal Time,16:30-20:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0253
+REQ_00565,Dalhousie,bus_dalhousie,Bansdroni,bus_bansdroni,1,2026-10-16 21:37,20:45,Normal Time,20:00-22:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0254
+REQ_00566,Esplanade,bus_esplanade,B.B.D. Bag,bus_dalhousie,1,2026-10-27 08:13,08:45,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0255
+REQ_00567,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,1,2026-11-10 08:40,08:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0255
+REQ_00568,Esplanade,bus_esplanade,B. B. D. Bagh,bus_dalhousie,1,2026-11-03 08:17,08:45,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0255
+REQ_00569,Esplanade,bus_esplanade,Maniktala,bus_maniktala,6,2026-10-29 17:37,17:15,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0256
+REQ_00570,Esplanade,bus_esplanade,Rajabazar,bus_rajabazar,1,2026-11-12 19:47,17:15,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0256
+REQ_00571,Agarpara Station,bus_agarpara_station,Sinthee More,bus_sinthee_more,1,2026-11-11 06:28,06:45,Normal Time,06:00-08:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0257
+REQ_00572,Agarpara Station,bus_agarpara_station,Chiria More,bus_chiria_more,2,2026-10-07 07:13,06:45,Normal Time,06:00-08:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0257
+REQ_00573,Agarpara Station,bus_agarpara_station,Sinthee More,bus_sinthee_more,1,2026-10-07 06:30,06:45,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0257
+REQ_00574,Agarpara Station,bus_agarpara_station,Chiria More,bus_chiria_more,1,2026-11-04 06:29,06:45,Normal Time,06:00-08:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0257
+REQ_00575,Hastings,bus_hastings,Esplanade,bus_esplanade,1,2026-10-22 06:50,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0258
+REQ_00576,Hastings,bus_hastings,Esplanade,bus_esplanade,1,2026-10-08 07:56,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0258
+REQ_00577,Esplanade,bus_esplanade,Maniktala,bus_maniktala,1,2026-10-08 19:47,17:15,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0259
+REQ_00578,Esplanade,bus_esplanade,Maniktala,bus_maniktala,4,2026-11-12 17:20,17:15,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0259
+REQ_00579,Brace Bridge,bus_brace_bridge,Alipore Court,bus_alipore_court,2,2026-11-03 13:28,11:45,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0260
+REQ_00580,Brace Bridge,bus_brace_bridge,Alipore Court,bus_alipore_court,5,2026-10-06 12:57,11:45,Normal Time,11:00-16:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0260
+REQ_00581,GPO,bus_gpo,BBD Bag,bus_bbd_bag,4,2026-10-19 09:43,08:15,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0261
+REQ_00582,Maidan Metro,bus_maidan_metro,Rabindra Sadan,bus_rabindra_sadan,2,2026-10-19 21:37,21:45,Normal Time,20:00-22:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0262
+REQ_00583,Maidan Metro,bus_maidan_metro,Rabindra Sadan,bus_rabindra_sadan,2,2026-10-19 20:50,21:45,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0262
+REQ_00584,Howrah Station,bus_howrah_station,Howrah Bridge East,bus_howrah_bridge_east,1,2026-11-10 12:10,12:30,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0263
+REQ_00585,Kestopur,bus_kestopur,Ultadanga,bus_ultadanga,1,2026-10-28 10:10,10:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0264
+REQ_00586,Kestopur,bus_kestopur,Ultadanga,bus_ultadanga,8,2026-10-28 09:49,10:30,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0264
+REQ_00587,Kestopur,bus_kestopur,Ultadanga,bus_ultadanga,8,2026-10-14 08:47,10:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0264
+REQ_00588,Hazra More,bus_hazra_more,Golf Green,bus_golf_green,4,2026-11-12 19:57,19:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0265
+REQ_00589,Hazra More,bus_hazra_more,Golf Green,bus_golf_green,1,2026-11-05 16:19,19:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0265
+REQ_00590,Hazra More,bus_hazra_more,Golf Green,bus_golf_green,2,2026-10-15 19:22,19:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0265
+REQ_00591,Esplanade,bus_esplanade,Burrabazar,bus_burrabazar,2,2026-10-27 09:38,10:00,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0266
+REQ_00592,Esplanade,bus_esplanade,Burrabazar,bus_burrabazar,1,2026-11-10 09:25,10:00,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0266
+REQ_00593,Esplanade,bus_esplanade,Burrabazar,bus_burrabazar,2,2026-10-27 09:00,10:00,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0266
+REQ_00594,Esplanade,bus_esplanade,Sreebhumi,bus_sreebhumi,2,2026-10-30 14:08,14:30,Normal Time,11:00-16:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0267
+REQ_00595,Esplanade,bus_esplanade,Sreebhumi,bus_sreebhumi,1,2026-11-06 13:04,14:30,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0267
+REQ_00596,Esplanade,bus_esplanade,Sreebhumi,bus_sreebhumi,1,2026-10-23 14:11,14:30,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0267
+REQ_00597,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,2,2026-10-16 12:11,14:30,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0267
+REQ_00598,Sealdah Station,bus_sealdah_station,Maniktala,bus_maniktala,5,2026-11-12 14:07,11:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0268
+REQ_00599,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,3,2026-11-13 14:44,15:30,Normal Time,11:00-16:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0269
+REQ_00600,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,1,2026-10-23 12:37,15:30,Normal Time,11:00-16:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0269
+REQ_00601,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-11-13 12:22,15:30,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0269
+REQ_00602,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-11-13 13:03,15:30,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0269
+REQ_00603,Alipore Court,bus_alipore_court,Mominpore,bus_mominpore,6,2026-11-13 18:17,18:30,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0270
+REQ_00604,Kamalgazi,bus_kamalgazi,Ajoynagar,bus_ajaynagar,1,2026-10-12 08:50,09:30,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0271
+REQ_00605,Kamalgazi,bus_kamalgazi,Ajaynagar,bus_ajaynagar,2,2026-11-02 10:35,09:30,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0271
+REQ_00606,Kamalgazi,bus_kamalgazi,Ajoynagar,bus_ajaynagar,6,2026-10-05 08:59,09:30,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0271
+REQ_00607,Laketown,bus_laketown,Airport 3no,bus_airport_3no,4,2026-11-09 08:19,08:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0272
+REQ_00608,Laketown,bus_laketown,Airport 3no,bus_airport_3no,8,2026-10-26 10:48,08:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0272
+REQ_00609,Laketown,bus_laketown,Airport 3no,bus_airport_3no,4,2026-10-26 08:12,08:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0272
+REQ_00610,Ultadanga,bus_ultadanga,Grey St,bus_grey_st,1,2026-11-09 18:01,16:15,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0273
+REQ_00611,Ultadanga,bus_ultadanga,Nimtala Ghat St,bus_nimtala_ghat_st,4,2026-10-19 18:22,16:15,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0273
+REQ_00612,Ultadanga,bus_ultadanga,Grey St,bus_grey_st,6,2026-11-02 17:32,16:15,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0273
+REQ_00613,Kalikapur,bus_kalikapur,Bhawanipur,bus_bhawanipur,5,2026-11-12 22:23,22:00,Normal Time,22:30-00:00,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0274
+REQ_00614,Esplanade,bus_esplanade,Bhowanipur,bus_bhowanipur,2,2026-10-28 13:45,13:00,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0275
+REQ_00615,Esplanade,bus_esplanade,Bhowanipur,bus_bhowanipur,1,2026-10-21 14:07,13:00,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0275
+REQ_00616,Esplanade,bus_esplanade,Bhowanipur,bus_bhowanipur,2,2026-10-21 14:14,13:00,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0275
+REQ_00617,Jadavpur PS,bus_jadavpur_ps,New Alipore,bus_new_alipore,1,2026-11-09 22:07,22:45,Normal Time,22:30-00:00,Medical,0,Monday,Weekday,sent_to_operator,CLU_0276
+REQ_00618,Jadavpur PS,bus_jadavpur_ps,New Alipore,bus_new_alipore,1,2026-11-09 22:47,22:45,Normal Time,22:30-00:00,Medical,0,Monday,Weekday,sent_to_operator,CLU_0276
+REQ_00619,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,4,2026-11-09 19:22,18:30,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0277
+REQ_00620,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,4,2026-10-26 19:32,18:30,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0277
+REQ_00621,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,1,2026-10-26 16:07,18:30,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0277
+REQ_00622,Nabanna,bus_nabanna,Thakurpukur,bus_thakurpukur,2,2026-11-13 18:09,16:15,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0278
+REQ_00623,Nabanna,bus_nabanna,Thakurpukur,bus_thakurpukur,4,2026-10-09 16:42,16:15,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0278
+REQ_00624,Esplanade,bus_esplanade,Hastings,bus_hastings,6,2026-10-08 19:28,16:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0279
+REQ_00625,Esplanade,bus_esplanade,Hastings,bus_hastings,2,2026-10-08 16:11,16:00,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0279
+REQ_00626,Rajabagan,bus_rajabagan,Princep Ghat,bus_princep_ghat,3,2026-11-05 11:25,15:45,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0280
+REQ_00627,Rajabagan,bus_rajabagan,Princep Ghat,bus_princep_ghat,5,2026-11-05 13:49,15:45,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0280
+REQ_00628,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,1,2026-10-23 07:26,07:45,Normal Time,06:00-08:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0281
+REQ_00629,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,1,2026-10-16 06:15,07:45,Normal Time,06:00-08:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0281
+REQ_00630,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,2,2026-11-13 06:55,07:45,Normal Time,06:00-08:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0281
+REQ_00631,Esplanade,bus_esplanade,Pailan,bus_pailan,1,2026-10-29 21:36,21:00,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0282
+REQ_00632,Esplanade,bus_esplanade,Pailan,bus_pailan,1,2026-11-12 20:21,21:00,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0282
+REQ_00633,Rabindra Sadan,bus_rabindra_sadan,Sakher Bazar,bus_sakher_bazar,1,2026-11-05 22:51,22:30,Normal Time,22:30-00:00,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0283
+REQ_00634,Lake Mall,bus_lake_mall,Park Street,bus_park_street,1,2026-10-20 15:51,14:15,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0284
+REQ_00635,Lake Mall,bus_lake_mall,Park Street,bus_park_street,2,2026-10-13 14:25,14:15,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0284
+REQ_00636,Ultadanga,bus_ultadanga,Hatibagan,bus_hatibagan,3,2026-10-29 13:59,14:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0285
+REQ_00637,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,6,2026-11-13 17:54,19:30,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0286
+REQ_00638,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,1,2026-10-16 18:43,19:30,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0286
+REQ_00639,Esplanade,bus_esplanade,Burrabazar,bus_burrabazar,1,2026-10-16 17:01,19:30,Office Time,16:30-20:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0286
+REQ_00640,Esplanade,bus_esplanade,Subodh Mullick Square,bus_wellington,6,2026-10-06 08:20,09:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0287
+REQ_00641,Park Street,bus_park_street,Dalhousie,bus_dalhousie,2,2026-10-08 10:42,10:15,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0288
+REQ_00642,Park Street,bus_park_street,Raj Bhawan,bus_raj_bhawan,8,2026-10-22 09:56,10:15,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0288
+REQ_00643,Park Street,bus_park_street,B.B.D. Bag,bus_dalhousie,2,2026-11-05 10:24,10:15,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0288
+REQ_00644,Park Street,bus_park_street,Raj Bhawan,bus_raj_bhawan,8,2026-10-15 08:06,10:15,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0288
+REQ_00645,Esplanade,bus_esplanade,Gariahat,bus_gariahat,8,2026-10-14 18:30,19:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0289
+REQ_00646,Tobin Road,bus_tobin_road,Sakher Bazar,bus_sakher_bazar,4,2026-11-12 18:57,19:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0290
+REQ_00647,Tobin Road,bus_tobin_road,Sakher Bazar,bus_sakher_bazar,1,2026-10-15 19:24,19:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0290
+REQ_00648,Wellington,bus_wellington,Deshapriya Park,bus_deshapriya_park,1,2026-10-30 09:47,09:45,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0291
+REQ_00649,Wellington,bus_wellington,Deshapriya Park,bus_deshapriya_park,2,2026-10-09 08:44,09:45,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0291
+REQ_00650,Exide,bus_exide,Rashbehari Xing,bus_rashbehari_xing,1,2026-10-29 17:40,17:45,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0292
+REQ_00651,Exide,bus_exide,Rashbehari Xing,bus_rashbehari_xing,1,2026-10-15 17:33,17:45,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0292
+REQ_00652,Exide,bus_exide,Rashbehari Xing,bus_rashbehari_xing,6,2026-10-15 19:50,17:45,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0292
+REQ_00653,Shyambazar,bus_shyambazar,Howrah Station,bus_howrah_station,6,2026-11-06 17:01,19:30,Office Time,16:30-20:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0293
+REQ_00654,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-23 06:36,07:15,Normal Time,06:00-08:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0294
+REQ_00655,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-11-06 07:49,07:15,Normal Time,06:00-08:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0294
+REQ_00656,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Hestings,bus_hestings,1,2026-11-10 12:26,12:15,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0295
+REQ_00657,Esplanade,bus_esplanade,Jhinjhira Bazar,bus_jhinjhira_bazar,1,2026-10-24 14:43,14:00,Normal Time,11:00-16:30,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0296
+REQ_00658,Esplanade,bus_esplanade,Brace Bridge,bus_brace_bridge,2,2026-11-14 15:16,14:00,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0296
+REQ_00659,Esplanade,bus_esplanade,Jhinjhira Bazar,bus_jhinjhira_bazar,1,2026-10-24 12:30,14:00,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0296
+REQ_00660,Bangur,bus_bangur,Teghoria,bus_teghoria,2,2026-10-25 19:08,16:15,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0297
+REQ_00661,Ruby Hospital,bus_ruby_hospital,Hazra More,bus_hazra_more,1,2026-10-25 15:53,13:30,Normal Time,11:00-16:30,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0298
+REQ_00662,Ruby Hospital,bus_ruby_hospital,Hazra More,bus_hazra_more,1,2026-10-18 13:47,13:30,Normal Time,11:00-16:30,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0298
+REQ_00663,Ruby Hospital,bus_ruby_hospital,Hazra More,bus_hazra_more,1,2026-11-15 14:03,13:30,Normal Time,11:00-16:30,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0298
+REQ_00664,Ruby Hospital,bus_ruby_hospital,Alipore Court,bus_alipore_court,1,2026-10-11 14:16,13:30,Normal Time,11:00-16:30,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0298
+REQ_00665,Maniktala,bus_maniktala,Taratala,bus_taratala,6,2026-10-06 18:05,19:00,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0299
+REQ_00666,Maniktala,bus_maniktala,Taratala,bus_taratala,1,2026-10-13 18:36,19:00,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0299
+REQ_00667,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,1,2026-11-11 06:25,06:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0300
+REQ_00668,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,2,2026-10-07 07:09,06:30,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0300
+REQ_00669,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,1,2026-11-11 07:29,06:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0300
+REQ_00670,Dunlop More,bus_dunlop_more,Sinthee More,bus_sinthee_more,6,2026-11-10 18:20,17:15,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0301
+REQ_00671,Dunlop More,bus_dunlop_more,Sinthee More,bus_sinthee_more,4,2026-11-03 19:05,17:15,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0301
+REQ_00672,Dunlop More,bus_dunlop_more,Sinthee More,bus_sinthee_more,1,2026-10-13 19:05,17:15,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0301
+REQ_00673,Babughat,bus_babughat,Metiabruz,bus_metiabruz,1,2026-10-19 15:12,13:15,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0302
+REQ_00674,Babughat,bus_babughat,Metiabruz,bus_metiabruz,1,2026-10-19 15:38,13:15,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0302
+REQ_00675,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-11-09 15:05,12:15,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0303
+REQ_00676,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-10-26 13:09,12:15,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0303
+REQ_00677,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-10-12 15:27,12:15,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0303
+REQ_00678,Esplanade,bus_esplanade,Barabazar,bus_barabazar,2,2026-10-05 15:06,12:15,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0303
+REQ_00679,Acropolis Mall,bus_acropolis_mall,Lake Mall,bus_lake_mall,1,2026-10-27 08:05,08:45,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0304
+REQ_00680,Acropolis Mall,bus_acropolis_mall,Deshoprio Park,bus_deshoprio_park,1,2026-11-03 10:29,08:45,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0304
+REQ_00681,Dalhousie,bus_dalhousie,Park Street,bus_park_street,1,2026-10-12 22:29,22:45,Normal Time,22:30-00:00,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0305
+REQ_00682,Dalhousie,bus_dalhousie,Esplanade,bus_esplanade,2,2026-10-26 22:39,22:45,Normal Time,22:30-00:00,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0305
+REQ_00683,Dumdum Park,bus_dumdum_park,Hatiara,bus_hatiara,1,2026-11-10 17:41,17:00,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0306
+REQ_00684,Dumdum Park,bus_dumdum_park,Hatiara,bus_hatiara,2,2026-11-10 17:05,17:00,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0306
+REQ_00685,Dumdum Park,bus_dumdum_park,Hatiara,bus_hatiara,4,2026-10-13 19:27,17:00,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0306
+REQ_00686,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,2,2026-10-28 20:21,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0307
+REQ_00687,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-11-11 21:26,20:30,Normal Time,20:00-22:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0307
+REQ_00688,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,2,2026-10-29 18:35,19:15,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0308
+REQ_00689,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,4,2026-10-29 16:31,19:15,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0308
+REQ_00690,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,2,2026-11-12 19:01,19:15,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0308
+REQ_00691,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,3,2026-11-14 14:26,14:15,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0309
+REQ_00692,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,3,2026-10-17 15:13,14:15,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0309
+REQ_00693,Ruby Crossing,bus_ruby_crossing,Kasba,bus_kasba,2,2026-10-08 09:56,09:30,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0310
+REQ_00694,Ruby Crossing,bus_ruby_crossing,Acropolis Mall,bus_acropolis_mall,1,2026-11-05 08:51,09:30,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0310
+REQ_00695,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,3,2026-11-03 15:42,11:30,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0311
+REQ_00696,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,5,2026-10-27 14:53,11:30,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0311
+REQ_00697,Jadavpur 8B,bus_jadavpur_8b,Baghajatin,bus_baghajatin,2,2026-11-05 21:46,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0312
+REQ_00698,Jadavpur 8B,bus_jadavpur_8b,Baghajatin,bus_baghajatin,1,2026-10-22 21:52,20:30,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0312
+REQ_00699,Jadavpur 8B,bus_jadavpur_8b,Baghajatin,bus_baghajatin,1,2026-10-15 21:26,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0312
+REQ_00700,Jadavpur 8B,bus_jadavpur_8b,Baghajatin,bus_baghajatin,1,2026-10-29 21:18,20:30,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0312
+REQ_00701,Esplanade,bus_esplanade,Thakurpukur,bus_thakurpukur,2,2026-10-26 19:54,17:15,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0313
+REQ_00702,Esplanade,bus_esplanade,Thakurpukur,bus_thakurpukur,2,2026-10-05 19:09,17:15,Office Time,16:30-20:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0313
+REQ_00703,Park Street,bus_park_street,Maidan,bus_maidan,8,2026-11-09 18:26,17:00,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0314
+REQ_00704,Park Street,bus_park_street,Maidan,bus_maidan,4,2026-10-19 18:58,17:00,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0314
+REQ_00705,Park Street,bus_park_street,Exide,bus_exide,1,2026-11-02 17:44,17:00,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0314
+REQ_00706,Maidan Metro,bus_maidan_metro,Barabazar,bus_barabazar,2,2026-10-31 17:33,17:30,Normal Time,16:30-20:00,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0315
+REQ_00707,Maidan Metro,bus_maidan_metro,Barabazar,bus_barabazar,2,2026-10-24 18:48,17:30,Normal Time,16:30-20:00,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0315
+REQ_00708,Esplanade,bus_esplanade,PTS,bus_pts,1,2026-11-13 22:28,22:30,Normal Time,22:30-00:00,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0316
+REQ_00709,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,1,2026-11-12 20:45,20:30,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0317
+REQ_00710,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,2,2026-10-15 20:20,20:30,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0317
+REQ_00711,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,3,2026-10-22 21:06,20:30,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0317
+REQ_00712,Esplanade,bus_esplanade,Jadavpur PS,bus_jadavpur_ps,2,2026-11-07 14:55,13:45,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0318
+REQ_00713,Esplanade,bus_esplanade,Jadavpur PS,bus_jadavpur_ps,2,2026-11-14 14:28,13:45,Normal Time,11:00-16:30,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0318
+REQ_00714,Wellington,bus_wellington,Esplanade,bus_esplanade,1,2026-10-14 22:58,22:15,Normal Time,22:30-00:00,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0319
+REQ_00715,Wellington,bus_wellington,Esplanade,bus_esplanade,1,2026-10-07 22:36,22:15,Normal Time,22:30-00:00,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0319
+REQ_00716,Hazra More,bus_hazra_more,Mominpore,bus_mominpore,1,2026-10-20 06:11,07:00,Normal Time,06:00-08:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0320
+REQ_00717,Swabhumi,bus_swabhumi,Kaikhali,bus_kaikhali,2,2026-11-11 10:08,09:45,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0321
+REQ_00718,Swabhumi,bus_swabhumi,Kaikhali,bus_kaikhali,2,2026-10-28 09:42,09:45,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0321
+REQ_00719,Maniktala,bus_maniktala,Park Street,bus_park_street,3,2026-11-14 11:36,14:30,Normal Time,11:00-16:30,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0322
+REQ_00720,VIP Bazar,bus_vip_bazar,Science City,bus_science_city,2,2026-10-08 06:42,06:45,Normal Time,06:00-08:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0323
+REQ_00721,VIP Bazar,bus_vip_bazar,Science City,bus_science_city,5,2026-10-22 06:15,06:45,Normal Time,06:00-08:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0323
+REQ_00722,Subodh Mullick Square,bus_wellington,Agarpara Station,bus_agarpara_station,5,2026-11-04 12:18,13:45,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0324
+REQ_00723,Subodh Mullick Square,bus_wellington,Agarpara Station,bus_agarpara_station,1,2026-10-28 12:03,13:45,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0324
+REQ_00724,Subodh Mullick Square,bus_wellington,Agarpara Station,bus_agarpara_station,1,2026-10-07 13:09,13:45,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0324
+REQ_00725,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,1,2026-11-03 19:04,19:00,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0325
+REQ_00726,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,4,2026-10-06 18:35,19:00,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0325
+REQ_00727,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-14 20:34,20:30,Normal Time,20:00-22:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0326
+REQ_00728,Esplanade,bus_esplanade,Babughat,bus_babughat,5,2026-11-04 21:02,20:30,Normal Time,20:00-22:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0326
+REQ_00729,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-11-03 09:02,09:15,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0327
+REQ_00730,Esplanade,bus_esplanade,Babughat,bus_babughat,4,2026-11-03 08:19,09:15,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0327
+REQ_00731,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-06 08:46,09:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0327
+REQ_00732,Rashbehari,bus_rashbehari,Dhakuria,bus_dhakuria,1,2026-10-24 18:13,19:30,Normal Time,16:30-20:00,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0328
+REQ_00733,Rashbehari,bus_rashbehari,Dhakuria,bus_dhakuria,5,2026-10-24 16:58,19:30,Normal Time,16:30-20:00,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0328
+REQ_00734,Rashbehari,bus_rashbehari,Dhakuria,bus_dhakuria,2,2026-10-10 19:00,19:30,Normal Time,16:30-20:00,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0328
+REQ_00735,Rashbehari,bus_rashbehari,Dhakuria,bus_dhakuria,2,2026-10-31 19:48,19:30,Normal Time,16:30-20:00,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0328
+REQ_00736,Thakurpukur 3A (Joka),bus_thakurpukur_3a_joka,Sakher Bazar,bus_sakher_bazar,1,2026-11-07 18:24,16:30,Normal Time,16:30-20:00,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0329
+REQ_00737,Thakurpukur 3A (Joka),bus_thakurpukur_3a_joka,Sakher Bazar,bus_sakher_bazar,3,2026-10-10 16:29,16:30,Normal Time,16:30-20:00,Standard Commute,0,Saturday,Weekend,sent_to_operator,CLU_0329
+REQ_00738,MG Road Metro,bus_mg_road_metro,Bhawanipur,bus_bhawanipur,8,2026-10-05 18:31,17:15,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0330
+REQ_00739,MG Road Metro,bus_mg_road_metro,Bhawanipur,bus_bhawanipur,1,2026-10-12 19:07,17:15,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0330
+REQ_00740,Gariahat,bus_gariahat,Golpark,bus_golpark,1,2026-11-05 17:56,16:15,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0331
+REQ_00741,Gariahat,bus_gariahat,Golpark,bus_golpark,1,2026-11-12 16:44,16:15,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0331
+REQ_00742,Esplanade,bus_esplanade,Babughat,bus_babughat,3,2026-10-29 21:07,21:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0332
+REQ_00743,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,1,2026-10-06 15:51,11:45,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0333
+REQ_00744,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,5,2026-10-13 14:04,11:45,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0333
+REQ_00745,Rajabagan,bus_rajabagan,Barabazar,bus_barabazar,1,2026-10-26 12:21,13:30,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0334
+REQ_00746,Behala Chowrasta,bus_behala_chowrasta,Kasba PS,bus_kasba_ps,3,2026-11-12 11:50,11:00,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0335
+REQ_00747,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,2,2026-10-15 15:50,14:45,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0336
+REQ_00748,Esplanade,bus_esplanade,Maidan,bus_maidan,1,2026-10-29 15:39,14:45,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0336
+REQ_00749,Esplanade,bus_esplanade,Park Street,bus_park_street,1,2026-10-26 19:46,17:15,Office Time,16:30-20:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0337
+REQ_00750,Esplanade,bus_esplanade,Park Street,bus_park_street,1,2026-10-05 16:08,17:15,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0337
+REQ_00751,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-10 17:03,18:30,Normal Time,16:30-20:00,Medical,0,Saturday,Weekend,sent_to_operator,CLU_0338
+REQ_00752,Esplanade,bus_esplanade,Hestings,bus_hestings,2,2026-10-23 15:19,14:30,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0339
+REQ_00753,Esplanade,bus_esplanade,Hestings,bus_hestings,1,2026-10-09 14:14,14:30,Normal Time,11:00-16:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0339
+REQ_00754,Esplanade,bus_esplanade,Hestings,bus_hestings,2,2026-10-30 15:13,14:30,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0339
+REQ_00755,Esplanade,bus_esplanade,Park Street,bus_park_street,1,2026-11-04 07:02,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0340
+REQ_00756,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,3,2026-10-06 12:24,11:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0341
+REQ_00757,Maidan Metro,bus_maidan_metro,Keorapukur,bus_keorapukur,1,2026-10-23 07:38,06:15,Normal Time,06:00-08:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0342
+REQ_00758,Esplanade,bus_esplanade,Babughat,bus_babughat,6,2026-11-06 09:13,09:15,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0343
+REQ_00759,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-11-13 18:33,19:45,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0344
+REQ_00760,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-30 19:17,19:45,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0344
+REQ_00761,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,2,2026-11-04 08:08,10:15,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0345
+REQ_00762,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,2,2026-10-14 10:02,10:15,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0345
+REQ_00763,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,2,2026-10-28 09:27,10:15,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0345
+REQ_00764,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Kidderpore,bus_kidderpore,2,2026-11-10 16:50,16:30,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0346
+REQ_00765,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Kidderpore,bus_kidderpore,1,2026-10-06 18:02,16:30,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0346
+REQ_00766,Esplanade,bus_esplanade,Belgharia Station,bus_belgharia_station,1,2026-10-22 09:52,08:30,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0347
+REQ_00767,Esplanade,bus_esplanade,Belgharia Station,bus_belgharia_station,6,2026-10-29 09:52,08:30,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0347
+REQ_00768,Esplanade,bus_esplanade,Belgharia Station,bus_belgharia_station,4,2026-10-08 09:41,08:30,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0347
+REQ_00769,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,1,2026-10-14 19:49,19:30,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0348
+REQ_00770,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,2,2026-11-04 16:23,19:30,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0348
+REQ_00771,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,1,2026-11-11 16:31,19:30,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0348
+REQ_00772,Kidderpore,bus_kidderpore,Pailan,bus_pailan,5,2026-11-03 07:24,06:15,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0349
+REQ_00773,Kidderpore,bus_kidderpore,Pailan,bus_pailan,1,2026-10-27 06:30,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0349
+REQ_00774,Kidderpore,bus_kidderpore,Pailan,bus_pailan,5,2026-11-10 07:05,06:15,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0349
+REQ_00775,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,2,2026-10-27 20:23,20:15,Normal Time,20:00-22:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0350
+REQ_00776,Esplanade,bus_esplanade,Ekbalpur,bus_ekbalpur,3,2026-10-27 21:10,20:15,Normal Time,20:00-22:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0350
+REQ_00777,Shyambazar,bus_shyambazar,Chiria More,bus_chiria_more,1,2026-11-06 09:37,10:45,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0351
+REQ_00778,Shyambazar,bus_shyambazar,Chiria More,bus_chiria_more,2,2026-11-13 09:17,10:45,Office Time,08:30-11:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0351
+REQ_00779,Shyambazar,bus_shyambazar,Chiria More,bus_chiria_more,1,2026-10-16 09:04,10:45,Office Time,08:30-11:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0351
+REQ_00780,Bhowanipore,bus_bhowanipore,Babughat,bus_babughat,4,2026-11-12 18:25,19:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0352
+REQ_00781,Bhowanipore,bus_bhowanipore,Babughat,bus_babughat,6,2026-10-15 19:15,19:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0352
+REQ_00782,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,2,2026-11-12 06:44,06:30,Normal Time,06:00-08:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0353
+REQ_00783,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,1,2026-11-05 06:23,06:30,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0353
+REQ_00784,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,2,2026-10-22 07:28,06:30,Normal Time,06:00-08:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0353
+REQ_00785,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-10-08 13:07,14:15,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0354
+REQ_00786,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,1,2026-11-12 14:31,14:15,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0354
+REQ_00787,Manton,bus_manton,Shipping Corporation,bus_shipping_corporation,1,2026-11-11 09:10,08:00,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0355
+REQ_00788,Esplanade,bus_esplanade,P.T.S. More,bus_p_t_s_more,1,2026-10-10 11:49,11:00,Normal Time,11:00-16:30,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0356
+REQ_00789,Esplanade,bus_esplanade,P.T.S. More,bus_p_t_s_more,1,2026-10-17 12:05,11:00,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0356
+REQ_00790,Esplanade,bus_esplanade,Chandmari,bus_chandmari,1,2026-11-02 20:52,20:15,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0357
+REQ_00791,Esplanade,bus_esplanade,Barabazar,bus_barabazar,1,2026-10-26 08:29,08:00,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0358
+REQ_00792,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,6,2026-11-09 10:23,08:00,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0358
+REQ_00793,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,4,2026-11-12 19:43,17:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0359
+REQ_00794,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,1,2026-11-12 18:54,17:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0359
+REQ_00795,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,2,2026-11-05 19:24,17:30,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0359
+REQ_00796,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,1,2026-11-05 16:14,17:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0359
+REQ_00797,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,1,2026-11-09 15:28,12:45,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0360
+REQ_00798,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,1,2026-10-05 15:50,12:45,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0360
+REQ_00799,Ultadanga,bus_ultadanga,Vivekananda Road,bus_vivekananda_road,1,2026-10-20 06:28,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0361
+REQ_00800,Ultadanga,bus_ultadanga,College Street,bus_college_street,2,2026-10-13 06:40,06:15,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0361
+REQ_00801,Ultadanga,bus_ultadanga,Vivekananda Road,bus_vivekananda_road,1,2026-10-13 06:15,06:15,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0361
+REQ_00802,Ultadanga,bus_ultadanga,Vivekananda Road,bus_vivekananda_road,1,2026-10-13 06:16,06:15,Normal Time,06:00-08:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0361
+REQ_00803,Park Street,bus_park_street,Maidan Metro,bus_maidan_metro,1,2026-10-30 15:39,13:45,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0362
+REQ_00804,Park Street,bus_park_street,Maidan Metro,bus_maidan_metro,3,2026-10-30 11:48,13:45,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0362
+REQ_00805,Park Street,bus_park_street,Maidan Metro,bus_maidan_metro,1,2026-10-23 15:34,13:45,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0362
+REQ_00806,Park Street,bus_park_street,Maidan Metro,bus_maidan_metro,1,2026-10-30 14:19,13:45,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0362
+REQ_00807,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,2,2026-10-28 09:47,08:30,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0363
+REQ_00808,Dalhousie,bus_dalhousie,College Street,bus_college_street,3,2026-11-14 22:32,22:15,Normal Time,22:30-00:00,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0364
+REQ_00809,Karunamoyee,bus_karunamoyee,Alipore Zoo,bus_alipore_zoo,1,2026-10-28 20:16,20:15,Normal Time,20:00-22:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0365
+REQ_00810,Karunamoyee,bus_karunamoyee,Alipore Zoo,bus_alipore_zoo,2,2026-11-11 20:00,20:15,Normal Time,20:00-22:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0365
+REQ_00811,Kalighat,bus_kalighat,Howrah Station,bus_howrah_station,1,2026-11-12 21:32,20:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0366
+REQ_00812,Kalighat,bus_kalighat,Burrabazar,bus_burrabazar,2,2026-11-12 20:06,20:45,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0366
+REQ_00813,Pailan,bus_pailan,Esplanade,bus_esplanade,4,2026-10-26 10:26,08:00,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0367
+REQ_00814,Pailan,bus_pailan,Esplanade,bus_esplanade,1,2026-10-26 08:11,08:00,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0367
+REQ_00815,BNR,bus_bnr,Metiabruz,bus_metiabruz,6,2026-10-30 09:40,08:15,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0368
+REQ_00816,Princep Ghat,bus_princep_ghat,Barabazar,bus_barabazar,1,2026-10-19 06:42,07:00,Normal Time,06:00-08:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0369
+REQ_00817,Princep Ghat,bus_princep_ghat,Barabazar,bus_barabazar,1,2026-11-02 06:24,07:00,Normal Time,06:00-08:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0369
+REQ_00818,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-25 18:51,19:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0370
+REQ_00819,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-11-15 19:46,19:45,Normal Time,16:30-20:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0370
+REQ_00820,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-11 18:44,19:45,Normal Time,16:30-20:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0370
+REQ_00821,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-11-08 19:32,19:45,Normal Time,16:30-20:00,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0370
+REQ_00822,Howrah Station,bus_howrah_station,Taratala,bus_taratala,2,2026-11-12 20:22,21:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0371
+REQ_00823,Howrah Station,bus_howrah_station,Brace Bridge,bus_brace_bridge,5,2026-10-29 20:46,21:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0371
+REQ_00824,Howrah Station,bus_howrah_station,Brace Bridge,bus_brace_bridge,1,2026-10-15 20:08,21:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0371
+REQ_00825,Howrah Station,bus_howrah_station,Brace Bridge,bus_brace_bridge,1,2026-11-12 21:10,21:45,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0371
+REQ_00826,Shyambazar,bus_shyambazar,Howrah Station,bus_howrah_station,1,2026-10-23 19:49,19:00,Office Time,16:30-20:00,Corporate Group,1,Friday,Weekday,sent_to_operator,CLU_0372
+REQ_00827,Rabindra Sarovar,bus_rabindra_sarovar,Dalhousie,bus_dalhousie,4,2026-11-11 18:24,18:15,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0373
+REQ_00828,Esplanade,bus_esplanade,B.B.D. Bag,bus_dalhousie,5,2026-11-02 11:19,12:00,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0374
+REQ_00829,Esplanade,bus_esplanade,B.B.D. Bag,bus_dalhousie,5,2026-10-19 13:51,12:00,Normal Time,11:00-16:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0374
+REQ_00830,Chetla,bus_chetla,Ekbalpur,bus_ekbalpur,4,2026-10-13 18:09,17:45,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0375
+REQ_00831,Chetla,bus_chetla,Ekbalpur,bus_ekbalpur,4,2026-11-10 16:38,17:45,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0375
+REQ_00832,Golpark,bus_golpark,Baghajatin,bus_baghajatin,6,2026-10-15 17:54,18:45,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0376
+REQ_00833,Hestings,bus_hestings,Rabindra Sadan,bus_rabindra_sadan,2,2026-10-25 19:25,16:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0377
+REQ_00834,Hestings,bus_hestings,Rabindra Sadan,bus_rabindra_sadan,1,2026-11-15 17:44,16:45,Normal Time,16:30-20:00,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0377
+REQ_00835,Hestings,bus_hestings,Park Street,bus_park_street,1,2026-11-08 16:54,16:45,Normal Time,16:30-20:00,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0377
+REQ_00836,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,4,2026-11-03 16:43,16:30,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0378
+REQ_00837,Esplanade,bus_esplanade,Barabazar,bus_barabazar,5,2026-11-15 10:25,10:30,Normal Time,08:30-11:00,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0379
+REQ_00838,Bengal Chemical,bus_bengal_chemical,Laketown,bus_laketown,2,2026-10-25 19:23,16:45,Normal Time,16:30-20:00,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0380
+REQ_00839,Bengal Chemical,bus_bengal_chemical,Dumdum Park,bus_dumdum_park,1,2026-11-01 17:01,16:45,Normal Time,16:30-20:00,Leisure,0,Sunday,Weekend,sent_to_operator,CLU_0380
+REQ_00840,Hazra,bus_hazra,Park Street,bus_park_street,6,2026-11-05 08:25,09:00,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0381
+REQ_00841,Baguiati,bus_baguiati,Esplanade,bus_esplanade,6,2026-10-14 17:00,16:15,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0382
+REQ_00842,Baguiati,bus_baguiati,Esplanade,bus_esplanade,1,2026-10-07 17:36,16:15,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0382
+REQ_00843,Baguiati,bus_baguiati,Esplanade,bus_esplanade,1,2026-10-21 16:05,16:15,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0382
+REQ_00844,Esplanade,bus_esplanade,Moulali More,bus_moulali_more,2,2026-10-20 07:38,07:45,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0383
+REQ_00845,Esplanade,bus_esplanade,Wellington,bus_wellington,1,2026-10-06 06:09,07:45,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0383
+REQ_00846,Esplanade,bus_esplanade,Subodh Mullick Square,bus_wellington,2,2026-10-13 07:17,07:45,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0383
+REQ_00847,Esplanade,bus_esplanade,Wellington,bus_wellington,2,2026-10-20 07:41,07:45,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0383
+REQ_00848,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,2,2026-11-04 06:26,06:30,Normal Time,06:00-08:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0384
+REQ_00849,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,3,2026-10-28 06:38,06:30,Normal Time,06:00-08:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0384
+REQ_00850,Esplanade,bus_esplanade,Minto Park,bus_minto_park,1,2026-10-07 07:04,06:30,Normal Time,06:00-08:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0384
+REQ_00851,Mayo Road crossing,bus_mayo_road_crossing,Elgin Crossing,bus_elgin_crossing,1,2026-10-09 08:33,09:15,Office Time,08:30-11:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0385
+REQ_00852,Rajabazar,bus_rajabazar,Khanna Cinema,bus_khanna_cinema,6,2026-11-10 10:35,09:45,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0386
+REQ_00853,Barabazar,bus_barabazar,Howrah Station,bus_howrah_station,6,2026-11-12 18:45,18:00,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0387
+REQ_00854,College Street,bus_college_street,Esplanade,bus_esplanade,1,2026-10-07 09:26,10:15,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0388
+REQ_00855,College Street,bus_college_street,Esplanade,bus_esplanade,6,2026-11-11 08:04,10:15,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0388
+REQ_00856,Patuli,bus_patuli,Bhawanipur,bus_bhawanipur,1,2026-11-05 15:44,14:15,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0389
+REQ_00857,Patuli,bus_patuli,Bhawanipur,bus_bhawanipur,1,2026-11-05 12:58,14:15,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0389
+REQ_00858,Patuli,bus_patuli,Bhawanipur,bus_bhawanipur,2,2026-11-12 15:47,14:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0389
+REQ_00859,Bosepukur,bus_bosepukur,Mominpore,bus_mominpore,1,2026-10-15 21:03,20:15,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0390
+REQ_00860,Bosepukur,bus_bosepukur,Mominpore,bus_mominpore,2,2026-10-15 21:07,20:15,Normal Time,20:00-22:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0390
+REQ_00861,Rabindra Sarovar,bus_rabindra_sarovar,Babughat,bus_babughat,1,2026-10-21 10:32,10:45,Office Time,08:30-11:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0391
+REQ_00862,Thakdari,bus_thakdari,Medical College,bus_medical_college,1,2026-10-27 09:12,10:15,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0392
+REQ_00863,Thakdari,bus_thakdari,Medical College,bus_medical_college,6,2026-10-27 08:58,10:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0392
+REQ_00864,Golpark,bus_golpark,Esplanade,bus_esplanade,5,2026-11-10 14:10,13:00,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0393
+REQ_00865,Barabazar,bus_barabazar,Park Street,bus_park_street,1,2026-10-27 10:17,09:00,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0394
+REQ_00866,Barabazar,bus_barabazar,Esplanade,bus_esplanade,2,2026-11-10 10:08,09:00,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0394
+REQ_00867,Hazra More,bus_hazra_more,Jadavpur 8B,bus_jadavpur_8b,1,2026-11-09 20:03,20:15,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0395
+REQ_00868,Hazra More,bus_hazra_more,Jadavpur 8B,bus_jadavpur_8b,2,2026-10-05 21:30,20:15,Normal Time,20:00-22:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0395
+REQ_00869,Hazra More,bus_hazra_more,Jadavpur 8B,bus_jadavpur_8b,1,2026-10-26 20:39,20:15,Normal Time,20:00-22:30,Medical,0,Monday,Weekday,sent_to_operator,CLU_0395
+REQ_00870,Howrah Station,bus_howrah_station,Nimtala Ghat St,bus_nimtala_ghat_st,3,2026-11-15 15:39,12:45,Normal Time,11:00-16:30,Medical,0,Sunday,Weekend,sent_to_operator,CLU_0396
+REQ_00871,Howrah Station,bus_howrah_station,Grey St,bus_grey_st,3,2026-11-15 12:14,12:45,Normal Time,11:00-16:30,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0396
+REQ_00872,Howrah Station,bus_howrah_station,Grey St,bus_grey_st,1,2026-10-18 12:27,12:45,Normal Time,11:00-16:30,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0396
+REQ_00873,Mominpore,bus_mominpore,Kidderpore,bus_kidderpore,2,2026-11-03 19:41,18:45,Office Time,16:30-20:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0397
+REQ_00874,Mominpore,bus_mominpore,Kidderpore,bus_kidderpore,1,2026-10-20 18:17,18:45,Office Time,16:30-20:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0397
+REQ_00875,Bansdroni,bus_bansdroni,Babughat,bus_babughat,6,2026-10-05 19:11,19:30,Office Time,16:30-20:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0398
+REQ_00876,Bagbazar,bus_bagbazar,Esplanade,bus_esplanade,1,2026-10-22 20:37,21:30,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0399
+REQ_00877,Bagbazar,bus_bagbazar,Esplanade,bus_esplanade,1,2026-10-08 20:40,21:30,Normal Time,20:00-22:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0399
+REQ_00878,Esplanade,bus_esplanade,Behala Chowrasta,bus_behala_chowrasta,1,2026-11-05 10:16,08:15,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0400
+REQ_00879,Esplanade,bus_esplanade,Behala 14no,bus_behala_14no,2,2026-11-12 08:58,08:15,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0400
+REQ_00880,Howrah Station,bus_howrah_station,Shyambazar,bus_shyambazar,1,2026-11-09 08:47,09:00,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0401
+REQ_00881,Howrah Station,bus_howrah_station,Shyambazar,bus_shyambazar,2,2026-11-02 08:10,09:00,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0401
+REQ_00882,Howrah Station,bus_howrah_station,Shyambazar,bus_shyambazar,2,2026-10-26 09:38,09:00,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0401
+REQ_00883,Howrah Station,bus_howrah_station,Chria,bus_chria,1,2026-11-02 08:37,09:00,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0401
+REQ_00884,Grey St,bus_grey_st,Howrah Station,bus_howrah_station,1,2026-10-13 09:02,10:00,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0402
+REQ_00885,Grey St,bus_grey_st,Howrah Station,bus_howrah_station,6,2026-10-13 09:55,10:00,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0402
+REQ_00886,Grey St,bus_grey_st,Howrah Bridge East,bus_howrah_bridge_east,1,2026-10-13 10:07,10:00,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0402
+REQ_00887,Park Street,bus_park_street,Rajabazar,bus_rajabazar,1,2026-10-21 17:16,16:00,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0403
+REQ_00888,Park Street,bus_park_street,Rajabazar,bus_rajabazar,8,2026-11-04 16:46,16:00,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0403
+REQ_00889,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-11-10 10:27,09:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0404
+REQ_00890,Esplanade,bus_esplanade,Babughat,bus_babughat,1,2026-10-27 08:31,09:15,Office Time,08:30-11:00,Office Commute,1,Tuesday,Weekday,sent_to_operator,CLU_0404
+REQ_00891,Babubazar,bus_babubazar,Esplanade,bus_esplanade,2,2026-10-15 06:09,06:45,Normal Time,06:00-08:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0405
+REQ_00892,Esplanade,bus_esplanade,Babughat,bus_babughat,6,2026-11-13 16:08,19:45,Office Time,16:30-20:00,Office Commute,1,Friday,Weekday,sent_to_operator,CLU_0406
+REQ_00893,Esplanade,bus_esplanade,B. B. D. Bagh,bus_dalhousie,6,2026-10-09 16:34,19:45,Office Time,16:30-20:00,Institutional,1,Friday,Weekday,sent_to_operator,CLU_0406
+REQ_00894,Park Street,bus_park_street,Sakher Bazar,bus_sakher_bazar,1,2026-10-06 11:34,15:30,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0407
+REQ_00895,Park Street,bus_park_street,Kadamtala,bus_kadamtala,3,2026-10-27 12:00,15:30,Normal Time,11:00-16:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0407
+REQ_00896,Ekbalpur,bus_ekbalpur,Greenfield City,bus_greenfield_city,1,2026-10-09 13:22,11:45,Normal Time,11:00-16:30,Shopping / Personal,0,Friday,Weekday,sent_to_operator,CLU_0408
+REQ_00897,Ekbalpur,bus_ekbalpur,Shibrampur,bus_shibrampur,1,2026-10-09 11:38,11:45,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0408
+REQ_00898,Ekbalpur,bus_ekbalpur,Greenfield City,bus_greenfield_city,2,2026-11-06 12:43,11:45,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0408
+REQ_00899,Ramgarh,bus_ramgarh,Quest Mall,bus_quest_mall,5,2026-11-12 20:20,20:00,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0409
+REQ_00900,Ramgarh,bus_ramgarh,Quest Mall,bus_quest_mall,2,2026-10-29 20:07,20:00,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0409
+REQ_00901,Ramgarh,bus_ramgarh,Quest Mall,bus_quest_mall,1,2026-10-08 21:08,20:00,Normal Time,20:00-22:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0409
+REQ_00902,Esplanade,bus_esplanade,Patipukur,bus_patipukur,2,2026-11-05 19:34,17:45,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0410
+REQ_00903,Esplanade,bus_esplanade,Airport 3no,bus_airport_3no,8,2026-10-08 18:35,17:30,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0411
+REQ_00904,Esplanade,bus_esplanade,Airport 1no,bus_airport_1no,1,2026-10-22 18:54,17:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0411
+REQ_00905,Esplanade,bus_esplanade,Airport No. 1 Gate,bus_airport_1no,1,2026-10-15 16:47,17:30,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0411
+REQ_00906,Taratala,bus_taratala,Mominpore,bus_mominpore,1,2026-10-19 08:05,09:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0412
+REQ_00907,Taratala,bus_taratala,Mominpore,bus_mominpore,1,2026-11-02 09:09,09:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0412
+REQ_00908,Esplanade,bus_esplanade,Rajabazar,bus_rajabazar,1,2026-11-13 11:38,11:30,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0413
+REQ_00909,Esplanade,bus_esplanade,Sealdah,bus_sealdah,1,2026-10-30 14:35,11:30,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0413
+REQ_00910,Esplanade,bus_esplanade,Sealdah,bus_sealdah,2,2026-11-13 12:27,11:30,Normal Time,11:00-16:30,Medical,0,Friday,Weekday,sent_to_operator,CLU_0413
+REQ_00911,Kalikapur,bus_kalikapur,Howrah Station,bus_howrah_station,6,2026-10-27 19:20,17:00,Office Time,16:30-20:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0414
+REQ_00912,M.G. Road,bus_m_g_road,Sovabazar,bus_sovabazar,1,2026-10-05 06:13,07:00,Normal Time,06:00-08:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0415
+REQ_00913,M.G. Road,bus_m_g_road,Girish Park,bus_girish_park,1,2026-11-02 06:40,07:00,Normal Time,06:00-08:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0415
+REQ_00914,Esplanade,bus_esplanade,Dostipur,bus_dostipur,8,2026-11-02 08:20,08:30,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0416
+REQ_00915,Esplanade,bus_esplanade,Dostipur,bus_dostipur,8,2026-11-09 10:06,08:30,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0416
+REQ_00916,Esplanade,bus_esplanade,Dostipur,bus_dostipur,4,2026-10-05 10:51,08:30,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0416
+REQ_00917,Esplanade,bus_esplanade,Sarisha More,bus_sarisha_more,6,2026-10-26 10:55,08:30,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0416
+REQ_00918,Esplanade,bus_esplanade,Metiabruz,bus_metiabruz,2,2026-11-10 10:41,08:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0417
+REQ_00919,Esplanade,bus_esplanade,Metiabruz,bus_metiabruz,2,2026-10-13 09:18,08:15,Office Time,08:30-11:00,Corporate Group,1,Tuesday,Weekday,sent_to_operator,CLU_0417
+REQ_00920,Esplanade,bus_esplanade,Metiabruz,bus_metiabruz,8,2026-10-06 10:49,08:15,Office Time,08:30-11:00,Institutional,1,Tuesday,Weekday,sent_to_operator,CLU_0417
+REQ_00921,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,1,2026-10-08 22:06,22:15,Normal Time,22:30-00:00,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0418
+REQ_00922,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,5,2026-10-20 07:41,07:30,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0419
+REQ_00923,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,5,2026-11-03 07:02,07:30,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0419
+REQ_00924,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,3,2026-10-27 07:54,07:30,Normal Time,06:00-08:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0419
+REQ_00925,Cossipore,bus_cossipore,Esplanade,bus_esplanade,2,2026-10-15 15:00,11:00,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0420
+REQ_00926,Cossipore,bus_cossipore,Esplanade,bus_esplanade,3,2026-10-22 14:10,11:00,Normal Time,11:00-16:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0420
+REQ_00927,Esplanade,bus_esplanade,Rashbehari,bus_rashbehari,1,2026-10-28 14:12,11:00,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0421
+REQ_00928,Esplanade,bus_esplanade,Kalighat,bus_kalighat,1,2026-11-04 14:13,11:00,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0421
+REQ_00929,Esplanade,bus_esplanade,Rashbehari,bus_rashbehari,1,2026-11-04 12:30,11:00,Normal Time,11:00-16:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0421
+REQ_00930,Brace Bridge,bus_brace_bridge,Mominpore,bus_mominpore,1,2026-10-14 20:48,21:45,Normal Time,20:00-22:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0422
+REQ_00931,Brace Bridge,bus_brace_bridge,Mominpore,bus_mominpore,1,2026-11-11 20:05,21:45,Normal Time,20:00-22:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0422
+REQ_00932,Rabindra Sadan,bus_rabindra_sadan,Ramlal Bazar,bus_ramlal_bazar,2,2026-10-21 17:12,16:00,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0423
+REQ_00933,Rabindra Sadan,bus_rabindra_sadan,Ramlal Bazar,bus_ramlal_bazar,2,2026-11-04 17:44,16:00,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0423
+REQ_00934,Airport No. 1 Gate,bus_airport_1no,Kalindi More,bus_kalindi_more,2,2026-10-23 11:50,13:00,Normal Time,11:00-16:30,Leisure,0,Friday,Weekday,sent_to_operator,CLU_0424
+REQ_00935,Behala 14no,bus_behala_14no,Kasba PS,bus_kasba_ps,2,2026-10-15 13:13,12:45,Normal Time,11:00-16:30,Medical,0,Thursday,Weekday,sent_to_operator,CLU_0425
+REQ_00936,Esplanade,bus_esplanade,Sinthi,bus_sinthi,1,2026-11-04 21:33,21:45,Normal Time,20:00-22:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0426
+REQ_00937,Esplanade,bus_esplanade,Tobin Road,bus_tobin_road,1,2026-10-28 21:11,21:45,Normal Time,20:00-22:30,Medical,0,Wednesday,Weekday,sent_to_operator,CLU_0426
+REQ_00938,Esplanade,bus_esplanade,Sinthi,bus_sinthi,1,2026-11-11 21:40,21:45,Normal Time,20:00-22:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0426
+REQ_00939,Patuli,bus_patuli,Highland Park,bus_highland_park,2,2026-10-08 18:54,19:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0427
+REQ_00940,Patuli,bus_patuli,Ajaynagar,bus_ajaynagar,2,2026-10-08 17:54,19:00,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0427
+REQ_00941,Esplanade,bus_esplanade,Babughat,bus_babughat,3,2026-10-19 13:53,13:30,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0428
+REQ_00942,Esplanade,bus_esplanade,Babughat,bus_babughat,2,2026-10-05 14:02,13:30,Normal Time,11:00-16:30,Shopping / Personal,0,Monday,Weekday,sent_to_operator,CLU_0428
+REQ_00943,Bhowanipore,bus_bhowanipore,Esplanade,bus_esplanade,2,2026-10-29 08:39,09:15,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0429
+REQ_00944,Bhowanipore,bus_bhowanipore,Esplanade,bus_esplanade,2,2026-10-08 10:27,09:15,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0429
+REQ_00945,Bhowanipore,bus_bhowanipore,Esplanade,bus_esplanade,8,2026-10-29 10:11,09:15,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0429
+REQ_00946,Bhowanipore,bus_bhowanipore,Esplanade,bus_esplanade,6,2026-11-05 08:27,09:15,Office Time,08:30-11:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0429
+REQ_00947,Majherhat,bus_majherhat,Kidderpore,bus_kidderpore,2,2026-10-10 15:45,14:00,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0430
+REQ_00948,Central Metro,bus_central_metro,Shyambazar,bus_shyambazar,2,2026-10-20 20:59,20:45,Normal Time,20:00-22:30,Medical,0,Tuesday,Weekday,sent_to_operator,CLU_0431
+REQ_00949,Central Metro,bus_central_metro,Shyambazar,bus_shyambazar,2,2026-11-03 20:07,20:45,Normal Time,20:00-22:30,Leisure,0,Tuesday,Weekday,sent_to_operator,CLU_0431
+REQ_00950,Mukundapur,bus_mukundapur,Airport Gate 1,bus_airport_gate_1,1,2026-10-26 11:13,12:45,Normal Time,11:00-16:30,Leisure,0,Monday,Weekday,sent_to_operator,CLU_0432
+REQ_00951,Mukundapur,bus_mukundapur,Kaikhali,bus_kaikhali,1,2026-10-26 12:11,12:45,Normal Time,11:00-16:30,Standard Commute,0,Monday,Weekday,sent_to_operator,CLU_0432
+REQ_00952,Jhinjhira Bazar,bus_jhinjhira_bazar,Ekbalpur,bus_ekbalpur,2,2026-10-11 12:38,15:00,Normal Time,11:00-16:30,Shopping / Personal,0,Sunday,Weekend,sent_to_operator,CLU_0433
+REQ_00953,Jhinjhira Bazar,bus_jhinjhira_bazar,Mominpore,bus_mominpore,2,2026-10-18 12:55,15:00,Normal Time,11:00-16:30,Standard Commute,0,Sunday,Weekend,sent_to_operator,CLU_0433
+REQ_00954,Esplanade,bus_esplanade,Jhinjhira Bazar,bus_jhinjhira_bazar,2,2026-10-31 14:27,11:30,Normal Time,11:00-16:30,Leisure,0,Saturday,Weekend,sent_to_operator,CLU_0434
+REQ_00955,Esplanade,bus_esplanade,Jhinjhira Bazar,bus_jhinjhira_bazar,1,2026-10-17 13:25,11:30,Normal Time,11:00-16:30,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0434
+REQ_00956,P.T.S. More,bus_p_t_s_more,Hastings,bus_hastings,2,2026-11-11 16:28,16:45,Office Time,16:30-20:00,Office Commute,1,Wednesday,Weekday,sent_to_operator,CLU_0435
+REQ_00957,P.T.S. More,bus_p_t_s_more,Hastings,bus_hastings,1,2026-10-28 18:38,16:45,Office Time,16:30-20:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0435
+REQ_00958,P.T.S. More,bus_p_t_s_more,Hastings,bus_hastings,2,2026-10-07 17:51,16:45,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0435
+REQ_00959,Garden Reach,bus_garden_reach,Hastings,bus_hastings,4,2026-10-14 19:36,18:00,Office Time,16:30-20:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0436
+REQ_00960,Burrabazar,bus_burrabazar,Maidan,bus_maidan,2,2026-10-22 17:12,16:45,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0437
+REQ_00961,Burrabazar,bus_burrabazar,Maidan,bus_maidan,2,2026-10-22 19:07,16:45,Office Time,16:30-20:00,Office Commute,1,Thursday,Weekday,sent_to_operator,CLU_0437
+REQ_00962,Burrabazar,bus_burrabazar,Maidan,bus_maidan,4,2026-11-05 19:15,16:45,Office Time,16:30-20:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0437
+REQ_00963,Burrabazar,bus_burrabazar,Exide,bus_exide,1,2026-11-05 16:58,16:45,Office Time,16:30-20:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0437
+REQ_00964,Shakuntala Park,bus_shakuntala_park,Barabazar,bus_barabazar,2,2026-10-27 06:35,07:30,Normal Time,06:00-08:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0438
+REQ_00965,Shakuntala Park,bus_shakuntala_park,Barabazar,bus_barabazar,1,2026-10-20 07:31,07:30,Normal Time,06:00-08:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0438
+REQ_00966,Mayo Road,bus_mayo_road,Howrah Station,bus_howrah_station,1,2026-10-12 10:57,09:15,Office Time,08:30-11:00,Corporate Group,1,Monday,Weekday,sent_to_operator,CLU_0439
+REQ_00967,Mayo Road,bus_mayo_road,Howrah Station,bus_howrah_station,6,2026-11-02 08:59,09:15,Office Time,08:30-11:00,Institutional,1,Monday,Weekday,sent_to_operator,CLU_0439
+REQ_00968,Mayo Road,bus_mayo_road,Howrah Station,bus_howrah_station,6,2026-10-19 08:07,09:15,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0439
+REQ_00969,Minto Park,bus_minto_park,Science City,bus_science_city,1,2026-11-05 21:40,20:15,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0440
+REQ_00970,Minto Park,bus_minto_park,Science City,bus_science_city,2,2026-10-15 21:42,20:15,Normal Time,20:00-22:30,Leisure,0,Thursday,Weekday,sent_to_operator,CLU_0440
+REQ_00971,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,1,2026-10-29 11:13,12:15,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0441
+REQ_00972,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,1,2026-10-29 12:31,12:15,Normal Time,11:00-16:30,Shopping / Personal,0,Thursday,Weekday,sent_to_operator,CLU_0441
+REQ_00973,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,3,2026-11-05 15:54,12:15,Normal Time,11:00-16:30,Standard Commute,0,Thursday,Weekday,sent_to_operator,CLU_0441
+REQ_00974,Majherhat,bus_majherhat,Mominpore,bus_mominpore,1,2026-10-20 14:10,15:15,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,sent_to_operator,CLU_0442
+REQ_00975,Majherhat,bus_majherhat,Mominpore,bus_mominpore,2,2026-10-06 12:29,15:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0442
+REQ_00976,Majherhat,bus_majherhat,Mominpore,bus_mominpore,1,2026-10-27 12:17,15:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0442
+REQ_00977,Majherhat,bus_majherhat,Mominpore,bus_mominpore,2,2026-10-20 13:07,15:15,Normal Time,11:00-16:30,Shopping / Personal,0,Tuesday,Weekday,sent_to_operator,CLU_0442
+REQ_00978,Esplanade,bus_esplanade,Kalighat,bus_kalighat,2,2026-10-19 08:25,10:45,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0443
+REQ_00979,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,6,2026-11-02 09:15,08:00,Office Time,08:30-11:00,Office Commute,1,Monday,Weekday,sent_to_operator,CLU_0444
+REQ_00980,Rashbihari Crossing,bus_rashbihari_crossing,Highland Park,bus_highland_park,1,2026-10-14 09:40,10:30,Office Time,08:30-11:00,Corporate Group,1,Wednesday,Weekday,sent_to_operator,CLU_0445
+REQ_00981,Rashbihari Crossing,bus_rashbihari_crossing,Highland Park,bus_highland_park,1,2026-10-07 08:11,10:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0445
+REQ_00982,Rashbihari Crossing,bus_rashbihari_crossing,Highland Park,bus_highland_park,4,2026-11-11 09:54,10:30,Office Time,08:30-11:00,Institutional,1,Wednesday,Weekday,sent_to_operator,CLU_0445
+REQ_00983,Hastings,bus_hastings,Esplanade,bus_esplanade,1,2026-10-17 09:56,09:45,Normal Time,08:30-11:00,Shopping / Personal,0,Saturday,Weekend,sent_to_operator,CLU_0446
+REQ_00984,Esplanade,bus_esplanade,PTS,bus_pts,1,2026-10-16 11:06,11:30,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,sent_to_operator,CLU_0447
+REQ_00985,Vivekananda Road,bus_vivekananda_road,Rabindra Sarovar,bus_rabindra_sarovar,3,2026-11-11 15:30,13:30,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0448
+REQ_00986,Ballygunge Station,bus_ballygunge_station,Alipore Court,bus_alipore_court,2,2026-11-12 08:12,08:45,Office Time,08:30-11:00,Corporate Group,1,Thursday,Weekday,sent_to_operator,CLU_0449
+REQ_00987,Ballygunge Station,bus_ballygunge_station,Alipore Court,bus_alipore_court,4,2026-10-22 10:43,08:45,Office Time,08:30-11:00,Institutional,1,Thursday,Weekday,sent_to_operator,CLU_0449
+REQ_00988,Hazra More,bus_hazra_more,Mominpore,bus_mominpore,2,2026-10-21 15:07,13:15,Normal Time,11:00-16:30,Leisure,0,Wednesday,Weekday,sent_to_operator,CLU_0450
+REQ_00989,Hazra More,bus_hazra_more,Alipore Court,bus_alipore_court,2,2026-10-21 13:07,13:15,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0450
+REQ_00990,Hazra More,bus_hazra_more,Alipore Court,bus_alipore_court,2,2026-10-28 12:33,13:15,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,sent_to_operator,CLU_0450
+REQ_00991,Hazra More,bus_hazra_more,Alipore Court,bus_alipore_court,2,2026-10-21 14:18,13:15,Normal Time,11:00-16:30,Shopping / Personal,0,Wednesday,Weekday,sent_to_operator,CLU_0450
+REQ_00992,Unknown Sector X,,Titagarh,bus_titagarh,1,2026-11-18 08:52,09:07,Office Time,08:30-11:00,Standard Commute,1,Wednesday,Weekday,rejected,
+REQ_00993,Rajabazar,bus_rajabazar,Unknown Sector X,,0,2026-11-18 16:42,16:57,Office Time,16:30-20:00,Standard Commute,1,Wednesday,Weekday,rejected,
+REQ_00994,Invalid Stop 99,,Mominpur,bus_mominpur,1,2026-11-18 11:50,12:05,Normal Time,11:00-16:30,Standard Commute,0,Wednesday,Weekday,rejected,
+REQ_00995,Shirakole,bus_shirakole,Unknown Sector X,,2,2026-11-20 16:58,17:13,Office Time,16:30-20:00,Standard Commute,1,Friday,Weekday,rejected,
+REQ_00996,Test Hub A,,Kidderpore,bus_kidderpore,2,2026-11-17 11:51,12:06,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,rejected,
+REQ_00997,Ashwini Nagar,bus_ashwini_nagar,Invalid Stop 99,,3,2026-11-20 11:19,11:34,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,rejected,
+REQ_00998,Invalid Stop 99,,Kalighat,bus_kalighat,2,2026-11-17 20:43,20:58,Normal Time,20:00-22:30,Standard Commute,0,Tuesday,Weekday,rejected,
+REQ_00999,Hastings,bus_hastings,Unknown Sector X,,0,2026-11-18 08:19,08:34,Office Time,08:30-11:00,Standard Commute,1,Wednesday,Weekday,rejected,
+REQ_01000,Test Hub A,,Park Circus,bus_park_circus,2,2026-11-20 16:11,16:26,Office Time,16:30-20:00,Standard Commute,1,Friday,Weekday,rejected,
+REQ_01001,Ajaynagar,bus_ajaynagar,Closed Terminus,,2,2026-11-21 16:20,16:35,Normal Time,16:30-20:00,Standard Commute,0,Saturday,Weekend,rejected,
+REQ_01002,Building More,bus_building_more,Beleghata,bus_beleghata,1,2026-11-19 16:29,16:44,Office Time,16:30-20:00,Standard Commute,1,Thursday,Weekday,pending,
+REQ_01003,Bakultala,bus_bakultala,Esplanade,bus_esplanade,3,2026-11-22 06:08,06:23,Normal Time,06:00-08:30,Standard Commute,0,Sunday,Weekend,pending,
+REQ_01004,Rabindra Sadan,bus_rabindra_sadan,Bhowanipore,bus_bhowanipore,3,2026-11-17 11:39,11:54,Normal Time,11:00-16:30,Standard Commute,0,Tuesday,Weekday,pending,
+REQ_01005,Rabindra Sadan,bus_rabindra_sadan,Mominpur,bus_mominpur,4,2026-11-21 16:00,16:15,Normal Time,16:30-20:00,Standard Commute,0,Saturday,Weekend,pending,
+REQ_01006,Deshapriya Park,bus_deshapriya_park,Moynagarh,bus_moynagarh,1,2026-11-16 06:17,06:32,Normal Time,06:00-08:30,Standard Commute,0,Monday,Weekday,pending,
+REQ_01007,Rabindra Sadan,bus_rabindra_sadan,Bonhooghly,bus_bonhooghly,3,2026-11-20 11:30,11:45,Normal Time,11:00-16:30,Standard Commute,0,Friday,Weekday,pending,
+REQ_01008,Baghajatin,bus_baghajatin,BBD Bag,bus_bbd_bag,1,2026-11-21 20:32,20:47,Normal Time,20:00-22:30,Standard Commute,0,Saturday,Weekend,pending,
+REQ_01009,Park Street,bus_park_street,Kalitala Housing,bus_kalitala_housing,2,2026-11-21 20:31,20:46,Normal Time,20:00-22:30,Standard Commute,0,Saturday,Weekend,pending,
+REQ_01010,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,3,2026-11-18 08:40,08:55,Office Time,08:30-11:00,Standard Commute,1,Wednesday,Weekday,pending,
+REQ_01011,M.G. Road,bus_m_g_road,Dunlop More,bus_dunlop_more,2,2026-11-16 06:00,06:15,Normal Time,06:00-08:30,Standard Commute,0,Monday,Weekday,pending,
+REQ_01012,Dhapa Mathpukur,bus_dhapa_mathpukur,Teghoria,bus_teghoria,4,2026-11-17 08:06,08:21,Office Time,08:30-11:00,Standard Commute,1,Tuesday,Weekday,pending,
+REQ_01013,Hanskhali,bus_hanskhali,Rabindra Sadan,bus_rabindra_sadan,1,2026-11-19 16:03,16:18,Office Time,16:30-20:00,Standard Commute,1,Thursday,Weekday,pending,

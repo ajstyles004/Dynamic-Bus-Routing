@@ -1,0 +1,370 @@
+[
+  {
+    "timestamp": "2026-12-13 12:36:20",
+    "version_tag": "v1_rev1",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 12:37:24",
+    "version_tag": "v1_rev2",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 12:40:58",
+    "version_tag": "v1_rev3",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 12:41:10",
+    "version_tag": "v1_rev4",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 13:53:15",
+    "version_tag": "v1_rev5",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LGBMClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 13:53:26",
+    "version_tag": "v1_rev6",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 13:54:45",
+    "version_tag": "v1_rev7",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 13:54:56",
+    "version_tag": "v1_rev8",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 15:44:01",
+    "version_tag": "v1_rev9",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 15:44:12",
+    "version_tag": "v1_rev10",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 18:22:51",
+    "version_tag": "v1_rev11",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 18:23:03",
+    "version_tag": "v1_rev12",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 18:33:32",
+    "version_tag": "v1_rev13",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 18:33:43",
+    "version_tag": "v1_rev14",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 18:38:32",
+    "version_tag": "v1_rev15",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-13 18:38:43",
+    "version_tag": "v1_rev16",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  }
+]

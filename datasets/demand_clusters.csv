@@ -1,0 +1,451 @@
+cluster_id,source_area,source_stop_id,destination_area,destination_stop_id,destination_breakdown,total_passengers,request_count,cluster_time_window,preferred_detour_time,requested_time_period,day_type,office_time_flag,historical_demand_freq,demand_score,priority_label,cluster_status
+CLU_0001,Esplanade,bus_esplanade,Sodepur,bus_sodepur,Sealdah (6); Sodepur (8); Belgharia (6),20,3,11:00-16:30,14:15,Normal Time,Weekday,0,62,0.84,High,Evaluated
+CLU_0002,Esplanade,bus_esplanade,Sodepur,bus_sodepur,Sodepur (9); Belgharia (7); Sealdah (4),20,3,11:00-16:30,15:10,Normal Time,Weekday,0,62,0.84,High,Evaluated
+CLU_0003,Esplanade,bus_esplanade,Sodepur,bus_sodepur,Sealdah (6); Sodepur (8); Belgharia (6),20,3,16:30-20:00,18:15,Office Time,Weekday,1,88,0.96,High,Evaluated
+CLU_0004,Park Street,bus_park_street,Sodepur,bus_sodepur,Sealdah (6); Sodepur (8); Belgharia (6),20,3,11:00-16:30,14:45,Normal Time,Weekday,0,62,0.84,High,Evaluated
+CLU_0005,Esplanade,bus_esplanade,Ramgarh,bus_ramgarh,Ramgarh (1),1,1,11:00-16:30,14:15,Normal Time,Weekday,0,53,0.175,Low,Evaluated
+CLU_0006,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Dalhousie (1); Barabazar (2),3,2,22:30-00:00,22:45,Normal Time,Weekday,0,19,0.196,Low,Evaluated
+CLU_0007,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (8),8,2,20:00-22:30,21:30,Normal Time,Weekday,0,53,0.362,Low,Evaluated
+CLU_0008,Bhowanipore,bus_bhowanipore,Park Street,bus_park_street,Park Street (5),5,3,11:00-16:30,12:30,Normal Time,Weekday,0,29,0.305,Low,Evaluated
+CLU_0009,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,Subod Mallick Squre (4),4,2,11:00-16:30,14:15,Normal Time,Weekend,0,13,0.204,Low,Evaluated
+CLU_0010,Sealdah Station,bus_sealdah_station,Bakultala,bus_bakultala,Bakultala (1),1,1,20:00-22:30,21:45,Normal Time,Weekday,0,21,0.15,Low,Evaluated
+CLU_0011,Thakurpukur Bazar,bus_thakurpukur_bazar,Park Street,bus_park_street,Park Street (4),4,4,06:00-08:30,06:00,Normal Time,Weekday,0,30,0.338,Low,Evaluated
+CLU_0012,Barabazar,bus_barabazar,Behala Chowrasta,bus_behala_chowrasta,Behala Chowrasta (1); Sakher Bazar (1),2,2,20:00-22:30,20:00,Normal Time,Weekday,0,45,0.229,Low,Evaluated
+CLU_0013,Maidan,bus_maidan,Bangur Avenue,bus_bangur_avenue,Bangur Avenue (5),5,2,16:30-20:00,18:15,Office Time,Weekday,1,41,0.529,Medium,Evaluated
+CLU_0014,Bowbazar,bus_bowbazar,Ultadanga,bus_ultadanga,Sreebhumi (2); Ultadanga (2),4,2,16:30-20:00,16:15,Normal Time,Weekend,0,30,0.238,Low,Evaluated
+CLU_0015,Esplanade,bus_esplanade,Ranikuthi,bus_ranikuthi,Ranikuthi (6),6,2,22:30-00:00,22:45,Normal Time,Weekday,0,52,0.321,Low,Evaluated
+CLU_0016,Shyambazar,bus_shyambazar,Dum Dum,bus_dum_dum,Dum Dum (1),1,1,08:30-11:00,08:30,Office Time,Weekday,1,53,0.425,Medium,Evaluated
+CLU_0017,Airport Gate No. 1,bus_airport_gate_no_1,Kankurgachi,bus_kankurgachi,Kankurgachi (1); Manicktala (2),3,2,06:00-08:30,07:45,Normal Time,Weekday,0,10,0.178,Low,Evaluated
+CLU_0018,Rabindra Sarovar,bus_rabindra_sarovar,Netaji Nagar,bus_netaji_nagar,Netaji Nagar (7),7,2,11:00-16:30,14:30,Normal Time,Weekday,0,15,0.266,Low,Evaluated
+CLU_0019,Kidderpore,bus_kidderpore,Howrah Station,bus_howrah_station,Howrah Station (5),5,2,16:30-20:00,17:30,Office Time,Weekday,1,87,0.621,Medium,Evaluated
+CLU_0020,Chetla,bus_chetla,Rashbehari,bus_rashbehari,Rashbehari (8),8,3,08:30-11:00,10:30,Office Time,Weekday,1,91,0.738,High,Evaluated
+CLU_0021,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,Moulali (4); Subod Mallick Squre (2),6,2,08:30-11:00,09:30,Office Time,Weekday,1,60,0.587,Medium,Evaluated
+CLU_0022,Wellington,bus_wellington,Esplanade,bus_esplanade,Esplanade (4),4,2,11:00-16:30,13:00,Normal Time,Weekday,0,40,0.258,Low,Evaluated
+CLU_0023,Shibrampur,bus_shibrampur,Behala Chowrasta,bus_behala_chowrasta,Behala Chowrasta (3),3,2,16:30-20:00,17:30,Normal Time,Weekend,0,37,0.232,Low,Evaluated
+CLU_0024,Esplanade,bus_esplanade,Fatehpur,bus_fatehpur,Fatehpur (4),4,4,11:00-16:30,15:15,Normal Time,Weekday,0,19,0.316,Low,Evaluated
+CLU_0025,Shyambazar,bus_shyambazar,Diamond Plaza,bus_diamond_plaza,Diamond Plaza (3); Nagerbazar (6),9,3,16:30-20:00,17:45,Office Time,Weekday,1,61,0.697,High,Evaluated
+CLU_0026,Shyambazar,bus_shyambazar,Girish Park,bus_girish_park,M.G. Road (2); Girish Park (1),3,2,20:00-22:30,20:00,Normal Time,Weekday,0,49,0.256,Low,Evaluated
+CLU_0027,Baghajatin,bus_baghajatin,Baruipur Hospital,bus_baruipur_hospital,Baruipur Hospital (3),3,2,11:00-16:30,14:15,Normal Time,Weekday,0,19,0.196,Low,Evaluated
+CLU_0028,Maidan,bus_maidan,Rajabazar,bus_rajabazar,Rajabazar (2); Maniktala (2),4,2,08:30-11:00,09:30,Office Time,Weekday,1,91,0.61,Medium,Evaluated
+CLU_0029,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (6),6,3,11:00-16:30,11:45,Normal Time,Weekday,0,7,0.281,Low,Evaluated
+CLU_0030,Girish Park,bus_girish_park,Bagbazar,bus_bagbazar,Bagbazar (2),2,1,08:30-11:00,10:30,Office Time,Weekday,1,55,0.449,Medium,Evaluated
+CLU_0031,Esplanade,bus_esplanade,Wellington,bus_wellington,Wellington (11),11,4,16:30-20:00,18:00,Office Time,Weekday,1,81,0.826,High,Evaluated
+CLU_0032,Axis Mall,bus_axis_mall,AMRI Hospital,bus_amri_hospital,AMRI Hospital (5); Saltlake Stadium (4),9,3,16:30-20:00,19:15,Office Time,Weekday,1,53,0.681,High,Evaluated
+CLU_0033,Sakher Bazar,bus_sakher_bazar,Brace Bridge,bus_brace_bridge,Brace Bridge (6),6,1,16:30-20:00,18:15,Office Time,Weekday,1,44,0.505,Medium,Evaluated
+CLU_0034,Rabindra Sadan,bus_rabindra_sadan,Esplanade,bus_esplanade,Esplanade (1),1,1,20:00-22:30,20:30,Normal Time,Weekday,0,55,0.179,Low,Evaluated
+CLU_0035,Majherhat,bus_majherhat,Sarsuna,bus_sarsuna,Sarsuna (1),1,1,11:00-16:30,11:45,Normal Time,Weekday,0,33,0.15,Low,Evaluated
+CLU_0036,Majherhat,bus_majherhat,Taratala,bus_taratala,Taratala (3); Brace Bridge (1),4,2,16:30-20:00,16:00,Normal Time,Weekend,0,22,0.222,Low,Evaluated
+CLU_0037,Esplanade,bus_esplanade,Alipore Zoo,bus_alipore_zoo,Alipore Zoo (5),5,3,08:30-11:00,10:15,Office Time,Weekday,1,78,0.653,High,Evaluated
+CLU_0038,Netaji Nagar,bus_netaji_nagar,Burrabazar,bus_burrabazar,Burrabazar (2),2,1,11:00-16:30,11:30,Normal Time,Weekday,0,51,0.191,Low,Evaluated
+CLU_0039,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,Howrah Bridge South (1); BBD Bag (5),6,3,11:00-16:30,13:30,Normal Time,Weekday,0,14,0.295,Low,Evaluated
+CLU_0040,Esplanade,bus_esplanade,Baguiati,bus_baguiati,Baguiati (1); Ashwini Nagar (2),3,2,11:00-16:30,12:30,Normal Time,Weekday,0,47,0.252,Low,Evaluated
+CLU_0041,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (7),7,2,11:00-16:30,15:45,Normal Time,Weekday,0,18,0.272,Low,Evaluated
+CLU_0042,Esplanade,bus_esplanade,Sealdah,bus_sealdah,Sealdah (6); Rajabazar (1),7,2,08:30-11:00,10:15,Office Time,Weekday,1,91,0.668,High,Evaluated
+CLU_0043,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (6),6,4,08:30-11:00,09:30,Normal Time,Weekend,0,20,0.357,Low,Evaluated
+CLU_0044,Jadavpur 8B,bus_jadavpur_8b,Baishnabghata,bus_baishnabghata,Baishnabghata (3); Garia 5no. Bus Stand (1),4,2,20:00-22:30,21:45,Normal Time,Weekday,0,42,0.262,Low,Evaluated
+CLU_0045,Deshoprio Park,bus_deshoprio_park,Burrabazar,bus_burrabazar,Burrabazar (2),2,1,16:30-20:00,16:45,Office Time,Weekday,1,42,0.423,Medium,Evaluated
+CLU_0046,Maidan Metro,bus_maidan_metro,Dunlop More,bus_dunlop_more,Rathtala More (4); Dunlop More (7),11,4,16:30-20:00,16:15,Office Time,Weekday,1,92,0.848,High,Evaluated
+CLU_0047,Majherhat,bus_majherhat,Central Metro,bus_central_metro,Central Metro (3),3,2,20:00-22:30,21:30,Normal Time,Weekday,0,54,0.266,Low,Evaluated
+CLU_0048,Barabazar,bus_barabazar,Bowbazar,bus_bowbazar,Bowbazar (4); Medical College (4),8,2,16:30-20:00,16:30,Office Time,Weekday,1,64,0.634,Medium,Evaluated
+CLU_0049,Kidderpore,bus_kidderpore,Barabazar,bus_barabazar,Barabazar (13),13,4,08:30-11:00,09:15,Office Time,Weekday,1,33,0.769,High,Evaluated
+CLU_0050,Esplanade,bus_esplanade,College Street,bus_college_street,College Street (9),9,4,08:30-11:00,09:30,Office Time,Weekday,1,18,0.661,High,Evaluated
+CLU_0051,Mayo Road,bus_mayo_road,Behala Chowrasta,bus_behala_chowrasta,Behala Chowrasta (7),7,2,08:30-11:00,08:15,Office Time,Weekday,1,36,0.558,Medium,Evaluated
+CLU_0052,Esplanade,bus_esplanade,Sreebhumi,bus_sreebhumi,Sreebhumi (2); Laketown (2),4,2,16:30-20:00,18:00,Office Time,Weekday,1,63,0.554,Medium,Evaluated
+CLU_0053,Dalhousie,bus_dalhousie,Ranikuthi,bus_ranikuthi,Netaji Nagar (4),4,1,16:30-20:00,18:30,Office Time,Weekday,1,35,0.448,Medium,Evaluated
+CLU_0054,Bansdroni,bus_bansdroni,Tollygunge Metro,bus_tollygunge_metro,Tollygunge Metro (10),10,3,16:30-20:00,18:30,Office Time,Weekday,1,74,0.742,High,Evaluated
+CLU_0055,Diamond Plaza,bus_diamond_plaza,Airport 1no,bus_airport_1no,Airport 1no (1),1,1,08:30-11:00,09:00,Office Time,Weekday,1,59,0.437,Medium,Evaluated
+CLU_0056,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,Chinar Park (10),10,3,11:00-16:30,13:45,Normal Time,Weekday,0,20,0.384,Low,Evaluated
+CLU_0057,Esplanade,bus_esplanade,M.G. Road,bus_m_g_road,M.G. Road (1); Girish Park (1),2,2,20:00-22:30,20:15,Normal Time,Weekday,0,21,0.181,Low,Evaluated
+CLU_0058,Rabindra Sadan,bus_rabindra_sadan,Dalhousie,bus_dalhousie,Dalhousie (8),8,1,08:30-11:00,08:45,Office Time,Weekday,1,26,0.508,Medium,Evaluated
+CLU_0059,Sealdah Station,bus_sealdah_station,Babughat,bus_babughat,Babughat (8),8,2,16:30-20:00,16:15,Office Time,Weekday,1,34,0.574,Medium,Evaluated
+CLU_0060,Highland Park,bus_highland_park,Patuli,bus_patuli,Patuli (3),3,2,11:00-16:30,15:00,Normal Time,Weekday,0,54,0.266,Low,Evaluated
+CLU_0061,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,Maidan Metro (8),8,1,08:30-11:00,10:15,Office Time,Weekday,1,88,0.632,Medium,Evaluated
+CLU_0062,Esplanade,bus_esplanade,Ballygunge Station,bus_ballygunge_station,Ballygunge Station (3),3,2,16:30-20:00,17:30,Office Time,Weekday,1,21,0.45,Medium,Evaluated
+CLU_0063,Taratala Xing,bus_taratala_xing,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Nabanna (5); Vidhya Sagar Satu (1),6,3,16:30-20:00,18:45,Office Time,Weekday,1,77,0.671,High,Evaluated
+CLU_0064,45 bus stand,bus_45_bus_stand,Hiland Park,bus_hiland_park,Hiland Park (7),7,2,11:00-16:30,12:15,Normal Time,Weekday,0,10,0.256,Low,Evaluated
+CLU_0065,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (7),7,2,08:30-11:00,10:45,Office Time,Weekday,1,64,0.614,Medium,Evaluated
+CLU_0066,HUDCO,bus_hudco,Kestopur,bus_kestopur,Teghoria (1); Kestopur (1),2,2,06:00-08:30,07:00,Normal Time,Weekday,0,7,0.153,Low,Evaluated
+CLU_0067,Esplanade,bus_esplanade,Anwar Shah Road,bus_anwar_shah_road,Anwar Shah Road (2),2,1,20:00-22:30,21:15,Normal Time,Weekday,0,50,0.189,Low,Evaluated
+CLU_0068,Jadavpur 8B,bus_jadavpur_8b,Harinavi,bus_harinavi,Harinavi (4),4,3,16:30-20:00,16:45,Normal Time,Weekend,0,33,0.294,Low,Evaluated
+CLU_0069,Esplanade,bus_esplanade,Netaji Nagar,bus_netaji_nagar,Netaji Nagar (6),6,3,20:00-22:30,20:15,Normal Time,Weekday,0,17,0.301,Low,Evaluated
+CLU_0070,Maidan Metro,bus_maidan_metro,Netaji Nagar,bus_netaji_nagar,Netaji Nagar (11),11,3,08:30-11:00,09:45,Office Time,Weekday,1,50,0.714,High,Evaluated
+CLU_0071,Howrah Bridge East,bus_howrah_bridge_east,Shyambazar,bus_shyambazar,Chria (6),6,2,08:30-11:00,10:15,Office Time,Weekday,1,35,0.537,Medium,Evaluated
+CLU_0072,Girish Park,bus_girish_park,Esplanade,bus_esplanade,Esplanade (3),3,2,20:00-22:30,20:30,Normal Time,Weekend,0,31,0.22,Low,Evaluated
+CLU_0073,Howrah Station,bus_howrah_station,Ekbalpur,bus_ekbalpur,Ekbalpur (8),8,3,08:30-11:00,09:00,Office Time,Weekday,1,42,0.64,Medium,Evaluated
+CLU_0074,College More,bus_college_more,Kalikapur,bus_kalikapur,Mukundapur (5),5,2,06:00-08:30,07:15,Normal Time,Weekday,0,20,0.237,Low,Evaluated
+CLU_0075,Sovabazar,bus_sovabazar,Shyambazar,bus_shyambazar,Chiria More (1); Shyambazar (2),3,2,11:00-16:30,13:15,Normal Time,Weekday,0,19,0.196,Low,Evaluated
+CLU_0076,Hastings,bus_hastings,Babughat,bus_babughat,Babughat (2); Esplanade (5),7,3,20:00-22:30,20:15,Normal Time,Weekday,0,50,0.386,Low,Evaluated
+CLU_0077,Barabazar,bus_barabazar,Sealdah Station,bus_sealdah_station,Sealdah Station (3),3,2,11:00-16:30,15:45,Normal Time,Weekday,0,39,0.236,Low,Evaluated
+CLU_0078,Bhowanipur,bus_bhowanipur,Baishnabghata,bus_baishnabghata,Baishnabghata (2),2,1,08:30-11:00,10:45,Office Time,Weekday,1,66,0.471,Medium,Evaluated
+CLU_0079,Manton,bus_manton,Park Street,bus_park_street,Park Street (5),5,2,22:30-00:00,22:15,Normal Time,Weekday,0,22,0.241,Low,Evaluated
+CLU_0080,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (7),7,3,16:30-20:00,16:15,Office Time,Weekday,1,35,0.606,Medium,Evaluated
+CLU_0081,Golpark,bus_golpark,Baghajatin,bus_baghajatin,Baghajatin (4),4,3,11:00-16:30,13:15,Normal Time,Weekday,0,27,0.282,Low,Evaluated
+CLU_0082,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,Esplanade (7),7,2,08:30-11:00,08:15,Office Time,Weekday,1,85,0.656,High,Evaluated
+CLU_0083,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (2),2,1,20:00-22:30,20:00,Normal Time,Weekend,0,17,0.15,Low,Evaluated
+CLU_0084,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,BBD Bag (10),10,3,08:30-11:00,10:45,Office Time,Weekday,1,51,0.696,High,Evaluated
+CLU_0085,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,Esplanade (6),6,4,16:30-20:00,18:30,Office Time,Weekday,1,80,0.727,High,Evaluated
+CLU_0086,Esplanade,bus_esplanade,Ruby,bus_ruby,Ruby (4),4,2,20:00-22:30,20:00,Normal Time,Weekday,0,5,0.188,Low,Evaluated
+CLU_0087,Rabindra Sadan,bus_rabindra_sadan,Maidan Metro,bus_maidan_metro,Park Street (2),2,1,16:30-20:00,19:00,Normal Time,Weekend,0,16,0.15,Low,Evaluated
+CLU_0088,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (10),10,2,16:30-20:00,19:00,Office Time,Weekday,1,22,0.588,Medium,Evaluated
+CLU_0089,Burrabazar,bus_burrabazar,Gariahat,bus_gariahat,Gariahat (6),6,1,16:30-20:00,19:30,Office Time,Weekday,1,90,0.597,Medium,Evaluated
+CLU_0090,Rabindra Sadan,bus_rabindra_sadan,Rashbehari,bus_rashbehari,Rashbehari (6); Rabindra Sarovar (1),7,4,06:00-08:30,07:00,Normal Time,Weekday,0,54,0.444,Medium,Evaluated
+CLU_0091,Maniktala,bus_maniktala,P.T.S. More,bus_p_t_s_more,P.T.S. More (4),4,2,20:00-22:30,21:00,Normal Time,Weekday,0,5,0.188,Low,Evaluated
+CLU_0092,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,Rabindra Sadan (1); Maidan Metro (1),2,2,11:00-16:30,14:00,Normal Time,Weekday,0,51,0.241,Low,Evaluated
+CLU_0093,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Dalhousie (2),2,1,08:30-11:00,08:45,Office Time,Weekday,1,94,0.527,Medium,Evaluated
+CLU_0094,Esplanade,bus_esplanade,Barabazar,bus_barabazar,Barabazar (11),11,3,16:30-20:00,18:45,Office Time,Weekday,1,59,0.732,High,Evaluated
+CLU_0095,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,Shyambazar (1),1,1,22:30-00:00,22:45,Normal Time,Weekday,0,48,0.165,Low,Evaluated
+CLU_0096,Hestings,bus_hestings,Thakurpukur 3A,bus_thakurpukur_3a,Thakurpukur 3A (3),3,2,11:00-16:30,14:45,Normal Time,Weekday,0,11,0.18,Low,Evaluated
+CLU_0097,Bansdroni,bus_bansdroni,Maidan Metro,bus_maidan_metro,Park Street (1); Maidan Metro (3),4,2,16:30-20:00,18:45,Normal Time,Weekend,0,35,0.248,Low,Evaluated
+CLU_0098,Esplanade,bus_esplanade,Exide,bus_exide,Exide (6),6,3,11:00-16:30,15:45,Normal Time,Weekday,0,40,0.347,Low,Evaluated
+CLU_0099,Esplanade,bus_esplanade,Bichali Ghat,bus_bichali_ghat,Bichali Ghat (12); Metiabruz (1),13,3,08:30-11:00,09:00,Office Time,Weekday,1,43,0.739,High,Evaluated
+CLU_0100,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,Deshapriya Park (8),8,2,16:30-20:00,18:30,Office Time,Weekday,1,32,0.57,Medium,Evaluated
+CLU_0101,Esplanade,bus_esplanade,Garden Reach,bus_garden_reach,Garden Reach (2),2,1,11:00-16:30,15:15,Normal Time,Weekday,0,44,0.177,Low,Evaluated
+CLU_0102,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,BBD Bag (4),4,2,22:30-00:00,22:45,Normal Time,Weekday,0,19,0.216,Low,Evaluated
+CLU_0103,Baguiati,bus_baguiati,Haldirams,bus_haldirams,Haldirams (12),12,3,08:30-11:00,09:00,Office Time,Weekday,1,44,0.721,High,Evaluated
+CLU_0104,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (11),11,3,16:30-20:00,18:30,Office Time,Weekday,1,49,0.712,High,Evaluated
+CLU_0105,Central Metro,bus_central_metro,College Street,bus_college_street,Sealdah Station (6); College Street (8),14,2,16:30-20:00,19:45,Office Time,Weekday,1,92,0.806,High,Evaluated
+CLU_0106,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,Esplanade (20),20,3,16:30-20:00,19:15,Office Time,Weekday,1,76,0.902,High,Evaluated
+CLU_0107,Esplanade,bus_esplanade,Park Street,bus_park_street,Elgin Road (5); Park Street (4),9,4,11:00-16:30,12:30,Normal Time,Weekend,0,38,0.451,Medium,Evaluated
+CLU_0108,Bhawanipur,bus_bhawanipur,Kalighat,bus_kalighat,Kalighat (5),5,2,06:00-08:30,06:00,Normal Time,Weekday,0,33,0.263,Low,Evaluated
+CLU_0109,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (2),2,1,11:00-16:30,11:15,Normal Time,Weekday,0,25,0.15,Low,Evaluated
+CLU_0110,Esplanade,bus_esplanade,Taratala,bus_taratala,Ramnagar (14),14,3,16:30-20:00,16:30,Office Time,Weekday,1,34,0.74,High,Evaluated
+CLU_0111,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (7),7,3,20:00-22:30,20:00,Normal Time,Weekday,0,22,0.33,Low,Evaluated
+CLU_0112,Mayo Road,bus_mayo_road,Exide Crossing,bus_exide_crossing,Exide Crossing (3),3,2,11:00-16:30,11:30,Normal Time,Weekday,0,47,0.252,Low,Evaluated
+CLU_0113,Dalhousie,bus_dalhousie,Ekbalpur,bus_ekbalpur,Ekbalpur (6),6,3,11:00-16:30,13:15,Normal Time,Weekend,0,21,0.309,Low,Evaluated
+CLU_0114,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (4),4,3,06:00-08:30,06:00,Normal Time,Weekday,0,41,0.31,Low,Evaluated
+CLU_0115,Esplanade,bus_esplanade,Maniktala,bus_maniktala,Maniktala (5); Khanna Cinema (6),11,4,22:30-00:00,22:45,Normal Time,Weekday,0,45,0.504,Medium,Evaluated
+CLU_0116,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,Sovabazar (10),10,2,11:00-16:30,14:00,Normal Time,Weekday,0,34,0.362,Low,Evaluated
+CLU_0117,Sakher Bazar,bus_sakher_bazar,Mayo Road,bus_mayo_road,Mayo Road (4); BBD Bag (1),5,3,06:00-08:30,06:15,Normal Time,Weekday,0,39,0.325,Low,Evaluated
+CLU_0118,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (6),6,3,08:30-11:00,09:00,Office Time,Weekday,1,75,0.667,High,Evaluated
+CLU_0119,Netaji Nagar,bus_netaji_nagar,Esplanade,bus_esplanade,Esplanade (4),4,3,06:00-08:30,06:15,Normal Time,Weekday,0,10,0.248,Low,Evaluated
+CLU_0120,Esplanade,bus_esplanade,Sinthee More,bus_sinthee_more,Tobin Road (1); Sinthee More (1),2,2,16:30-20:00,19:45,Office Time,Weekday,1,81,0.551,Medium,Evaluated
+CLU_0121,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (8),8,3,08:30-11:00,10:15,Office Time,Weekday,1,58,0.672,High,Evaluated
+CLU_0122,Esplanade,bus_esplanade,Kalighat,bus_kalighat,Rashbehari (9); Kalighat (8),17,4,16:30-20:00,17:00,Office Time,Weekday,1,81,0.943,High,Evaluated
+CLU_0123,M.G. Road,bus_m_g_road,Tobin Road,bus_tobin_road,Tobin Road (4),4,2,06:00-08:30,07:15,Normal Time,Weekday,0,38,0.254,Low,Evaluated
+CLU_0124,Girish Park,bus_girish_park,Central Metro,bus_central_metro,Central Metro (8),8,1,08:30-11:00,08:45,Office Time,Weekday,1,89,0.634,Medium,Evaluated
+CLU_0125,Esplanade,bus_esplanade,Newtown,bus_newtown,Newtown (4),4,1,08:30-11:00,08:45,Office Time,Weekday,1,58,0.494,Medium,Evaluated
+CLU_0126,Kidderpore,bus_kidderpore,Kalighat,bus_kalighat,Kalighat (3),3,2,06:00-08:30,07:15,Normal Time,Weekday,0,55,0.268,Low,Evaluated
+CLU_0127,BBD Bag,bus_bbd_bag,Hazra,bus_hazra,Hazra (6),6,2,08:30-11:00,09:30,Office Time,Weekday,1,27,0.521,Medium,Evaluated
+CLU_0128,Burrabazar,bus_burrabazar,Maidan,bus_maidan,Maidan (7),7,3,11:00-16:30,15:00,Normal Time,Weekday,0,24,0.334,Low,Evaluated
+CLU_0129,Esplanade,bus_esplanade,Behala Chowrasta,bus_behala_chowrasta,Bakultala (1); Behala Chowrasta (1),2,2,11:00-16:30,13:45,Normal Time,Weekday,0,10,0.159,Low,Evaluated
+CLU_0130,Esplanade,bus_esplanade,Kalindi More,bus_kalindi_more,Bangur Avenue (2); Kalindi More (1),3,2,11:00-16:30,13:00,Normal Time,Weekday,0,29,0.216,Low,Evaluated
+CLU_0131,Rashbehari,bus_rashbehari,Bakultala,bus_bakultala,Shakuntala Park (3); Bakultala (3),6,4,06:00-08:30,06:15,Normal Time,Weekday,0,55,0.427,Medium,Evaluated
+CLU_0132,Ruby Hospital,bus_ruby_hospital,Behala 14no,bus_behala_14no,Behala 14no (9),9,4,16:30-20:00,16:00,Office Time,Weekday,1,52,0.729,High,Evaluated
+CLU_0133,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,Ultadanga (5),5,3,20:00-22:30,20:15,Normal Time,Weekday,0,9,0.265,Low,Evaluated
+CLU_0134,Sovabazar,bus_sovabazar,Chiria More,bus_chiria_more,Sinthee More (1); Chiria More (3),4,3,08:30-11:00,08:15,Office Time,Weekday,1,78,0.634,Medium,Evaluated
+CLU_0135,Esplanade,bus_esplanade,Girish Park,bus_girish_park,Girish Park (2),2,1,11:00-16:30,15:15,Normal Time,Weekday,0,37,0.163,Low,Evaluated
+CLU_0136,Mominpur,bus_mominpur,Sealdah,bus_sealdah,Sealdah (4),4,1,16:30-20:00,18:30,Office Time,Weekday,1,62,0.502,Medium,Evaluated
+CLU_0137,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,Sishu Mangal (5),5,4,22:30-00:00,22:30,Normal Time,Weekday,0,31,0.359,Low,Evaluated
+CLU_0138,Baguiati,bus_baguiati,Dumdum Park,bus_dumdum_park,Dumdum Park (7),7,3,11:00-16:30,15:45,Normal Time,Weekday,0,48,0.382,Low,Evaluated
+CLU_0139,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,Hazra More (4),4,2,20:00-22:30,21:45,Normal Time,Weekday,0,14,0.206,Low,Evaluated
+CLU_0140,Taratala,bus_taratala,Esplanade,bus_esplanade,Esplanade (5); Wellington (2),7,3,16:30-20:00,19:30,Office Time,Weekday,1,22,0.58,Medium,Evaluated
+CLU_0141,Dalhousie,bus_dalhousie,Barabazar,bus_barabazar,Barabazar (1),1,1,06:00-08:30,06:15,Normal Time,Weekday,0,7,0.15,Low,Evaluated
+CLU_0142,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (4),4,1,16:30-20:00,19:30,Office Time,Weekday,1,46,0.47,Medium,Evaluated
+CLU_0143,Shakuntala Park,bus_shakuntala_park,Maidan Metro,bus_maidan_metro,Maidan Metro (9),9,3,16:30-20:00,19:30,Office Time,Weekday,1,50,0.675,High,Evaluated
+CLU_0144,Thakurpukur,bus_thakurpukur,Rabindra Sarovar,bus_rabindra_sarovar,Rabindra Sarovar (12),12,2,08:30-11:00,10:15,Office Time,Weekday,1,51,0.685,High,Evaluated
+CLU_0145,Kalighat,bus_kalighat,Ballygunge Station,bus_ballygunge_station,Kasba PS (5); Ballygunge Station (2),7,4,11:00-16:30,14:30,Normal Time,Weekday,0,32,0.4,Medium,Evaluated
+CLU_0146,Ecospace,bus_ecospace,Unitech Gate 2,bus_unitech_gate_2,Unitech Gate 2 (1),1,1,16:30-20:00,18:45,Office Time,Weekday,1,41,0.401,Medium,Evaluated
+CLU_0147,College More,bus_college_more,Dhalai Bridge,bus_dhalai_bridge,Kamalgazi (2); Dhalai Bridge (5),7,3,20:00-22:30,20:00,Normal Time,Weekday,0,12,0.31,Low,Evaluated
+CLU_0148,Kalindi More,bus_kalindi_more,Maniktala,bus_maniktala,Maniktala (4),4,2,20:00-22:30,20:30,Normal Time,Weekday,0,5,0.188,Low,Evaluated
+CLU_0149,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,Esplanade (3),3,2,11:00-16:30,13:00,Normal Time,Weekday,0,36,0.23,Low,Evaluated
+CLU_0150,Nagerbazar,bus_nagerbazar,Belgachia Metro,bus_belgachia_metro,Belgachia Metro (5),5,2,06:00-08:30,06:30,Normal Time,Weekday,0,50,0.297,Low,Evaluated
+CLU_0151,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,Cossipore (15),15,4,16:30-20:00,18:30,Office Time,Weekday,1,23,0.788,High,Evaluated
+CLU_0152,Uttar Panchannagram,bus_uttar_panchannagram,Ruby Crossing,bus_ruby_crossing,Ruby Crossing (2),2,2,08:30-11:00,10:00,Normal Time,Weekend,0,37,0.213,Low,Evaluated
+CLU_0153,Maniktala,bus_maniktala,Belgachia,bus_belgachia,Belgachia (7),7,2,11:00-16:30,12:15,Normal Time,Weekday,0,44,0.324,Low,Evaluated
+CLU_0154,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (8),8,2,16:30-20:00,16:30,Office Time,Weekday,1,19,0.544,Medium,Evaluated
+CLU_0155,Acropolis Mall,bus_acropolis_mall,Shibrampur,bus_shibrampur,Sarada Park (1),1,1,16:30-20:00,18:30,Office Time,Weekday,1,22,0.363,Low,Evaluated
+CLU_0156,Babughat,bus_babughat,DLF1,bus_dlf1,DLF1 (10),10,2,11:00-16:30,13:00,Normal Time,Weekday,0,17,0.328,Low,Evaluated
+CLU_0157,Medical College,bus_medical_college,MG Road Metro,bus_mg_road_metro,MG Road Metro (1),1,1,16:30-20:00,17:30,Office Time,Weekday,1,72,0.463,Medium,Evaluated
+CLU_0158,Esplanade,bus_esplanade,Barabazar,bus_barabazar,Barabazar (11),11,4,11:00-16:30,11:15,Normal Time,Weekday,0,47,0.508,Medium,Evaluated
+CLU_0159,Vivekananda Road,bus_vivekananda_road,Shyambazar,bus_shyambazar,Shyambazar (5),5,3,11:00-16:30,11:00,Normal Time,Weekday,0,37,0.321,Low,Evaluated
+CLU_0160,Ultadanga,bus_ultadanga,Howrah Bridge East,bus_howrah_bridge_east,Howrah Bridge East (4),4,1,08:30-11:00,10:00,Office Time,Weekday,1,72,0.522,Medium,Evaluated
+CLU_0161,Ramgarh,bus_ramgarh,Baishnabghata,bus_baishnabghata,Baishnabghata (2),2,1,16:30-20:00,17:00,Office Time,Weekday,1,50,0.439,Medium,Evaluated
+CLU_0162,Chingrighata,bus_chingrighata,Minto Park,bus_minto_park,Minto Park (6),6,2,16:30-20:00,16:45,Office Time,Weekday,1,31,0.529,Medium,Evaluated
+CLU_0163,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (1),1,1,16:30-20:00,17:15,Office Time,Weekday,1,56,0.431,Medium,Evaluated
+CLU_0164,Maidan Metro,bus_maidan_metro,DLF1,bus_dlf1,DLF1 (4),4,2,06:00-08:30,06:30,Normal Time,Weekday,0,19,0.216,Low,Evaluated
+CLU_0165,Dalhousie,bus_dalhousie,Ranikuthi,bus_ranikuthi,Ranikuthi (1); Netaji Nagar (2),3,2,22:30-00:00,22:30,Normal Time,Weekday,0,26,0.21,Low,Evaluated
+CLU_0166,Esplanade,bus_esplanade,Chiria More,bus_chiria_more,Chiria More (2),2,2,08:30-11:00,08:45,Normal Time,Weekend,0,16,0.171,Low,Evaluated
+CLU_0167,Manton,bus_manton,Taratala,bus_taratala,Taratala (2),2,1,20:00-22:30,20:00,Normal Time,Weekday,0,7,0.15,Low,Evaluated
+CLU_0168,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Barabazar (4),4,3,08:30-11:00,10:30,Office Time,Weekday,1,79,0.636,Medium,Evaluated
+CLU_0169,Esplanade,bus_esplanade,DLF1,bus_dlf1,DLF1 (1),1,1,06:00-08:30,07:45,Normal Time,Weekday,0,11,0.15,Low,Evaluated
+CLU_0170,Majherhat,bus_majherhat,Hazra More,bus_hazra_more,Hazra More (5),5,2,11:00-16:30,11:30,Normal Time,Weekday,0,33,0.263,Low,Evaluated
+CLU_0171,Esplanade,bus_esplanade,Hastings,bus_hastings,Hastings (3); Kidderpore (2),5,3,11:00-16:30,11:15,Normal Time,Weekday,0,41,0.329,Low,Evaluated
+CLU_0172,Esplanade,bus_esplanade,Taratala,bus_taratala,Brace Bridge (2),2,1,11:00-16:30,13:00,Normal Time,Weekday,0,31,0.151,Low,Evaluated
+CLU_0173,Esplanade,bus_esplanade,Sealdah Station,bus_sealdah_station,Sealdah Station (6),6,3,08:30-11:00,09:00,Office Time,Weekday,1,94,0.705,High,Evaluated
+CLU_0174,South City,bus_south_city,Rabindra Sadan,bus_rabindra_sadan,Rabindra Sadan (2),2,2,20:00-22:30,20:45,Normal Time,Weekday,0,21,0.181,Low,Evaluated
+CLU_0175,Dum Dum,bus_dum_dum,Manicktala,bus_manicktala,Manicktala (2),2,2,11:00-16:30,11:00,Normal Time,Weekday,0,46,0.231,Low,Evaluated
+CLU_0176,Esplanade,bus_esplanade,Tollygunge,bus_tollygunge,Malancha Cinema (3); Tollygunge (4),7,3,16:30-20:00,19:45,Office Time,Weekday,1,83,0.702,High,Evaluated
+CLU_0177,Sealdah Station,bus_sealdah_station,Wellington,bus_wellington,Wellington (6),6,2,11:00-16:30,11:15,Normal Time,Weekday,0,50,0.317,Low,Evaluated
+CLU_0178,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,Bhowanipur (4); Hazra (6),10,3,16:30-20:00,18:15,Office Time,Weekday,1,43,0.68,High,Evaluated
+CLU_0179,Bosepukur,bus_bosepukur,Hazra More,bus_hazra_more,Alipore Court (5); Hazra More (1),6,2,11:00-16:30,13:30,Normal Time,Weekday,0,26,0.269,Low,Evaluated
+CLU_0180,Sushrut Eye hospital,bus_sushrut_eye_hospital,Unitech Gate 2,bus_unitech_gate_2,Unitech Gate 2 (9),9,2,08:30-11:00,09:45,Office Time,Weekday,1,47,0.619,Medium,Evaluated
+CLU_0181,Esplanade,bus_esplanade,Garia Metro,bus_garia_metro,Mahamayatala (8),8,1,08:30-11:00,10:30,Office Time,Weekday,1,91,0.638,Medium,Evaluated
+CLU_0182,Behala Chowrasta,bus_behala_chowrasta,Fatehpur,bus_fatehpur,Dostipur (7),7,2,08:30-11:00,09:15,Office Time,Weekday,1,87,0.66,High,Evaluated
+CLU_0183,Bangur,bus_bangur,Kankurgachi,bus_kankurgachi,Manicktala (3); Kankurgachi (1),4,2,20:00-22:30,21:45,Normal Time,Weekend,0,37,0.252,Low,Evaluated
+CLU_0184,Esplanade,bus_esplanade,Vivekananda Road,bus_vivekananda_road,Vivekananda Road (3); Maniktala (1),4,3,11:00-16:30,11:15,Normal Time,Weekday,0,28,0.284,Low,Evaluated
+CLU_0185,Esplanade,bus_esplanade,Baguiati,bus_baguiati,Baguiati (3); Ashwini Nagar (2),5,3,16:30-20:00,17:45,Office Time,Weekday,1,38,0.573,Medium,Evaluated
+CLU_0186,Esplanade,bus_esplanade,Deshoprio Park,bus_deshoprio_park,Deshoprio Park (6),6,2,08:30-11:00,10:30,Office Time,Weekday,1,63,0.593,Medium,Evaluated
+CLU_0187,Rabindra Sadan,bus_rabindra_sadan,Sinthee More,bus_sinthee_more,Sinthee More (5),5,4,11:00-16:30,12:30,Normal Time,Weekday,0,47,0.391,Low,Evaluated
+CLU_0188,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Babughat (6); Dalhousie (3),9,4,08:30-11:00,09:00,Office Time,Weekday,1,52,0.729,High,Evaluated
+CLU_0189,Esplanade,bus_esplanade,New Alipore,bus_new_alipore,New Alipore (4),4,2,16:30-20:00,18:30,Office Time,Weekday,1,18,0.464,Medium,Evaluated
+CLU_0190,Kalighat,bus_kalighat,Deshapriya Park,bus_deshapriya_park,Gariahat (5); Deshapriya Park (1),6,4,06:00-08:30,07:30,Normal Time,Weekday,0,31,0.379,Low,Evaluated
+CLU_0191,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (4),4,3,11:00-16:30,14:15,Normal Time,Weekday,0,14,0.256,Low,Evaluated
+CLU_0192,Esplanade,bus_esplanade,Santragachi Bus Terminus,bus_santragachi_bus_terminus,Santragachi Bus Terminus (5),5,3,11:00-16:30,11:30,Normal Time,Weekday,0,29,0.305,Low,Evaluated
+CLU_0193,Esplanade,bus_esplanade,Maidan,bus_maidan,Rabindra Sadan (2); Maidan (1),3,2,22:30-00:00,22:30,Normal Time,Weekday,0,45,0.248,Low,Evaluated
+CLU_0194,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,Maidan Metro (7); Rabindra Sadan (4),11,4,08:30-11:00,10:45,Office Time,Weekday,1,42,0.748,High,Evaluated
+CLU_0195,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,Subod Mallick Squre (2); Moulali (1),3,2,11:00-16:30,14:15,Normal Time,Weekday,0,34,0.226,Low,Evaluated
+CLU_0196,Barrackpore Court,bus_barrackpore_court,Sovabazar,bus_sovabazar,Girish Park (4); Sovabazar (4),8,2,16:30-20:00,16:45,Office Time,Weekday,1,26,0.558,Medium,Evaluated
+CLU_0197,Hridaypur,bus_hridaypur,Haldiram,bus_haldiram,Haldiram (2),2,1,08:30-11:00,10:45,Office Time,Weekday,1,64,0.467,Medium,Evaluated
+CLU_0198,Esplanade,bus_esplanade,Hazra More,bus_hazra_more,Hazra More (2),2,1,20:00-22:30,20:30,Normal Time,Weekday,0,44,0.177,Low,Evaluated
+CLU_0199,Dostipur,bus_dostipur,Bishnupur,bus_bishnupur,Khariberia (2); Bishnupur (4),6,3,08:30-11:00,10:45,Normal Time,Weekend,0,40,0.347,Low,Evaluated
+CLU_0200,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (3),3,2,20:00-22:30,21:30,Normal Time,Weekend,0,28,0.214,Low,Evaluated
+CLU_0201,Nagerbazar,bus_nagerbazar,Park Street,bus_park_street,Maidan (2),2,2,22:30-00:00,22:15,Normal Time,Weekday,0,42,0.223,Low,Evaluated
+CLU_0202,Esplanade,bus_esplanade,Rabindra Sarovar,bus_rabindra_sarovar,Tollygunge (6),6,1,08:30-11:00,09:45,Office Time,Weekday,1,94,0.605,Medium,Evaluated
+CLU_0203,Esplanade,bus_esplanade,Mallick Bazar,bus_mallick_bazar,Mallick Bazar (5),5,3,11:00-16:30,14:45,Normal Time,Weekend,0,14,0.275,Low,Evaluated
+CLU_0204,BBD Bag,bus_bbd_bag,Howrah,bus_howrah,Howrah (2),2,2,08:30-11:00,09:15,Office Time,Weekday,1,82,0.553,Medium,Evaluated
+CLU_0205,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (2),2,2,11:00-16:30,15:15,Normal Time,Weekday,0,17,0.173,Low,Evaluated
+CLU_0206,Chiria More,bus_chiria_more,Esplanade,bus_esplanade,Park Street (4),4,2,22:30-00:00,22:45,Normal Time,Weekday,0,5,0.188,Low,Evaluated
+CLU_0207,Rabindra Sadan,bus_rabindra_sadan,P.T.S. More,bus_p_t_s_more,P.T.S. More (5),5,2,08:30-11:00,08:30,Office Time,Weekday,1,52,0.551,Medium,Evaluated
+CLU_0208,Esplanade,bus_esplanade,Howrah,bus_howrah,Howrah (3),3,2,20:00-22:30,20:00,Normal Time,Weekday,0,36,0.23,Low,Evaluated
+CLU_0209,Deshoprio Park,bus_deshoprio_park,Acropolis Mall,bus_acropolis_mall,Acropolis Mall (3),3,2,06:00-08:30,07:30,Normal Time,Weekend,0,45,0.248,Low,Evaluated
+CLU_0210,Bansdroni,bus_bansdroni,Ballygunge Phari,bus_ballygunge_phari,Quest Mall (1); Ballygunge Phari (2),3,2,11:00-16:30,14:15,Normal Time,Weekend,0,33,0.224,Low,Evaluated
+CLU_0211,Esplanade,bus_esplanade,Shakuntala Park,bus_shakuntala_park,Shakuntala Park (7); Shibrampur (6),13,3,08:30-11:00,10:15,Office Time,Weekday,1,70,0.793,High,Evaluated
+CLU_0212,Kalindi More,bus_kalindi_more,Bangur Avenue,bus_bangur_avenue,Bangur Avenue (4),4,1,16:30-20:00,17:00,Office Time,Weekday,1,47,0.472,Medium,Evaluated
+CLU_0213,Esplanade,bus_esplanade,Rajabazar Tram Depot,bus_rajabazar_tram_depot,Rajabazar Tram Depot (5),5,3,11:00-16:30,12:45,Normal Time,Weekday,0,33,0.313,Low,Evaluated
+CLU_0214,Maniktala,bus_maniktala,Rajabazar,bus_rajabazar,Rajabazar (9),9,3,06:00-08:30,07:30,Normal Time,Weekday,0,33,0.391,Low,Evaluated
+CLU_0215,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (6),6,1,16:30-20:00,17:45,Office Time,Weekday,1,32,0.481,Medium,Evaluated
+CLU_0216,Babubazar,bus_babubazar,Hastings,bus_hastings,Hastings (1),1,1,11:00-16:30,15:15,Normal Time,Weekday,0,10,0.15,Low,Evaluated
+CLU_0217,Patuli,bus_patuli,GD Island,bus_gd_island,GD Island (2); Sushrut Eye hospital (5),7,4,16:30-20:00,17:45,Office Time,Weekday,1,81,0.748,High,Evaluated
+CLU_0218,Girish Park,bus_girish_park,Esplanade,bus_esplanade,Esplanade (1),1,1,11:00-16:30,15:00,Normal Time,Weekday,0,8,0.15,Low,Evaluated
+CLU_0219,Esplanade,bus_esplanade,Fort William,bus_fort_william,Hastings (8); Fort William (4),12,2,16:30-20:00,16:00,Office Time,Weekday,1,92,0.767,High,Evaluated
+CLU_0220,Girish Park,bus_girish_park,Bagbazar,bus_bagbazar,Bagbazar (1),1,1,11:00-16:30,14:00,Normal Time,Weekday,0,26,0.15,Low,Evaluated
+CLU_0221,Ruby Hospital,bus_ruby_hospital,Gariahat,bus_gariahat,Gariahat (5),5,2,16:30-20:00,16:45,Office Time,Weekday,1,90,0.627,Medium,Evaluated
+CLU_0222,Thakurpukur 3A,bus_thakurpukur_3a,Kidderpore,bus_kidderpore,Hestings (1); Kidderpore (1),2,2,11:00-16:30,12:00,Normal Time,Weekend,0,49,0.237,Low,Evaluated
+CLU_0223,Haldirams,bus_haldirams,Hatibagan,bus_hatibagan,Hatibagan (2),2,1,16:30-20:00,18:30,Office Time,Weekday,1,42,0.423,Medium,Evaluated
+CLU_0224,Esplanade,bus_esplanade,Rabindra Sarovar,bus_rabindra_sarovar,Rabindra Sarovar (10),10,2,16:30-20:00,19:30,Office Time,Weekday,1,60,0.664,High,Evaluated
+CLU_0225,DLF1,bus_dlf1,Axis Mall,bus_axis_mall,Axis Mall (4),4,2,20:00-22:30,21:15,Normal Time,Weekday,0,18,0.214,Low,Evaluated
+CLU_0226,Gariahat,bus_gariahat,Ruby Hospital,bus_ruby_hospital,Ruby Hospital (1),1,1,11:00-16:30,14:15,Normal Time,Weekend,0,14,0.15,Low,Evaluated
+CLU_0227,Ajaynagar,bus_ajaynagar,Mayo Road,bus_mayo_road,BBD Bag (5),5,2,06:00-08:30,06:00,Normal Time,Weekday,0,17,0.231,Low,Evaluated
+CLU_0228,Esplanade,bus_esplanade,Medical College,bus_medical_college,College Street (2),2,1,08:30-11:00,10:00,Office Time,Weekday,1,54,0.447,Medium,Evaluated
+CLU_0229,Hazra More,bus_hazra_more,Kalighat,bus_kalighat,Kalighat (5),5,4,06:00-08:30,06:00,Normal Time,Weekday,0,14,0.325,Low,Evaluated
+CLU_0230,Hazra More,bus_hazra_more,Esplanade,bus_esplanade,Esplanade (2),2,2,20:00-22:30,20:00,Normal Time,Weekday,0,25,0.189,Low,Evaluated
+CLU_0231,Beckbagan,bus_beckbagan,BBD Bag,bus_bbd_bag,GPO (1); BBD Bag (2),3,2,16:30-20:00,19:45,Office Time,Weekday,1,27,0.462,Medium,Evaluated
+CLU_0232,Rajabazar,bus_rajabazar,Ultadanga,bus_ultadanga,Ultadanga (3),3,2,11:00-16:30,14:00,Normal Time,Weekday,0,53,0.264,Low,Evaluated
+CLU_0233,Esplanade,bus_esplanade,College Street,bus_college_street,College Street (11),11,3,08:30-11:00,09:30,Office Time,Weekday,1,89,0.792,High,Evaluated
+CLU_0234,Esplanade,bus_esplanade,Karigari Bhawan,bus_karigari_bhawan,Karigari Bhawan (2); Sukhobrishti More (1),3,2,11:00-16:30,14:45,Normal Time,Weekday,0,47,0.252,Low,Evaluated
+CLU_0235,Park Street,bus_park_street,Howrah Station,bus_howrah_station,Howrah Station (3),3,2,11:00-16:30,12:00,Normal Time,Weekday,0,29,0.216,Low,Evaluated
+CLU_0236,Esplanade,bus_esplanade,Shapoorji,bus_shapoorji,Shapoorji (3),3,2,08:30-11:00,09:30,Office Time,Weekday,1,36,0.48,Medium,Evaluated
+CLU_0237,Kalighat,bus_kalighat,Bosepukur,bus_bosepukur,Bosepukur (5),5,2,11:00-16:30,12:45,Normal Time,Weekday,0,37,0.271,Low,Evaluated
+CLU_0238,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (5),5,4,06:00-08:30,07:30,Normal Time,Weekday,0,5,0.307,Low,Evaluated
+CLU_0239,Hiland Park,bus_hiland_park,Axis Mall,bus_axis_mall,Narkelbagan (2),2,1,11:00-16:30,12:45,Normal Time,Weekday,0,43,0.175,Low,Evaluated
+CLU_0240,Gariahat,bus_gariahat,Esplanade,bus_esplanade,Esplanade (2),2,2,11:00-16:30,12:30,Normal Time,Weekday,0,29,0.197,Low,Evaluated
+CLU_0241,Birati More,bus_birati_more,Diamond Plaza,bus_diamond_plaza,Bangur Avenue (2); Diamond Plaza (3),5,3,11:00-16:30,15:00,Normal Time,Weekend,0,38,0.323,Low,Evaluated
+CLU_0242,Esplanade,bus_esplanade,Wellington,bus_wellington,Wellington (4),4,1,16:30-20:00,16:00,Office Time,Weekday,1,29,0.436,Medium,Evaluated
+CLU_0243,Maidan,bus_maidan,Park Street,bus_park_street,Park Street (3),3,1,20:00-22:30,20:45,Normal Time,Weekday,0,49,0.206,Low,Evaluated
+CLU_0244,Kidderpore,bus_kidderpore,Garden Reach,bus_garden_reach,Ramnagar (1); Garden Reach (1),2,2,11:00-16:30,13:30,Normal Time,Weekend,0,36,0.211,Low,Evaluated
+CLU_0245,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Dalhousie (1); Barabazar (2),3,2,11:00-16:30,11:45,Normal Time,Weekday,0,47,0.252,Low,Evaluated
+CLU_0246,Babughat,bus_babughat,Patipukur,bus_patipukur,Patipukur (9),9,2,16:30-20:00,19:00,Office Time,Weekday,1,29,0.583,Medium,Evaluated
+CLU_0247,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,Esplanade (8),8,1,08:30-11:00,10:00,Office Time,Weekday,1,67,0.59,Medium,Evaluated
+CLU_0248,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (2),2,1,08:30-11:00,08:15,Office Time,Weekday,1,81,0.501,Medium,Evaluated
+CLU_0249,Park Street,bus_park_street,Ruby,bus_ruby,Ruby (9),9,2,16:30-20:00,17:45,Office Time,Weekday,1,80,0.685,High,Evaluated
+CLU_0250,Esplanade,bus_esplanade,Subod Mallick Squre,bus_subod_mallick_squre,Subod Mallick Squre (20),20,4,16:30-20:00,16:45,Office Time,Weekday,1,23,0.846,High,Evaluated
+CLU_0251,Esplanade,bus_esplanade,Taratala,bus_taratala,Brace Bridge (3),3,1,11:00-16:30,12:00,Normal Time,Weekday,0,6,0.15,Low,Evaluated
+CLU_0252,Sreebhumi,bus_sreebhumi,Dalhousie,bus_dalhousie,Dalhousie (4),4,2,20:00-22:30,21:15,Normal Time,Weekday,0,27,0.232,Low,Evaluated
+CLU_0253,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,Shyambazar (5),5,3,16:30-20:00,17:45,Normal Time,Weekend,0,32,0.311,Low,Evaluated
+CLU_0254,Dalhousie,bus_dalhousie,Bansdroni,bus_bansdroni,Bansdroni (1),1,1,20:00-22:30,20:45,Normal Time,Weekday,0,31,0.15,Low,Evaluated
+CLU_0255,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Dalhousie (3),3,3,08:30-11:00,08:45,Office Time,Weekday,1,32,0.522,Medium,Evaluated
+CLU_0256,Esplanade,bus_esplanade,Rajabazar,bus_rajabazar,Maniktala (6); Rajabazar (1),7,2,16:30-20:00,17:15,Office Time,Weekday,1,49,0.584,Medium,Evaluated
+CLU_0257,Agarpara Station,bus_agarpara_station,Sinthee More,bus_sinthee_more,Sinthee More (2); Chiria More (3),5,4,06:00-08:30,06:45,Normal Time,Weekday,0,54,0.405,Medium,Evaluated
+CLU_0258,Hastings,bus_hastings,Esplanade,bus_esplanade,Esplanade (2),2,2,06:00-08:30,07:30,Normal Time,Weekday,0,12,0.163,Low,Evaluated
+CLU_0259,Esplanade,bus_esplanade,Maniktala,bus_maniktala,Maniktala (5),5,2,16:30-20:00,17:15,Office Time,Weekday,1,52,0.551,Medium,Evaluated
+CLU_0260,Brace Bridge,bus_brace_bridge,Alipore Court,bus_alipore_court,Alipore Court (7),7,2,11:00-16:30,11:45,Normal Time,Weekday,0,10,0.256,Low,Evaluated
+CLU_0261,GPO,bus_gpo,BBD Bag,bus_bbd_bag,BBD Bag (4),4,1,08:30-11:00,08:15,Office Time,Weekday,1,34,0.446,Medium,Evaluated
+CLU_0262,Maidan Metro,bus_maidan_metro,Rabindra Sadan,bus_rabindra_sadan,Rabindra Sadan (4),4,2,20:00-22:30,21:45,Normal Time,Weekday,0,19,0.216,Low,Evaluated
+CLU_0263,Howrah Station,bus_howrah_station,Barabazar,bus_barabazar,Howrah Bridge East (1),1,1,11:00-16:30,12:30,Normal Time,Weekday,0,12,0.15,Low,Evaluated
+CLU_0264,Kestopur,bus_kestopur,Ultadanga,bus_ultadanga,Ultadanga (17),17,3,08:30-11:00,10:30,Office Time,Weekday,1,82,0.895,High,Evaluated
+CLU_0265,Hazra More,bus_hazra_more,Golf Green,bus_golf_green,Golf Green (7),7,3,16:30-20:00,19:30,Office Time,Weekday,1,59,0.654,High,Evaluated
+CLU_0266,Esplanade,bus_esplanade,Burrabazar,bus_burrabazar,Burrabazar (5),5,3,08:30-11:00,10:00,Office Time,Weekday,1,62,0.621,Medium,Evaluated
+CLU_0267,Esplanade,bus_esplanade,Ultadanga,bus_ultadanga,Sreebhumi (4); Ultadanga (2),6,4,11:00-16:30,14:30,Normal Time,Weekday,0,23,0.363,Low,Evaluated
+CLU_0268,Sealdah Station,bus_sealdah_station,Maniktala,bus_maniktala,Maniktala (5),5,1,11:00-16:30,11:15,Normal Time,Weekday,0,31,0.209,Low,Evaluated
+CLU_0269,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Dalhousie (4); Barabazar (2),6,4,11:00-16:30,15:30,Normal Time,Weekday,0,23,0.363,Low,Evaluated
+CLU_0270,Alipore Court,bus_alipore_court,Mominpore,bus_mominpore,Mominpore (6),6,1,16:30-20:00,18:30,Office Time,Weekday,1,64,0.545,Medium,Evaluated
+CLU_0271,Kamalgazi,bus_kamalgazi,Ajaynagar,bus_ajaynagar,Ajaynagar (9),9,3,08:30-11:00,09:30,Office Time,Weekday,1,79,0.733,High,Evaluated
+CLU_0272,Laketown,bus_laketown,Airport 1no,bus_airport_1no,Airport 3no (16),16,3,08:30-11:00,08:15,Office Time,Weekday,1,22,0.755,High,Evaluated
+CLU_0273,Ultadanga,bus_ultadanga,Grey St,bus_grey_st,Grey St (7); Nimtala Ghat St (4),11,3,16:30-20:00,16:15,Office Time,Weekday,1,26,0.666,High,Evaluated
+CLU_0274,Kalikapur,bus_kalikapur,Bhawanipur,bus_bhawanipur,Bhawanipur (5),5,1,22:30-00:00,22:00,Normal Time,Weekday,0,33,0.213,Low,Evaluated
+CLU_0275,Esplanade,bus_esplanade,Bhowanipur,bus_bhowanipur,Bhowanipur (5),5,3,11:00-16:30,13:00,Normal Time,Weekday,0,23,0.293,Low,Evaluated
+CLU_0276,Jadavpur PS,bus_jadavpur_ps,New Alipore,bus_new_alipore,New Alipore (2),2,2,22:30-00:00,22:45,Normal Time,Weekday,0,9,0.157,Low,Evaluated
+CLU_0277,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,Esplanade (9),9,3,16:30-20:00,18:30,Office Time,Weekday,1,80,0.735,High,Evaluated
+CLU_0278,Nabanna,bus_nabanna,Thakurpukur,bus_thakurpukur,Thakurpukur (6),6,2,16:30-20:00,16:15,Office Time,Weekday,1,81,0.629,Medium,Evaluated
+CLU_0279,Esplanade,bus_esplanade,Hastings,bus_hastings,Hastings (8),8,2,16:30-20:00,16:00,Office Time,Weekday,1,56,0.618,Medium,Evaluated
+CLU_0280,Rajabagan,bus_rajabagan,Princep Ghat,bus_princep_ghat,Princep Ghat (8),8,2,11:00-16:30,15:45,Normal Time,Weekday,0,25,0.306,Low,Evaluated
+CLU_0281,Garia 5no. Bus Stand,bus_garia_5no_bus_stand,Hazra,bus_hazra,Hazra (4),4,3,06:00-08:30,07:45,Normal Time,Weekday,0,12,0.252,Low,Evaluated
+CLU_0282,Esplanade,bus_esplanade,Pailan,bus_pailan,Pailan (2),2,2,20:00-22:30,21:00,Normal Time,Weekday,0,37,0.213,Low,Evaluated
+CLU_0283,Rabindra Sadan,bus_rabindra_sadan,Sakher Bazar,bus_sakher_bazar,Sakher Bazar (1),1,1,22:30-00:00,22:30,Normal Time,Weekday,0,44,0.157,Low,Evaluated
+CLU_0284,Lake Mall,bus_lake_mall,Park Street,bus_park_street,Park Street (3),3,2,11:00-16:30,14:15,Normal Time,Weekday,0,44,0.246,Low,Evaluated
+CLU_0285,Ultadanga,bus_ultadanga,Hatibagan,bus_hatibagan,Hatibagan (3),3,1,11:00-16:30,14:15,Normal Time,Weekday,0,41,0.19,Low,Evaluated
+CLU_0286,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,BBD Bag (7); Burrabazar (1),8,3,16:30-20:00,19:30,Office Time,Weekday,1,57,0.67,High,Evaluated
+CLU_0287,Esplanade,bus_esplanade,Wellington,bus_wellington,Wellington (6),6,1,08:30-11:00,09:15,Office Time,Weekday,1,56,0.529,Medium,Evaluated
+CLU_0288,Park Street,bus_park_street,Raj Bhawan,bus_raj_bhawan,Dalhousie (4); Raj Bhawan (16),20,4,08:30-11:00,10:15,Office Time,Weekday,1,45,0.89,High,Evaluated
+CLU_0289,Esplanade,bus_esplanade,Gariahat,bus_gariahat,Gariahat (8),8,1,16:30-20:00,19:45,Office Time,Weekday,1,65,0.586,Medium,Evaluated
+CLU_0290,Tobin Road,bus_tobin_road,Sakher Bazar,bus_sakher_bazar,Sakher Bazar (5),5,2,16:30-20:00,19:30,Office Time,Weekday,1,68,0.583,Medium,Evaluated
+CLU_0291,Wellington,bus_wellington,Deshapriya Park,bus_deshapriya_park,Deshapriya Park (3),3,2,08:30-11:00,09:45,Office Time,Weekday,1,82,0.572,Medium,Evaluated
+CLU_0292,Exide,bus_exide,Rashbehari Xing,bus_rashbehari_xing,Rashbehari Xing (8),8,3,16:30-20:00,17:45,Office Time,Weekday,1,75,0.706,High,Evaluated
+CLU_0293,Shyambazar,bus_shyambazar,Barabazar,bus_barabazar,Howrah Station (6),6,1,16:30-20:00,19:30,Office Time,Weekday,1,89,0.595,Medium,Evaluated
+CLU_0294,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (2),2,2,06:00-08:30,07:15,Normal Time,Weekday,0,48,0.235,Low,Evaluated
+CLU_0295,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Hestings,bus_hestings,Hestings (1),1,1,11:00-16:30,12:15,Normal Time,Weekday,0,31,0.15,Low,Evaluated
+CLU_0296,Esplanade,bus_esplanade,Brace Bridge,bus_brace_bridge,Jhinjhira Bazar (2); Brace Bridge (2),4,3,11:00-16:30,14:00,Normal Time,Weekend,0,43,0.314,Low,Evaluated
+CLU_0297,Bangur,bus_bangur,Teghoria,bus_teghoria,Teghoria (2),2,1,16:30-20:00,16:15,Normal Time,Weekend,0,25,0.15,Low,Evaluated
+CLU_0298,Ruby Hospital,bus_ruby_hospital,Hazra More,bus_hazra_more,Hazra More (3); Alipore Court (1),4,4,11:00-16:30,13:30,Normal Time,Weekend,0,50,0.378,Low,Evaluated
+CLU_0299,Maniktala,bus_maniktala,Taratala,bus_taratala,Taratala (7),7,2,16:30-20:00,19:00,Office Time,Weekday,1,92,0.67,High,Evaluated
+CLU_0300,Esplanade,bus_esplanade,BBD Bag,bus_bbd_bag,BBD Bag (4),4,3,06:00-08:30,06:30,Normal Time,Weekday,0,43,0.314,Low,Evaluated
+CLU_0301,Dunlop More,bus_dunlop_more,Sinthee More,bus_sinthee_more,Sinthee More (11),11,3,16:30-20:00,17:15,Office Time,Weekday,1,44,0.702,High,Evaluated
+CLU_0302,Babughat,bus_babughat,Metiabruz,bus_metiabruz,Metiabruz (2),2,2,11:00-16:30,13:15,Normal Time,Weekday,0,10,0.159,Low,Evaluated
+CLU_0303,Esplanade,bus_esplanade,Barabazar,bus_barabazar,Barabazar (6),6,4,11:00-16:30,12:15,Normal Time,Weekday,0,31,0.379,Low,Evaluated
+CLU_0304,Acropolis Mall,bus_acropolis_mall,Deshoprio Park,bus_deshoprio_park,Lake Mall (1); Deshoprio Park (1),2,2,08:30-11:00,08:45,Office Time,Weekday,1,75,0.539,Medium,Evaluated
+CLU_0305,Dalhousie,bus_dalhousie,Esplanade,bus_esplanade,Park Street (1); Esplanade (2),3,2,22:30-00:00,22:45,Normal Time,Weekday,0,49,0.256,Low,Evaluated
+CLU_0306,Dumdum Park,bus_dumdum_park,Hatiara,bus_hatiara,Hatiara (7),7,3,16:30-20:00,17:00,Office Time,Weekday,1,32,0.6,Medium,Evaluated
+CLU_0307,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (3),3,2,20:00-22:30,20:30,Normal Time,Weekday,0,52,0.262,Low,Evaluated
+CLU_0308,Esplanade,bus_esplanade,Chinar Park,bus_chinar_park,Chinar Park (8),8,3,16:30-20:00,19:15,Office Time,Weekday,1,54,0.664,High,Evaluated
+CLU_0309,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (6),6,2,11:00-16:30,14:15,Normal Time,Weekend,0,49,0.315,Low,Evaluated
+CLU_0310,Ruby Crossing,bus_ruby_crossing,Acropolis Mall,bus_acropolis_mall,Kasba (2); Acropolis Mall (1),3,2,08:30-11:00,09:30,Office Time,Weekday,1,61,0.53,Medium,Evaluated
+CLU_0311,Esplanade,bus_esplanade,Deshapriya Park,bus_deshapriya_park,Deshapriya Park (8),8,2,11:00-16:30,11:30,Normal Time,Weekday,0,11,0.278,Low,Evaluated
+CLU_0312,Jadavpur 8B,bus_jadavpur_8b,Baghajatin,bus_baghajatin,Baghajatin (5),5,4,20:00-22:30,20:30,Normal Time,Weekday,0,10,0.317,Low,Evaluated
+CLU_0313,Esplanade,bus_esplanade,Thakurpukur,bus_thakurpukur,Thakurpukur (4),4,2,16:30-20:00,17:15,Office Time,Weekday,1,84,0.596,Medium,Evaluated
+CLU_0314,Park Street,bus_park_street,Maidan,bus_maidan,Maidan (12); Exide (1),13,3,16:30-20:00,17:00,Office Time,Weekday,1,75,0.803,High,Evaluated
+CLU_0315,Maidan Metro,bus_maidan_metro,Dalhousie,bus_dalhousie,Barabazar (4),4,2,16:30-20:00,17:30,Normal Time,Weekend,0,6,0.19,Low,Evaluated
+CLU_0316,Esplanade,bus_esplanade,PTS,bus_pts,PTS (1),1,1,22:30-00:00,22:30,Normal Time,Weekday,0,41,0.151,Low,Evaluated
+CLU_0317,Sovabazar,bus_sovabazar,Esplanade,bus_esplanade,Esplanade (6),6,3,20:00-22:30,20:30,Normal Time,Weekday,0,50,0.367,Low,Evaluated
+CLU_0318,Esplanade,bus_esplanade,Jadavpur PS,bus_jadavpur_ps,Jadavpur PS (4),4,2,11:00-16:30,13:45,Normal Time,Weekend,0,51,0.28,Low,Evaluated
+CLU_0319,Wellington,bus_wellington,Esplanade,bus_esplanade,Esplanade (2),2,2,22:30-00:00,22:15,Normal Time,Weekday,0,7,0.153,Low,Evaluated
+CLU_0320,Hazra More,bus_hazra_more,Mominpore,bus_mominpore,Mominpore (1),1,1,06:00-08:30,07:00,Normal Time,Weekday,0,5,0.15,Low,Evaluated
+CLU_0321,Swabhumi,bus_swabhumi,Kaikhali,bus_kaikhali,Kaikhali (4),4,2,08:30-11:00,09:45,Office Time,Weekday,1,37,0.502,Medium,Evaluated
+CLU_0322,Maniktala,bus_maniktala,Park Street,bus_park_street,Park Street (3),3,1,11:00-16:30,14:30,Normal Time,Weekend,0,40,0.188,Low,Evaluated
+CLU_0323,VIP Bazar,bus_vip_bazar,Science City,bus_science_city,Science City (7),7,2,06:00-08:30,06:45,Normal Time,Weekday,0,10,0.256,Low,Evaluated
+CLU_0324,Wellington,bus_wellington,Agarpara Station,bus_agarpara_station,Agarpara Station (7),7,3,11:00-16:30,13:45,Normal Time,Weekday,0,25,0.336,Low,Evaluated
+CLU_0325,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,Bhowanipore (1); Hazra More (4),5,2,16:30-20:00,19:00,Office Time,Weekday,1,30,0.507,Medium,Evaluated
+CLU_0326,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (7),7,2,20:00-22:30,20:30,Normal Time,Weekday,0,34,0.304,Low,Evaluated
+CLU_0327,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (10),10,3,08:30-11:00,09:15,Office Time,Weekday,1,53,0.7,High,Evaluated
+CLU_0328,Rashbehari,bus_rashbehari,Dhakuria,bus_dhakuria,Dhakuria (10),10,4,16:30-20:00,19:30,Normal Time,Weekend,0,39,0.472,Medium,Evaluated
+CLU_0329,Thakurpukur 3A (Joka),bus_thakurpukur_3a_joka,Sakher Bazar,bus_sakher_bazar,Sakher Bazar (4),4,2,16:30-20:00,16:30,Normal Time,Weekend,0,17,0.212,Low,Evaluated
+CLU_0330,MG Road Metro,bus_mg_road_metro,Bhawanipur,bus_bhawanipur,Bhawanipur (9),9,2,16:30-20:00,17:15,Office Time,Weekday,1,90,0.705,High,Evaluated
+CLU_0331,Gariahat,bus_gariahat,Golpark,bus_golpark,Golpark (2),2,2,16:30-20:00,16:15,Office Time,Weekday,1,86,0.561,Medium,Evaluated
+CLU_0332,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (3),3,1,20:00-22:30,21:45,Normal Time,Weekday,0,36,0.18,Low,Evaluated
+CLU_0333,Sovabazar,bus_sovabazar,Cossipore,bus_cossipore,Cossipore (6),6,2,11:00-16:30,11:45,Normal Time,Weekday,0,17,0.251,Low,Evaluated
+CLU_0334,Rajabagan,bus_rajabagan,Barabazar,bus_barabazar,Barabazar (1),1,1,11:00-16:30,13:30,Normal Time,Weekday,0,26,0.15,Low,Evaluated
+CLU_0335,Behala Chowrasta,bus_behala_chowrasta,Kasba PS,bus_kasba_ps,Kasba PS (3),3,1,11:00-16:30,11:00,Normal Time,Weekday,0,8,0.15,Low,Evaluated
+CLU_0336,Esplanade,bus_esplanade,Maidan,bus_maidan,Rabindra Sadan (2); Maidan (1),3,2,11:00-16:30,14:45,Normal Time,Weekday,0,26,0.21,Low,Evaluated
+CLU_0337,Esplanade,bus_esplanade,Park Street,bus_park_street,Park Street (2),2,2,16:30-20:00,17:15,Office Time,Weekday,1,92,0.573,Medium,Evaluated
+CLU_0338,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (1),1,1,16:30-20:00,18:30,Normal Time,Weekend,0,37,0.15,Low,Evaluated
+CLU_0339,Esplanade,bus_esplanade,Hestings,bus_hestings,Hestings (5),5,3,11:00-16:30,14:30,Normal Time,Weekday,0,35,0.317,Low,Evaluated
+CLU_0340,Esplanade,bus_esplanade,Park Street,bus_park_street,Park Street (1),1,1,06:00-08:30,06:15,Normal Time,Weekday,0,17,0.15,Low,Evaluated
+CLU_0341,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,Kidderpore (3),3,1,11:00-16:30,11:15,Normal Time,Weekday,0,26,0.16,Low,Evaluated
+CLU_0342,Maidan Metro,bus_maidan_metro,Haridevpur,bus_haridevpur,Keorapukur (1),1,1,06:00-08:30,06:15,Normal Time,Weekday,0,45,0.159,Low,Evaluated
+CLU_0343,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (6),6,1,08:30-11:00,09:15,Office Time,Weekday,1,28,0.473,Medium,Evaluated
+CLU_0344,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (3),3,2,16:30-20:00,19:45,Office Time,Weekday,1,69,0.546,Medium,Evaluated
+CLU_0345,Esplanade,bus_esplanade,Bhowanipore,bus_bhowanipore,Bhowanipore (6),6,3,08:30-11:00,10:15,Office Time,Weekday,1,65,0.647,Medium,Evaluated
+CLU_0346,Vidhya Sagar Satu,bus_vidhya_sagar_satu,Kidderpore,bus_kidderpore,Kidderpore (3),3,2,16:30-20:00,16:30,Office Time,Weekday,1,43,0.494,Medium,Evaluated
+CLU_0347,Esplanade,bus_esplanade,Belgharia Station,bus_belgharia_station,Belgharia Station (11),11,3,08:30-11:00,08:30,Office Time,Weekday,1,37,0.688,High,Evaluated
+CLU_0348,Esplanade,bus_esplanade,Sovabazar,bus_sovabazar,Sovabazar (4),4,3,16:30-20:00,19:30,Office Time,Weekday,1,63,0.604,Medium,Evaluated
+CLU_0349,Kidderpore,bus_kidderpore,Pailan,bus_pailan,Pailan (11),11,3,06:00-08:30,06:15,Normal Time,Weekday,0,11,0.386,Low,Evaluated
+CLU_0350,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,Kidderpore (2); Ekbalpur (3),5,2,20:00-22:30,20:15,Normal Time,Weekday,0,13,0.223,Low,Evaluated
+CLU_0351,Shyambazar,bus_shyambazar,Chiria More,bus_chiria_more,Chiria More (4),4,3,08:30-11:00,10:45,Office Time,Weekday,1,95,0.668,High,Evaluated
+CLU_0352,Bhowanipore,bus_bhowanipore,Babughat,bus_babughat,Babughat (10),10,2,16:30-20:00,19:30,Office Time,Weekday,1,73,0.69,High,Evaluated
+CLU_0353,Belgachia Metro,bus_belgachia_metro,Sishu Mangal,bus_sishu_mangal,Sishu Mangal (5),5,3,06:00-08:30,06:30,Normal Time,Weekday,0,21,0.289,Low,Evaluated
+CLU_0354,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (2),2,2,11:00-16:30,14:15,Normal Time,Weekday,0,9,0.157,Low,Evaluated
+CLU_0355,Manton,bus_manton,GPO,bus_gpo,Shipping Corporation (1),1,1,08:30-11:00,08:00,Office Time,Weekday,1,19,0.357,Low,Evaluated
+CLU_0356,Esplanade,bus_esplanade,P.T.S. More,bus_p_t_s_more,P.T.S. More (2),2,2,11:00-16:30,11:00,Normal Time,Weekend,0,31,0.201,Low,Evaluated
+CLU_0357,Esplanade,bus_esplanade,Chandmari,bus_chandmari,Chandmari (1),1,1,20:00-22:30,20:15,Normal Time,Weekday,0,25,0.15,Low,Evaluated
+CLU_0358,Esplanade,bus_esplanade,Barabazar,bus_barabazar,Barabazar (1); Howrah Station (6),7,2,08:30-11:00,08:00,Office Time,Weekday,1,26,0.538,Medium,Evaluated
+CLU_0359,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,Maidan Metro (7); Rabindra Sadan (1),8,4,16:30-20:00,17:30,Office Time,Weekday,1,33,0.672,High,Evaluated
+CLU_0360,Esplanade,bus_esplanade,Maidan Metro,bus_maidan_metro,Rabindra Sadan (2),2,2,11:00-16:30,12:45,Normal Time,Weekday,0,46,0.231,Low,Evaluated
+CLU_0361,Ultadanga,bus_ultadanga,Vivekananda Road,bus_vivekananda_road,Vivekananda Road (3); College Street (2),5,4,06:00-08:30,06:15,Normal Time,Weekday,0,16,0.329,Low,Evaluated
+CLU_0362,Park Street,bus_park_street,Maidan Metro,bus_maidan_metro,Maidan Metro (6),6,4,11:00-16:30,13:45,Normal Time,Weekday,0,23,0.363,Low,Evaluated
+CLU_0363,M.G. Road,bus_m_g_road,Esplanade,bus_esplanade,Esplanade (2),2,1,08:30-11:00,08:30,Office Time,Weekday,1,67,0.473,Medium,Evaluated
+CLU_0364,Dalhousie,bus_dalhousie,College Street,bus_college_street,College Street (3),3,1,22:30-00:00,22:15,Normal Time,Weekend,0,45,0.198,Low,Evaluated
+CLU_0365,Karunamoyee,bus_karunamoyee,Alipore Zoo,bus_alipore_zoo,Alipore Zoo (3),3,2,20:00-22:30,20:15,Normal Time,Weekday,0,54,0.266,Low,Evaluated
+CLU_0366,Kalighat,bus_kalighat,Burrabazar,bus_burrabazar,Howrah Station (1); Burrabazar (2),3,2,20:00-22:30,20:45,Normal Time,Weekday,0,14,0.186,Low,Evaluated
+CLU_0367,Pailan,bus_pailan,Esplanade,bus_esplanade,Esplanade (5),5,2,08:30-11:00,08:00,Office Time,Weekday,1,41,0.529,Medium,Evaluated
+CLU_0368,BNR,bus_bnr,Metiabruz,bus_metiabruz,Metiabruz (6),6,1,08:30-11:00,08:15,Office Time,Weekday,1,31,0.479,Medium,Evaluated
+CLU_0369,Princep Ghat,bus_princep_ghat,Barabazar,bus_barabazar,Barabazar (2),2,2,06:00-08:30,07:00,Normal Time,Weekday,0,36,0.211,Low,Evaluated
+CLU_0370,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (5),5,4,16:30-20:00,19:45,Normal Time,Weekend,0,47,0.391,Low,Evaluated
+CLU_0371,Howrah Station,bus_howrah_station,Brace Bridge,bus_brace_bridge,Taratala (2); Brace Bridge (7),9,4,20:00-22:30,21:45,Normal Time,Weekday,0,12,0.399,Low,Evaluated
+CLU_0372,Shyambazar,bus_shyambazar,Howrah Station,bus_howrah_station,Howrah Station (1),1,1,16:30-20:00,19:00,Office Time,Weekday,1,46,0.411,Medium,Evaluated
+CLU_0373,Rabindra Sarovar,bus_rabindra_sarovar,Dalhousie,bus_dalhousie,Dalhousie (4),4,1,16:30-20:00,18:15,Office Time,Weekday,1,66,0.51,Medium,Evaluated
+CLU_0374,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Dalhousie (10),10,2,11:00-16:30,12:00,Normal Time,Weekday,0,38,0.37,Low,Evaluated
+CLU_0375,Chetla,bus_chetla,Ekbalpur,bus_ekbalpur,Ekbalpur (8),8,2,16:30-20:00,17:45,Office Time,Weekday,1,57,0.62,Medium,Evaluated
+CLU_0376,Golpark,bus_golpark,Jadavpur 8B,bus_jadavpur_8b,Baghajatin (6),6,1,16:30-20:00,18:45,Office Time,Weekday,1,46,0.509,Medium,Evaluated
+CLU_0377,Hestings,bus_hestings,Rabindra Sadan,bus_rabindra_sadan,Rabindra Sadan (3); Park Street (1),4,3,16:30-20:00,16:45,Normal Time,Weekend,0,34,0.296,Low,Evaluated
+CLU_0378,Metiabruz,bus_metiabruz,Esplanade,bus_esplanade,Esplanade (4),4,1,16:30-20:00,16:30,Office Time,Weekday,1,66,0.51,Medium,Evaluated
+CLU_0379,Esplanade,bus_esplanade,Barabazar,bus_barabazar,Barabazar (5),5,1,08:30-11:00,10:30,Normal Time,Weekend,0,7,0.161,Low,Evaluated
+CLU_0380,Bengal Chemical,bus_bengal_chemical,Laketown,bus_laketown,Laketown (2); Dumdum Park (1),3,2,16:30-20:00,16:45,Normal Time,Weekend,0,22,0.202,Low,Evaluated
+CLU_0381,Hazra,bus_hazra,Park Street,bus_park_street,Park Street (6),6,1,08:30-11:00,09:00,Office Time,Weekday,1,20,0.457,Medium,Evaluated
+CLU_0382,Baguiati,bus_baguiati,Esplanade,bus_esplanade,Esplanade (8),8,3,16:30-20:00,16:15,Office Time,Weekday,1,82,0.72,High,Evaluated
+CLU_0383,Esplanade,bus_esplanade,Wellington,bus_wellington,Moulali More (2); Wellington (5),7,4,06:00-08:30,07:45,Normal Time,Weekday,0,30,0.396,Low,Evaluated
+CLU_0384,Esplanade,bus_esplanade,Rabindra Sadan,bus_rabindra_sadan,Rabindra Sadan (5); Minto Park (1),6,3,06:00-08:30,06:30,Normal Time,Weekday,0,45,0.357,Low,Evaluated
+CLU_0385,Mayo Road crossing,bus_mayo_road_crossing,Elgin Crossing,bus_elgin_crossing,Elgin Crossing (1),1,1,08:30-11:00,09:15,Office Time,Weekday,1,57,0.433,Medium,Evaluated
+CLU_0386,Rajabazar,bus_rajabazar,Maniktala,bus_maniktala,Khanna Cinema (6),6,1,08:30-11:00,09:45,Office Time,Weekday,1,69,0.555,Medium,Evaluated
+CLU_0387,Barabazar,bus_barabazar,Howrah Station,bus_howrah_station,Howrah Station (6),6,1,16:30-20:00,18:00,Office Time,Weekday,1,95,0.607,Medium,Evaluated
+CLU_0388,College Street,bus_college_street,Esplanade,bus_esplanade,Esplanade (7),7,2,08:30-11:00,10:15,Office Time,Weekday,1,48,0.582,Medium,Evaluated
+CLU_0389,Patuli,bus_patuli,Bhawanipur,bus_bhawanipur,Bhawanipur (4),4,3,11:00-16:30,14:15,Normal Time,Weekday,0,20,0.268,Low,Evaluated
+CLU_0390,Bosepukur,bus_bosepukur,Mominpore,bus_mominpore,Mominpore (3),3,2,20:00-22:30,20:15,Normal Time,Weekday,0,48,0.254,Low,Evaluated
+CLU_0391,Rabindra Sarovar,bus_rabindra_sarovar,Babughat,bus_babughat,Babughat (1),1,1,08:30-11:00,10:45,Office Time,Weekday,1,77,0.473,Medium,Evaluated
+CLU_0392,Thakdari,bus_thakdari,Medical College,bus_medical_college,Medical College (7),7,2,08:30-11:00,10:15,Office Time,Weekday,1,18,0.522,Medium,Evaluated
+CLU_0393,Golpark,bus_golpark,Esplanade,bus_esplanade,Esplanade (5),5,1,11:00-16:30,13:00,Normal Time,Weekday,0,27,0.201,Low,Evaluated
+CLU_0394,Barabazar,bus_barabazar,Esplanade,bus_esplanade,Park Street (1); Esplanade (2),3,2,08:30-11:00,09:00,Office Time,Weekday,1,69,0.546,Medium,Evaluated
+CLU_0395,Hazra More,bus_hazra_more,Jadavpur 8B,bus_jadavpur_8b,Jadavpur 8B (4),4,3,20:00-22:30,20:15,Normal Time,Weekday,0,51,0.33,Low,Evaluated
+CLU_0396,Howrah Station,bus_howrah_station,Nimtala Ghat St,bus_nimtala_ghat_st,Nimtala Ghat St (3); Grey St (4),7,3,11:00-16:30,12:45,Normal Time,Weekend,0,44,0.374,Low,Evaluated
+CLU_0397,Mominpore,bus_mominpore,Kidderpore,bus_kidderpore,Kidderpore (3),3,2,16:30-20:00,18:45,Office Time,Weekday,1,71,0.55,Medium,Evaluated
+CLU_0398,Bansdroni,bus_bansdroni,Babughat,bus_babughat,Babughat (6),6,1,16:30-20:00,19:30,Office Time,Weekday,1,80,0.577,Medium,Evaluated
+CLU_0399,Bagbazar,bus_bagbazar,Esplanade,bus_esplanade,Esplanade (2),2,2,20:00-22:30,21:30,Normal Time,Weekday,0,7,0.153,Low,Evaluated
+CLU_0400,Esplanade,bus_esplanade,Behala 14no,bus_behala_14no,Behala Chowrasta (1); Behala 14no (2),3,2,08:30-11:00,08:15,Office Time,Weekday,1,26,0.46,Medium,Evaluated
+CLU_0401,Howrah Station,bus_howrah_station,Shyambazar,bus_shyambazar,Shyambazar (5); Chria (1),6,4,08:30-11:00,09:00,Office Time,Weekday,1,19,0.605,Medium,Evaluated
+CLU_0402,Grey St,bus_grey_st,Howrah Bridge East,bus_howrah_bridge_east,Howrah Station (7); Howrah Bridge East (1),8,3,08:30-11:00,10:00,Office Time,Weekday,1,62,0.68,High,Evaluated
+CLU_0403,Park Street,bus_park_street,Rajabazar,bus_rajabazar,Rajabazar (9),9,2,16:30-20:00,16:00,Office Time,Weekday,1,66,0.657,High,Evaluated
+CLU_0404,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (3),3,2,08:30-11:00,09:15,Office Time,Weekday,1,76,0.56,Medium,Evaluated
+CLU_0405,Babubazar,bus_babubazar,Esplanade,bus_esplanade,Esplanade (2),2,1,06:00-08:30,06:45,Normal Time,Weekday,0,32,0.153,Low,Evaluated
+CLU_0406,Esplanade,bus_esplanade,Dalhousie,bus_dalhousie,Babughat (6); Dalhousie (6),12,2,16:30-20:00,19:45,Office Time,Weekday,1,61,0.705,High,Evaluated
+CLU_0407,Park Street,bus_park_street,Sakher Bazar,bus_sakher_bazar,Sakher Bazar (1); Kadamtala (3),4,2,11:00-16:30,15:30,Normal Time,Weekday,0,6,0.19,Low,Evaluated
+CLU_0408,Ekbalpur,bus_ekbalpur,Shibrampur,bus_shibrampur,Greenfield City (3); Shibrampur (1),4,3,11:00-16:30,11:45,Normal Time,Weekday,0,14,0.256,Low,Evaluated
+CLU_0409,Ramgarh,bus_ramgarh,Quest Mall,bus_quest_mall,Quest Mall (8),8,3,20:00-22:30,20:00,Normal Time,Weekday,0,54,0.414,Medium,Evaluated
+CLU_0410,Esplanade,bus_esplanade,Patipukur,bus_patipukur,Patipukur (2),2,1,16:30-20:00,17:45,Office Time,Weekday,1,47,0.433,Medium,Evaluated
+CLU_0411,Esplanade,bus_esplanade,Airport 1no,bus_airport_1no,Airport 3no (8); Airport 1no (2),10,3,16:30-20:00,17:30,Office Time,Weekday,1,33,0.66,High,Evaluated
+CLU_0412,Taratala,bus_taratala,Mominpore,bus_mominpore,Mominpore (2),2,2,08:30-11:00,09:15,Office Time,Weekday,1,78,0.545,Medium,Evaluated
+CLU_0413,Esplanade,bus_esplanade,Sealdah,bus_sealdah,Rajabazar (1); Sealdah (3),4,3,11:00-16:30,11:30,Normal Time,Weekday,0,22,0.272,Low,Evaluated
+CLU_0414,Kalikapur,bus_kalikapur,Howrah Station,bus_howrah_station,Howrah Station (6),6,1,16:30-20:00,17:00,Office Time,Weekday,1,69,0.555,Medium,Evaluated
+CLU_0415,M.G. Road,bus_m_g_road,Girish Park,bus_girish_park,Sovabazar (1); Girish Park (1),2,2,06:00-08:30,07:00,Normal Time,Weekday,0,20,0.179,Low,Evaluated
+CLU_0416,Esplanade,bus_esplanade,Dostipur,bus_dostipur,Dostipur (20); Sarisha More (6),26,4,08:30-11:00,08:30,Office Time,Weekday,1,55,0.91,High,Evaluated
+CLU_0417,Esplanade,bus_esplanade,Metiabruz,bus_metiabruz,Metiabruz (12),12,3,08:30-11:00,08:15,Office Time,Weekday,1,67,0.767,High,Evaluated
+CLU_0418,Esplanade,bus_esplanade,Kidderpore,bus_kidderpore,Kidderpore (1),1,1,22:30-00:00,22:15,Normal Time,Weekday,0,25,0.15,Low,Evaluated
+CLU_0419,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (13),13,3,06:00-08:30,07:30,Normal Time,Weekday,0,33,0.469,Medium,Evaluated
+CLU_0420,Cossipore,bus_cossipore,Esplanade,bus_esplanade,Esplanade (5),5,2,11:00-16:30,11:00,Normal Time,Weekday,0,9,0.215,Low,Evaluated
+CLU_0421,Esplanade,bus_esplanade,Kalighat,bus_kalighat,Rashbehari (2); Kalighat (1),3,3,11:00-16:30,11:00,Normal Time,Weekday,0,45,0.298,Low,Evaluated
+CLU_0422,Brace Bridge,bus_brace_bridge,Mominpore,bus_mominpore,Mominpore (2),2,2,20:00-22:30,21:45,Normal Time,Weekday,0,9,0.157,Low,Evaluated
+CLU_0423,Rabindra Sadan,bus_rabindra_sadan,Ramlal Bazar,bus_ramlal_bazar,Ramlal Bazar (4),4,2,16:30-20:00,16:00,Office Time,Weekday,1,63,0.554,Medium,Evaluated
+CLU_0424,Airport 1no,bus_airport_1no,Kalindi More,bus_kalindi_more,Kalindi More (2),2,1,11:00-16:30,13:00,Normal Time,Weekday,0,21,0.15,Low,Evaluated
+CLU_0425,Behala 14no,bus_behala_14no,Kasba PS,bus_kasba_ps,Kasba PS (2),2,1,11:00-16:30,12:45,Normal Time,Weekday,0,48,0.185,Low,Evaluated
+CLU_0426,Esplanade,bus_esplanade,Sinthi,bus_sinthi,Sinthi (2); Tobin Road (1),3,3,20:00-22:30,21:45,Normal Time,Weekday,0,49,0.306,Low,Evaluated
+CLU_0427,Patuli,bus_patuli,Highland Park,bus_highland_park,Highland Park (2); Ajaynagar (2),4,2,16:30-20:00,19:00,Office Time,Weekday,1,33,0.494,Medium,Evaluated
+CLU_0428,Esplanade,bus_esplanade,Babughat,bus_babughat,Babughat (5),5,2,11:00-16:30,13:30,Normal Time,Weekday,0,6,0.209,Low,Evaluated
+CLU_0429,Bhowanipore,bus_bhowanipore,Esplanade,bus_esplanade,Esplanade (18),18,4,08:30-11:00,09:15,Office Time,Weekday,1,30,0.86,High,Evaluated
+CLU_0430,Majherhat,bus_majherhat,Kidderpore,bus_kidderpore,Kidderpore (2),2,1,11:00-16:30,14:00,Normal Time,Weekend,0,41,0.171,Low,Evaluated
+CLU_0431,Central Metro,bus_central_metro,Shyambazar,bus_shyambazar,Shyambazar (4),4,2,20:00-22:30,20:45,Normal Time,Weekday,0,43,0.264,Low,Evaluated
+CLU_0432,Mukundapur,bus_mukundapur,Kaikhali,bus_kaikhali,Airport Gate 1 (1); Kaikhali (1),2,2,11:00-16:30,12:45,Normal Time,Weekday,0,5,0.15,Low,Evaluated
+CLU_0433,Jhinjhira Bazar,bus_jhinjhira_bazar,Mominpore,bus_mominpore,Ekbalpur (2); Mominpore (2),4,2,11:00-16:30,15:00,Normal Time,Weekend,0,12,0.202,Low,Evaluated
+CLU_0434,Esplanade,bus_esplanade,Jhinjhira Bazar,bus_jhinjhira_bazar,Jhinjhira Bazar (3),3,2,11:00-16:30,11:30,Normal Time,Weekend,0,42,0.242,Low,Evaluated
+CLU_0435,P.T.S. More,bus_p_t_s_more,Hastings,bus_hastings,Hastings (5),5,3,16:30-20:00,16:45,Office Time,Weekday,1,72,0.641,Medium,Evaluated
+CLU_0436,Garden Reach,bus_garden_reach,Hastings,bus_hastings,Hastings (4),4,1,16:30-20:00,18:00,Office Time,Weekday,1,47,0.472,Medium,Evaluated
+CLU_0437,Burrabazar,bus_burrabazar,Maidan,bus_maidan,Maidan (8); Exide (1),9,4,16:30-20:00,16:45,Office Time,Weekday,1,54,0.733,High,Evaluated
+CLU_0438,Shakuntala Park,bus_shakuntala_park,Barabazar,bus_barabazar,Barabazar (3),3,2,06:00-08:30,07:30,Normal Time,Weekday,0,28,0.214,Low,Evaluated
+CLU_0439,Mayo Road,bus_mayo_road,Howrah Station,bus_howrah_station,Howrah Station (13),13,3,08:30-11:00,09:15,Office Time,Weekday,1,56,0.765,High,Evaluated
+CLU_0440,Minto Park,bus_minto_park,Science City,bus_science_city,Science City (3),3,2,20:00-22:30,20:15,Normal Time,Weekday,0,22,0.202,Low,Evaluated
+CLU_0441,Esplanade,bus_esplanade,Shyambazar,bus_shyambazar,Shyambazar (5),5,3,11:00-16:30,12:15,Normal Time,Weekday,0,53,0.353,Low,Evaluated
+CLU_0442,Majherhat,bus_majherhat,Mominpore,bus_mominpore,Mominpore (6),6,4,11:00-16:30,15:15,Normal Time,Weekday,0,27,0.371,Low,Evaluated
+CLU_0443,Esplanade,bus_esplanade,Kalighat,bus_kalighat,Kalighat (2),2,1,08:30-11:00,10:45,Office Time,Weekday,1,94,0.527,Medium,Evaluated
+CLU_0444,Esplanade,bus_esplanade,Howrah Station,bus_howrah_station,Howrah Station (6),6,1,08:30-11:00,08:00,Office Time,Weekday,1,86,0.589,Medium,Evaluated
+CLU_0445,Rashbihari Crossing,bus_rashbihari_crossing,Highland Park,bus_highland_park,Highland Park (6),6,3,08:30-11:00,10:30,Office Time,Weekday,1,48,0.613,Medium,Evaluated
+CLU_0446,Hastings,bus_hastings,Esplanade,bus_esplanade,Esplanade (1),1,1,08:30-11:00,09:45,Normal Time,Weekend,0,15,0.15,Low,Evaluated
+CLU_0447,Esplanade,bus_esplanade,PTS,bus_pts,PTS (1),1,1,11:00-16:30,11:30,Normal Time,Weekday,0,52,0.173,Low,Evaluated
+CLU_0448,Vivekananda Road,bus_vivekananda_road,Rabindra Sarovar,bus_rabindra_sarovar,Rabindra Sarovar (3),3,1,11:00-16:30,13:30,Normal Time,Weekday,0,22,0.152,Low,Evaluated
+CLU_0449,Ballygunge Station,bus_ballygunge_station,Alipore Court,bus_alipore_court,Alipore Court (6),6,2,08:30-11:00,08:45,Office Time,Weekday,1,75,0.617,Medium,Evaluated
+CLU_0450,Hazra More,bus_hazra_more,Alipore Court,bus_alipore_court,Mominpore (2); Alipore Court (6),8,4,11:00-16:30,13:15,Normal Time,Weekday,0,23,0.402,Medium,Evaluated

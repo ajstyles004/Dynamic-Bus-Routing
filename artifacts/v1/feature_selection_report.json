@@ -1,0 +1,305 @@
+{
+  "demand_scoring": {
+    "candidate_count": 19,
+    "selected_count": 13,
+    "selected_features": [
+      "office_time_flag",
+      "total_passengers",
+      "requested_time_period",
+      "request_count",
+      "req_max_pax",
+      "historical_demand_freq",
+      "pax_per_request_ratio",
+      "req_mean_hour",
+      "cluster_time_window",
+      "hist_corridor_freq",
+      "hist_avg_detour_cost",
+      "hist_prior_acceptance_rate",
+      "day_type"
+    ],
+    "dropped_features": {
+      "survey_willingness_rate": "High collinearity with office_time_flag (|r|=1.000)",
+      "survey_crowding_rate": "High collinearity with office_time_flag (|r|=1.000)",
+      "req_mean_pax": "High collinearity with pax_per_request_ratio (|r|=1.000)",
+      "req_alias_ratio": "Low combined MI+Tree score (0.0163 < 0.02)",
+      "esplanade_hub_flag": "Low combined MI+Tree score (0.0006 < 0.02)",
+      "unique_dest_count": "Low combined MI+Tree score (0.0151 < 0.02)"
+    },
+    "feature_scores": {
+      "office_time_flag": {
+        "mutual_info": 0.5596,
+        "tree_importance": 0.209,
+        "combined_score": 0.8606
+      },
+      "total_passengers": {
+        "mutual_info": 0.7759,
+        "tree_importance": 0.1119,
+        "combined_score": 0.7678
+      },
+      "requested_time_period": {
+        "mutual_info": 0.5684,
+        "tree_importance": 0.156,
+        "combined_score": 0.7397
+      },
+      "request_count": {
+        "mutual_info": 0.5495,
+        "tree_importance": 0.0993,
+        "combined_score": 0.5917
+      },
+      "req_max_pax": {
+        "mutual_info": 0.577,
+        "tree_importance": 0.0105,
+        "combined_score": 0.397
+      },
+      "historical_demand_freq": {
+        "mutual_info": 0.4575,
+        "tree_importance": 0.0336,
+        "combined_score": 0.3752
+      },
+      "pax_per_request_ratio": {
+        "mutual_info": 0.513,
+        "tree_importance": 0.0066,
+        "combined_score": 0.3463
+      },
+      "req_mean_hour": {
+        "mutual_info": 0.4791,
+        "tree_importance": 0.0008,
+        "combined_score": 0.3106
+      },
+      "cluster_time_window": {
+        "mutual_info": 0.4578,
+        "tree_importance": 0.0002,
+        "combined_score": 0.2954
+      },
+      "hist_corridor_freq": {
+        "mutual_info": 0.324,
+        "tree_importance": 0.0054,
+        "combined_score": 0.2217
+      },
+      "hist_avg_detour_cost": {
+        "mutual_info": 0.2438,
+        "tree_importance": 0.0022,
+        "combined_score": 0.1623
+      },
+      "hist_prior_acceptance_rate": {
+        "mutual_info": 0.146,
+        "tree_importance": 0.0016,
+        "combined_score": 0.0979
+      },
+      "day_type": {
+        "mutual_info": 0.0619,
+        "tree_importance": 0.0001,
+        "combined_score": 0.04
+      }
+    }
+  },
+  "feasibility_prediction": {
+    "candidate_count": 28,
+    "selected_count": 8,
+    "selected_features": [
+      "seat_margin",
+      "buses_needed_estimate",
+      "demand_score",
+      "hist_prior_acceptance_rate",
+      "total_passengers",
+      "route_max_seg_km",
+      "estimated_route_time_min",
+      "request_count"
+    ],
+    "dropped_features": {
+      "route_compatible": "Zero/near-zero variance (< 1e-4)",
+      "stop_order_valid": "Zero/near-zero variance (< 1e-4)",
+      "available_seats_estimate": "High collinearity with expected_occupancy_percent (|r|=0.996)",
+      "office_time_flag": "High collinearity with expected_occupancy_percent (|r|=0.997)",
+      "expected_occupancy_percent": "High collinearity with survey_willingness_rate (|r|=0.997)",
+      "estimated_detour_time_min": "High collinearity with estimated_detour_distance_km (|r|=0.990)",
+      "slot_avail_cap_factor": "High collinearity with survey_willingness_rate (|r|=0.997)",
+      "survey_willingness_rate": "High collinearity with seat_margin (|r|=0.987)",
+      "total_capacity": "High collinearity with seating_capacity (|r|=0.972)",
+      "occupancy_headroom_ratio": "High collinearity with seat_margin (|r|=0.990)",
+      "estimated_wait_time_min": "Low combined MI+Tree score (0.0025 < 0.02)",
+      "estimated_detour_distance_km": "Low combined MI+Tree score (0.0042 < 0.02)",
+      "esplanade_hub_flag": "Low combined MI+Tree score (0.0012 < 0.02)",
+      "seating_capacity": "Low combined MI+Tree score (0.0018 < 0.02)",
+      "headway_min_peak": "Low combined MI+Tree score (0.0040 < 0.02)",
+      "estimated_route_length_km": "Low combined MI+Tree score (0.0056 < 0.02)",
+      "route_avg_seg_km": "Low combined MI+Tree score (0.0185 < 0.02)",
+      "route_avg_seg_min": "Low combined MI+Tree score (0.0041 < 0.02)",
+      "route_type": "Low combined MI+Tree score (0.0028 < 0.02)",
+      "corridor_zone": "Low combined MI+Tree score (0.0056 < 0.02)"
+    },
+    "feature_scores": {
+      "seat_margin": {
+        "mutual_info": 0.6217,
+        "tree_importance": 0.2582,
+        "combined_score": 1.0
+      },
+      "buses_needed_estimate": {
+        "mutual_info": 0.561,
+        "tree_importance": 0.1933,
+        "combined_score": 0.8254
+      },
+      "demand_score": {
+        "mutual_info": 0.4751,
+        "tree_importance": 0.0321,
+        "combined_score": 0.4443
+      },
+      "hist_prior_acceptance_rate": {
+        "mutual_info": 0.2112,
+        "tree_importance": 0.0217,
+        "combined_score": 0.2118
+      },
+      "total_passengers": {
+        "mutual_info": 0.167,
+        "tree_importance": 0.0282,
+        "combined_score": 0.1889
+      },
+      "route_max_seg_km": {
+        "mutual_info": 0.0421,
+        "tree_importance": 0.002,
+        "combined_score": 0.0376
+      },
+      "estimated_route_time_min": {
+        "mutual_info": 0.0246,
+        "tree_importance": 0.0018,
+        "combined_score": 0.0233
+      },
+      "request_count": {
+        "mutual_info": 0.0214,
+        "tree_importance": 0.0024,
+        "combined_score": 0.0219
+      }
+    }
+  },
+  "detour_and_impact": {
+    "candidate_count": 15,
+    "selected_count": 5,
+    "selected_features": [
+      "extra_distance_km",
+      "expected_occupancy_percent",
+      "detour_distance_ratio",
+      "added_stops_count",
+      "route_avg_seg_min"
+    ],
+    "dropped_features": {
+      "extra_time_min": "High collinearity with extra_distance_km (|r|=0.990)",
+      "available_seats_estimate": "High collinearity with expected_occupancy_percent (|r|=0.996)",
+      "detour_time_ratio": "High collinearity with detour_distance_ratio (|r|=0.985)",
+      "original_route_length_km": "Low combined MI+Tree score (0.0122 < 0.015)",
+      "original_route_time_min": "Low combined MI+Tree score (0.0137 < 0.015)",
+      "estimated_wait_time_min": "Low combined MI+Tree score (0.0073 < 0.015)",
+      "total_capacity": "Low combined MI+Tree score (0.0000 < 0.015)",
+      "headway_min_peak": "Low combined MI+Tree score (0.0000 < 0.015)",
+      "route_avg_seg_km": "Low combined MI+Tree score (0.0084 < 0.015)",
+      "route_type": "Low combined MI+Tree score (0.0000 < 0.015)"
+    },
+    "feature_scores": {
+      "extra_distance_km": {
+        "mutual_info": 1.8122,
+        "tree_importance": 0.6331,
+        "combined_score": 0.9896
+      },
+      "expected_occupancy_percent": {
+        "mutual_info": 1.2474,
+        "tree_importance": 0.0107,
+        "combined_score": 0.3455
+      },
+      "detour_distance_ratio": {
+        "mutual_info": 1.0034,
+        "tree_importance": 0.0334,
+        "combined_score": 0.2975
+      },
+      "added_stops_count": {
+        "mutual_info": 0.7661,
+        "tree_importance": 0.0078,
+        "combined_score": 0.2132
+      },
+      "route_avg_seg_min": {
+        "mutual_info": 0.0794,
+        "tree_importance": 0.0001,
+        "combined_score": 0.0215
+      }
+    }
+  },
+  "operator_acceptance_ranker": {
+    "candidate_count": 21,
+    "selected_count": 10,
+    "selected_features": [
+      "hist_prior_acceptance_rate",
+      "feasibility_score",
+      "seat_margin",
+      "buses_needed_estimate",
+      "demand_score",
+      "detour_cost_score",
+      "total_passengers",
+      "historical_demand_freq",
+      "impact_level",
+      "estimated_wait_time_min"
+    ],
+    "dropped_features": {
+      "available_seats_estimate": "High collinearity with expected_occupancy_percent (|r|=0.995)",
+      "expected_occupancy_percent": "High collinearity with seat_margin (|r|=0.989)",
+      "occupancy_headroom_ratio": "High collinearity with seat_margin (|r|=0.989)",
+      "survey_willingness_rate": "High collinearity with seat_margin (|r|=0.987)",
+      "office_time_flag": "High collinearity with seat_margin (|r|=0.987)",
+      "extra_distance_km": "High collinearity with detour_cost_score (|r|=0.981)",
+      "extra_time_min": "High collinearity with detour_cost_score (|r|=0.986)",
+      "total_capacity": "Low combined MI+Tree score (0.0192 < 0.02)",
+      "headway_min_peak": "Low combined MI+Tree score (0.0025 < 0.02)",
+      "esplanade_hub_flag": "Low combined MI+Tree score (0.0199 < 0.02)",
+      "route_type": "Low combined MI+Tree score (0.0146 < 0.02)"
+    },
+    "feature_scores": {
+      "hist_prior_acceptance_rate": {
+        "mutual_info": 0.4434,
+        "tree_importance": 0.3029,
+        "combined_score": 1.0
+      },
+      "feasibility_score": {
+        "mutual_info": 0.33,
+        "tree_importance": 0.1723,
+        "combined_score": 0.6565
+      },
+      "seat_margin": {
+        "mutual_info": 0.3079,
+        "tree_importance": 0.1183,
+        "combined_score": 0.5425
+      },
+      "buses_needed_estimate": {
+        "mutual_info": 0.3103,
+        "tree_importance": 0.0809,
+        "combined_score": 0.4835
+      },
+      "demand_score": {
+        "mutual_info": 0.2022,
+        "tree_importance": 0.0473,
+        "combined_score": 0.3061
+      },
+      "detour_cost_score": {
+        "mutual_info": 0.1617,
+        "tree_importance": 0.0206,
+        "combined_score": 0.2163
+      },
+      "total_passengers": {
+        "mutual_info": 0.0995,
+        "tree_importance": 0.0217,
+        "combined_score": 0.1481
+      },
+      "historical_demand_freq": {
+        "mutual_info": 0.0536,
+        "tree_importance": 0.0253,
+        "combined_score": 0.1023
+      },
+      "impact_level": {
+        "mutual_info": 0.0415,
+        "tree_importance": 0.0008,
+        "combined_score": 0.0481
+      },
+      "estimated_wait_time_min": {
+        "mutual_info": 0.0,
+        "tree_importance": 0.0202,
+        "combined_score": 0.0333
+      }
+    }
+  }
+}

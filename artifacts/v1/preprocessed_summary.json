@@ -1,0 +1,61 @@
+{
+  "data_source_mode": "csv",
+  "datasets_collected": {
+    "backbone": {
+      "routes.csv": 618,
+      "route_stops.csv": 23908,
+      "stops.csv": 2373,
+      "stop_aliases.csv": 25
+    },
+    "created_datasets": {
+      "passenger_requests.csv": 1013,
+      "static_route_capacity_profiles.csv": 618,
+      "stop_to_stop_segments.csv": 850,
+      "occupancy_profiles.csv": 480,
+      "demand_clusters.csv": 450,
+      "feasibility_results.csv": 726,
+      "detour_costs.csv": 726,
+      "operator_decisions.csv": 450,
+      "historical_demand.csv": 433,
+      "commuter_survey_responses.csv": 400
+    }
+  },
+  "preprocessing": {
+    "raw_passenger_requests": 1013,
+    "rejected_or_invalid_requests_filtered": 10,
+    "duplicates_removed": 0,
+    "clean_valid_requests": 1003,
+    "alias_spellings_normalized": 26,
+    "survey_priors_by_period": {
+      "Normal Time": {
+        "survey_willingness_rate": 0.724,
+        "survey_crowding_rate": 0.434,
+        "survey_tolerable_detour_km": 1.613
+      },
+      "Office Time": {
+        "survey_willingness_rate": 0.75,
+        "survey_crowding_rate": 0.471,
+        "survey_tolerable_detour_km": 1.612
+      }
+    },
+    "route_segment_coverage_routes": 48
+  },
+  "engineered_table_shapes": {
+    "demand_df": [
+      450,
+      29
+    ],
+    "feasibility_df": [
+      726,
+      45
+    ],
+    "detour_df": [
+      726,
+      26
+    ],
+    "ranker_df": [
+      450,
+      36
+    ]
+  }
+}

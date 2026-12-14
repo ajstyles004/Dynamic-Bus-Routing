@@ -1,0 +1,851 @@
+segment_id,route_id,direction,seq_from,seq_to,from_stop_id,from_stop_name,to_stop_id,to_stop_name,segment_distance_km,segment_travel_time_min,distance_source
+SEG_00001,bus_78,0,1,2,bus_barrackpore_court,Barrackpore Court,bus_titagarh,Titagarh,3.33,7.7,osrm_map_exact
+SEG_00002,bus_78,0,2,3,bus_titagarh,Titagarh,bus_khardah,Khardah,2.85,7.0,osrm_map_exact
+SEG_00003,bus_78,0,3,4,bus_khardah,Khardah,bus_sodepur_girja,Sodepur Girja,3.03,6.2,osrm_map_partitioned
+SEG_00004,bus_78,0,4,5,bus_sodepur_girja,Sodepur Girja,bus_kamarhati,Kamarhati,3.03,6.2,osrm_map_partitioned
+SEG_00005,bus_78,0,5,6,bus_kamarhati,Kamarhati,bus_rathtala_more,Rathtala More,1.78,3.9,osrm_map_partitioned
+SEG_00006,bus_78,0,6,7,bus_rathtala_more,Rathtala More,bus_dunlop_more,Dunlop More,1.78,3.8,osrm_map_partitioned
+SEG_00007,bus_78,0,7,8,bus_dunlop_more,Dunlop More,bus_bonhooghly,Bonhooghly,1.05,3.4,osrm_map_partitioned
+SEG_00008,bus_78,0,8,9,bus_bonhooghly,Bonhooghly,bus_tobin_road,Tobin Road,1.05,3.4,osrm_map_partitioned
+SEG_00009,bus_78,0,9,10,bus_tobin_road,Tobin Road,bus_sinthee_more,Sinthee More,1.14,4.2,osrm_map_exact
+SEG_00010,bus_78,0,10,11,bus_sinthee_more,Sinthee More,bus_chiria_more,Chiria More,1.76,5.8,osrm_map_exact
+SEG_00011,bus_78,0,11,12,bus_chiria_more,Chiria More,bus_shyambazar,Shyambazar,2.93,6.8,osrm_map_exact
+SEG_00012,bus_78,0,12,13,bus_shyambazar,Shyambazar,bus_rajballavpara,Rajballavpara,0.69,2.3,osrm_map_partitioned
+SEG_00013,bus_78,0,13,14,bus_rajballavpara,Rajballavpara,bus_sovabazar,Sovabazar,0.69,2.3,osrm_map_partitioned
+SEG_00014,bus_78,0,14,15,bus_sovabazar,Sovabazar,bus_girish_park,Girish Park,1.9,4.6,osrm_map_exact
+SEG_00015,bus_78,0,15,16,bus_girish_park,Girish Park,bus_m_g_road,M.G. Road,1.47,4.5,osrm_map_exact
+SEG_00016,bus_78,0,16,17,bus_m_g_road,M.G. Road,bus_central_metro,Central Metro,1.65,4.2,osrm_map_exact
+SEG_00017,bus_78,0,17,18,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,0.99,3.3,osrm_map_partitioned
+SEG_00018,bus_78,0,18,19,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.99,3.4,osrm_map_partitioned
+SEG_00019,bus_ac20,0,1,2,bus_barrackpore_chiriamore,Barrackpore Chiriamore,bus_titagarh,Titagarh,2.04,5.5,terminal_corridor_estimated
+SEG_00020,bus_ac20,0,2,3,bus_titagarh,Titagarh,bus_khardaha,Khardaha,4.15,10.9,osrm_map_exact
+SEG_00021,bus_ac20,0,3,4,bus_khardaha,Khardaha,bus_sukhchar,Sukhchar,1.92,4.8,osrm_map_partitioned
+SEG_00022,bus_ac20,0,4,5,bus_sukhchar,Sukhchar,bus_sodepur,Sodepur,1.92,4.8,osrm_map_partitioned
+SEG_00023,bus_ac20,0,5,6,bus_sodepur,Sodepur,bus_panihati,Panihati,2.1,4.6,osrm_map_exact
+SEG_00024,bus_ac20,0,6,7,bus_panihati,Panihati,bus_kamarhati,Kamarhati,4.01,8.0,osrm_map_exact
+SEG_00025,bus_ac20,0,7,8,bus_kamarhati,Kamarhati,bus_rathtala,Rathtala,1.78,3.8,osrm_map_partitioned
+SEG_00026,bus_ac20,0,8,9,bus_rathtala,Rathtala,bus_dunlop,Dunlop,1.78,3.9,osrm_map_partitioned
+SEG_00027,bus_ac20,0,9,10,bus_dunlop,Dunlop,bus_tobin_road,Tobin Road,2.09,6.4,osrm_map_exact
+SEG_00028,bus_ac20,0,10,11,bus_tobin_road,Tobin Road,bus_sinthi,Sinthi,1.2,4.5,osrm_map_exact
+SEG_00029,bus_ac20,0,11,12,bus_sinthi,Sinthi,bus_dumdum_chiriamore,Dumdum Chiriamore,2.27,6.2,osrm_map_partitioned
+SEG_00030,bus_ac20,0,12,13,bus_dumdum_chiriamore,Dumdum Chiriamore,bus_shyambazar,Shyambazar,2.27,6.3,osrm_map_partitioned
+SEG_00031,bus_ac20,0,13,14,bus_shyambazar,Shyambazar,bus_sovabazar,Sovabazar,1.38,4.2,osrm_map_exact
+SEG_00032,bus_ac20,0,14,15,bus_sovabazar,Sovabazar,bus_girish_park,Girish Park,1.9,4.6,osrm_map_exact
+SEG_00033,bus_ac20,0,15,16,bus_girish_park,Girish Park,bus_m_g_road_crossing,M.G Road crossing,0.91,2.7,osrm_map_partitioned
+SEG_00034,bus_ac20,0,16,17,bus_m_g_road_crossing,M.G Road crossing,bus_central,Central,0.91,2.6,osrm_map_partitioned
+SEG_00035,bus_ac20,0,17,18,bus_central,Central,bus_chadni,Chadni,1.01,3.9,osrm_map_partitioned
+SEG_00036,bus_ac20,0,18,19,bus_chadni,Chadni,bus_esplanade,Esplanade,1.01,3.8,osrm_map_partitioned
+SEG_00037,bus_ac20,0,19,20,bus_esplanade,Esplanade,bus_park_street,Park Street,1.31,3.5,osrm_map_exact
+SEG_00038,bus_ac20,0,20,21,bus_park_street,Park Street,bus_maidan,Maidan,1.55,6.0,osrm_map_exact
+SEG_00039,bus_ac20,0,21,22,bus_maidan,Maidan,bus_exide,Exide,2.19,8.0,osrm_map_exact
+SEG_00040,bus_ac20,0,22,23,bus_exide,Exide,bus_pts,PTS,2.07,7.7,osrm_map_exact
+SEG_00041,bus_ac20,0,23,24,bus_pts,PTS,bus_hastings,Hastings,2.08,8.2,osrm_map_exact
+SEG_00042,bus_ac20,0,24,25,bus_hastings,Hastings,bus_toll_tax,Toll Tax,2.61,6.0,osrm_map_partitioned
+SEG_00043,bus_ac20,0,25,26,bus_toll_tax,Toll Tax,bus_carry_road,Carry Road,2.61,6.0,osrm_map_partitioned
+SEG_00044,bus_ac20,0,26,27,bus_carry_road,Carry Road,bus_santragachi_bus_terminus,Santragachi Bus Terminus,3.9,5.4,osrm_map_exact
+SEG_00045,bus_3,0,1,2,bus_dahighat,Dahighat,bus_khiderpur,Khiderpur,2.12,6.5,terminal_corridor_estimated
+SEG_00046,bus_3,0,2,3,bus_khiderpur,Khiderpur,bus_mominpur,Mominpur,1.7,6.9,osrm_map_exact
+SEG_00047,bus_3,0,3,4,bus_mominpur,Mominpur,bus_hazra,Hazra,3.4,8.2,osrm_map_exact
+SEG_00048,bus_3,0,4,5,bus_hazra,Hazra,bus_elgin_road,Elgin Road,2.09,5.7,osrm_map_exact
+SEG_00049,bus_3,0,5,6,bus_elgin_road,Elgin Road,bus_park_street,Park Street,3.03,9.7,osrm_map_exact
+SEG_00050,bus_3,0,6,7,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.1,osrm_map_exact
+SEG_00051,bus_3,0,7,8,bus_esplanade,Esplanade,bus_subod_mallick_squre,Subod Mallick Squre,1.04,3.7,osrm_map_exact
+SEG_00052,bus_3,0,8,9,bus_subod_mallick_squre,Subod Mallick Squre,bus_moulali,Moulali,1.03,2.8,osrm_map_partitioned
+SEG_00053,bus_3,0,9,10,bus_moulali,Moulali,bus_sealdah,Sealdah,1.03,2.8,osrm_map_partitioned
+SEG_00054,bus_c36,0,1,2,bus_rajabazar_tram_depot,Rajabazar Tram Depot,bus_sealdah_station,Sealdah Station,1.17,3.9,osrm_map_exact
+SEG_00055,bus_c36,0,2,3,bus_sealdah_station,Sealdah Station,bus_bowbazar,Bowbazar,1.71,7.2,osrm_map_exact
+SEG_00056,bus_c36,0,3,4,bus_bowbazar,Bowbazar,bus_central,Central,1.27,4.7,osrm_map_exact
+SEG_00057,bus_c36,0,4,5,bus_central,Central,bus_lal_bazar,Lal bazar,0.58,2.0,osrm_map_partitioned
+SEG_00058,bus_c36,0,5,6,bus_lal_bazar,Lal bazar,bus_bbd_bag,BBD Bag,0.58,2.1,osrm_map_partitioned
+SEG_00059,bus_c36,0,6,7,bus_bbd_bag,BBD Bag,bus_esplanade,Esplanade,0.97,4.4,osrm_map_exact
+SEG_00060,bus_c36,0,7,8,bus_esplanade,Esplanade,bus_park_street,Park Street,1.31,3.5,osrm_map_exact
+SEG_00061,bus_c36,0,8,9,bus_park_street,Park Street,bus_rabindra_sadan,Rabindra Sadan,1.52,4.3,osrm_map_exact
+SEG_00062,bus_c36,0,9,10,bus_rabindra_sadan,Rabindra Sadan,bus_pts,PTS,1.92,7.2,osrm_map_exact
+SEG_00063,bus_c36,0,10,11,bus_pts,PTS,bus_hastings,Hastings,1.81,7.0,osrm_map_exact
+SEG_00064,bus_c36,0,11,12,bus_hastings,Hastings,bus_toll_tax,Toll Tax,4.8,10.6,osrm_map_partitioned
+SEG_00065,bus_c36,0,12,13,bus_toll_tax,Toll Tax,bus_bakultala,Bakultala,4.8,10.5,osrm_map_partitioned
+SEG_00066,bus_c36,0,13,14,bus_bakultala,Bakultala,bus_hanskhali,Hanskhali,8.89,22.7,osrm_map_partitioned
+SEG_00067,bus_c36,0,14,15,bus_hanskhali,Hanskhali,bus_chandmari,Chandmari,8.89,22.7,osrm_map_partitioned
+SEG_00068,bus_12,0,1,2,bus_badartala,Badartala,bus_metiabruz,Metiabruz,1.97,8.1,osrm_map_exact
+SEG_00069,bus_12,0,2,3,bus_metiabruz,Metiabruz,bus_ramnagar,Ramnagar,4.95,9.7,osrm_map_partitioned
+SEG_00070,bus_12,0,3,4,bus_ramnagar,Ramnagar,bus_taratala,Taratala,4.95,9.6,osrm_map_partitioned
+SEG_00071,bus_12,0,4,5,bus_taratala,Taratala,bus_bnr,BNR,5.21,13.1,osrm_map_exact
+SEG_00072,bus_12,0,5,6,bus_bnr,BNR,bus_kidderpore,Kidderpore,2.16,7.6,osrm_map_exact
+SEG_00073,bus_12,0,6,7,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.09,7.1,osrm_map_exact
+SEG_00074,bus_12,0,7,8,bus_hastings,Hastings,bus_babughat,Babughat,2.3,7.6,osrm_map_exact
+SEG_00075,bus_12,0,8,9,bus_babughat,Babughat,bus_esplanade,Esplanade,1.74,6.5,osrm_map_exact
+SEG_00076,bus_12,0,9,10,bus_esplanade,Esplanade,bus_wellington,Wellington,1.04,3.6,osrm_map_exact
+SEG_00077,bus_12,0,10,11,bus_wellington,Wellington,bus_moulali,Moulali,1.03,2.8,osrm_map_partitioned
+SEG_00078,bus_12,0,11,12,bus_moulali,Moulali,bus_sealdah,Sealdah,1.03,2.9,osrm_map_partitioned
+SEG_00079,bus_12,0,12,13,bus_sealdah,Sealdah,bus_rajabazar,Rajabazar,0.95,3.3,osrm_map_exact
+SEG_00080,bus_12_shuttle,0,1,2,bus_badartala,Badartala,bus_metiabruz,Metiabruz,1.97,8.1,osrm_map_exact
+SEG_00081,bus_12_shuttle,0,2,3,bus_metiabruz,Metiabruz,bus_bichali_ghat,Bichali Ghat,2.01,4.3,osrm_map_exact
+SEG_00082,bus_12_shuttle,0,3,4,bus_bichali_ghat,Bichali Ghat,bus_fatehpur_28_no,Fatehpur 28 No,1.87,4.4,osrm_map_partitioned
+SEG_00083,bus_12_shuttle,0,4,5,bus_fatehpur_28_no,Fatehpur 28 No,bus_ramnagar,Ramnagar,1.87,4.5,osrm_map_partitioned
+SEG_00084,bus_12_shuttle,0,5,6,bus_ramnagar,Ramnagar,bus_kidderpore,Kidderpore,1.87,4.5,osrm_map_partitioned
+SEG_00085,bus_12_shuttle,0,6,7,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.09,7.1,osrm_map_exact
+SEG_00086,bus_12_shuttle,0,7,8,bus_hastings,Hastings,bus_babughat,Babughat,2.3,7.6,osrm_map_exact
+SEG_00087,bus_12_shuttle,0,8,9,bus_babughat,Babughat,bus_esplanade,Esplanade,1.7,5.5,osrm_map_exact
+SEG_00088,bus_12a,0,1,2,bus_badartala,Badartala,bus_rajabagan,Rajabagan,1.35,5.2,osrm_map_exact
+SEG_00089,bus_12a,0,2,3,bus_rajabagan,Rajabagan,bus_metiabruz,Metiabruz,1.65,6.3,osrm_map_exact
+SEG_00090,bus_12a,0,3,4,bus_metiabruz,Metiabruz,bus_bichali_ghar,Bichali Ghar,1.19,2.9,osrm_map_partitioned
+SEG_00091,bus_12a,0,4,5,bus_bichali_ghar,Bichali Ghar,bus_mudiali_more,Mudiali More,1.19,2.9,osrm_map_partitioned
+SEG_00092,bus_12a,0,5,6,bus_mudiali_more,Mudiali More,bus_h_m_g_college,H.M.G. College,1.19,2.9,osrm_map_partitioned
+SEG_00093,bus_12a,0,6,7,bus_h_m_g_college,H.M.G. College,bus_fatehpur_2,Fatehpur,1.19,2.9,osrm_map_partitioned
+SEG_00094,bus_12a,0,7,8,bus_fatehpur_2,Fatehpur,bus_ramnagar,Ramnagar,1.19,2.8,osrm_map_partitioned
+SEG_00095,bus_12a,0,8,9,bus_ramnagar,Ramnagar,bus_garden_reach,Garden Reach,1.19,2.9,osrm_map_partitioned
+SEG_00096,bus_12a,0,9,10,bus_garden_reach,Garden Reach,bus_babubazar,Babubazar,1.32,5.9,osrm_map_exact
+SEG_00097,bus_12a,0,10,11,bus_babubazar,Babubazar,bus_kidderpore,Kidderpore,0.38,2.6,osrm_map_exact
+SEG_00098,bus_12a,0,11,12,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.09,7.0,osrm_map_exact
+SEG_00099,bus_12a,0,12,13,bus_hastings,Hastings,bus_princep_ghat,Princep Ghat,1.02,4.1,osrm_map_exact
+SEG_00100,bus_12a,0,13,14,bus_princep_ghat,Princep Ghat,bus_babughat,Babughat,1.28,4.0,osrm_map_exact
+SEG_00101,bus_12a,0,14,15,bus_babughat,Babughat,bus_esplanade,Esplanade,1.74,6.4,osrm_map_exact
+SEG_00102,bus_12a,0,15,16,bus_esplanade,Esplanade,bus_barabazar,Barabazar,4.92,10.8,osrm_map_exact
+SEG_00103,bus_12a,0,16,17,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.76,9.2,osrm_map_exact
+SEG_00104,bus_12ad,0,1,2,bus_akra_fatak,Akra Fatak,bus_santoshpur_station,Santoshpur Station,2.63,7.5,terminal_corridor_estimated
+SEG_00105,bus_12ad,0,2,3,bus_santoshpur_station,Santoshpur Station,bus_nature_park,Nature Park,1.9,5.5,osrm_map_partitioned
+SEG_00106,bus_12ad,0,3,4,bus_nature_park,Nature Park,bus_jhinjhira_bazar,Jhinjhira Bazar,1.9,5.6,osrm_map_partitioned
+SEG_00107,bus_12ad,0,4,5,bus_jhinjhira_bazar,Jhinjhira Bazar,bus_brace_bridge,Brace Bridge,1.2,3.4,osrm_map_exact
+SEG_00108,bus_12ad,0,5,6,bus_brace_bridge,Brace Bridge,bus_taratala,Taratala,2.5,6.8,osrm_map_exact
+SEG_00109,bus_12ad,0,6,7,bus_taratala,Taratala,bus_majherhat,Majherhat,1.41,2.8,osrm_map_exact
+SEG_00110,bus_12ad,0,7,8,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00111,bus_12ad,0,8,9,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00112,bus_12ad,0,9,10,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00113,bus_12ad,0,10,11,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.8,osrm_map_exact
+SEG_00114,bus_12ad,0,11,12,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.8,osrm_map_exact
+SEG_00115,bus_12ad,0,12,13,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.7,osrm_map_exact
+SEG_00116,bus_12ad,0,13,14,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00117,bus_12ad,0,14,15,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00118,bus_12ad,0,15,16,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00119,bus_12b_shuttle,0,1,2,bus_kamal_talkies,Kamal Talkies,bus_ramnagar,Ramnagar,1.84,7.8,terminal_corridor_estimated
+SEG_00120,bus_12b_shuttle,0,2,3,bus_ramnagar,Ramnagar,bus_garden_reach,Garden Reach,1.84,7.8,terminal_corridor_estimated
+SEG_00121,bus_12b_shuttle,0,3,4,bus_garden_reach,Garden Reach,bus_babubazar,Babubazar,1.32,5.9,osrm_map_exact
+SEG_00122,bus_12b_shuttle,0,4,5,bus_babubazar,Babubazar,bus_kidderpore,Kidderpore,0.38,2.5,osrm_map_exact
+SEG_00123,bus_12b_shuttle,0,5,6,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.09,7.1,osrm_map_exact
+SEG_00124,bus_12b_shuttle,0,6,7,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.8,osrm_map_exact
+SEG_00125,bus_12b_shuttle,0,7,8,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.16,11.8,osrm_map_exact
+SEG_00126,bus_12c,0,1,2,bus_pailan,Pailan,bus_joka_bridge,Joka Bridge,3.0,6.5,osrm_map_partitioned
+SEG_00127,bus_12c,0,2,3,bus_joka_bridge,Joka Bridge,bus_thakurpukur,Thakurpukur,3.0,6.4,osrm_map_partitioned
+SEG_00128,bus_12c,0,3,4,bus_thakurpukur,Thakurpukur,bus_shilpara,Shilpara,1.01,3.5,osrm_map_partitioned
+SEG_00129,bus_12c,0,4,5,bus_shilpara,Shilpara,bus_sakher_bazar,Sakher Bazar,1.01,3.5,osrm_map_partitioned
+SEG_00130,bus_12c,0,5,6,bus_sakher_bazar,Sakher Bazar,bus_behala_chowrasta,Behala Chowrasta,1.81,6.1,osrm_map_exact
+SEG_00131,bus_12c,0,6,7,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.9,osrm_map_exact
+SEG_00132,bus_12c,0,7,8,bus_behala_14no,Behala 14no,bus_taratala,Taratala,1.45,4.8,osrm_map_exact
+SEG_00133,bus_12c,0,8,9,bus_taratala,Taratala,bus_brace_bridge,Brace Bridge,2.36,5.1,osrm_map_exact
+SEG_00134,bus_12c,0,9,10,bus_brace_bridge,Brace Bridge,bus_hide_road,Hide Road,0.36,2.4,osrm_map_exact
+SEG_00135,bus_12c,0,10,11,bus_hide_road,Hide Road,bus_b_n_r_hospital,B.N.R. Hospital,3.76,12.4,osrm_map_exact
+SEG_00136,bus_12c,0,11,12,bus_b_n_r_hospital,B.N.R. Hospital,bus_babubazar,Babubazar,2.12,9.3,osrm_map_exact
+SEG_00137,bus_12c,0,12,13,bus_babubazar,Babubazar,bus_kidderpore,Kidderpore,0.38,2.6,osrm_map_exact
+SEG_00138,bus_12c,0,13,14,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.09,7.0,osrm_map_exact
+SEG_00139,bus_12c,0,14,15,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.8,osrm_map_exact
+SEG_00140,bus_12c,0,15,16,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.7,osrm_map_exact
+SEG_00141,bus_12c,0,16,17,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00142,bus_12c,0,17,18,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00143,bus_12c,0,18,19,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00144,bus_12c_1,0,1,2,bus_shibrampur,Shibrampur,bus_shakuntala_park,Shakuntala Park,2.52,6.5,osrm_map_exact
+SEG_00145,bus_12c_1,0,2,3,bus_shakuntala_park,Shakuntala Park,bus_bakultala,Bakultala,1.34,2.7,osrm_map_exact
+SEG_00146,bus_12c_1,0,3,4,bus_bakultala,Bakultala,bus_behala_chowrasta,Behala Chowrasta,1.16,2.4,osrm_map_exact
+SEG_00147,bus_12c_1,0,4,5,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.9,osrm_map_exact
+SEG_00148,bus_12c_1,0,5,6,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.7,osrm_map_exact
+SEG_00149,bus_12c_1,0,6,7,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.2,osrm_map_exact
+SEG_00150,bus_12c_1,0,7,8,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00151,bus_12c_1,0,8,9,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.4,osrm_map_exact
+SEG_00152,bus_12c_1,0,9,10,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.55,9.0,osrm_map_exact
+SEG_00153,bus_12c_1,0,10,11,bus_hastings,Hastings,bus_p_t_s_more,P.T.S. More,2.56,10.5,osrm_map_exact
+SEG_00154,bus_12c_1,0,11,12,bus_p_t_s_more,P.T.S. More,bus_rabindra_sadan,Rabindra Sadan,1.56,5.4,osrm_map_exact
+SEG_00155,bus_12c_1,0,12,13,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00156,bus_12c_1,0,13,14,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.6,osrm_map_exact
+SEG_00157,bus_12c_1,0,14,15,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.1,osrm_map_exact
+SEG_00158,bus_12c_1,0,15,16,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00159,bus_12c_1,0,16,17,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00160,bus_12c_1,0,17,18,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00161,bus_12c_1a,0,1,2,bus_pailan,Pailan,bus_joka_bridge,Joka Bridge,3.0,6.5,osrm_map_partitioned
+SEG_00162,bus_12c_1a,0,2,3,bus_joka_bridge,Joka Bridge,bus_thakurpukur,Thakurpukur,3.0,6.4,osrm_map_partitioned
+SEG_00163,bus_12c_1a,0,3,4,bus_thakurpukur,Thakurpukur,bus_shilpara,Shilpara,1.01,3.5,osrm_map_partitioned
+SEG_00164,bus_12c_1a,0,4,5,bus_shilpara,Shilpara,bus_sakher_bazar,Sakher Bazar,1.01,3.5,osrm_map_partitioned
+SEG_00165,bus_12c_1a,0,5,6,bus_sakher_bazar,Sakher Bazar,bus_behala_chowrasta,Behala Chowrasta,1.81,6.1,osrm_map_exact
+SEG_00166,bus_12c_1a,0,6,7,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.9,osrm_map_exact
+SEG_00167,bus_12c_1a,0,7,8,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.7,osrm_map_exact
+SEG_00168,bus_12c_1a,0,8,9,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00169,bus_12c_1a,0,9,10,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00170,bus_12c_1a,0,10,11,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00171,bus_12c_1a,0,11,12,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.8,osrm_map_exact
+SEG_00172,bus_12c_1a,0,12,13,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.8,osrm_map_exact
+SEG_00173,bus_12c_1a,0,13,14,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.8,osrm_map_exact
+SEG_00174,bus_12c_1a,0,14,15,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,3.9,osrm_map_exact
+SEG_00175,bus_12c_1a,0,15,16,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00176,bus_12c_1a,0,16,17,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00177,bus_12c_1b,0,1,2,bus_pailan,Pailan,bus_joka_bridge,Joka Bridge,3.2,7.0,osrm_map_partitioned
+SEG_00178,bus_12c_1b,0,2,3,bus_joka_bridge,Joka Bridge,bus_thakurpukur_3a,Thakurpukur 3A,3.2,6.9,osrm_map_partitioned
+SEG_00179,bus_12c_1b,0,3,4,bus_thakurpukur_3a,Thakurpukur 3A,bus_cancer_hospital,Cancer Hospital,0.74,2.5,osrm_map_partitioned
+SEG_00180,bus_12c_1b,0,4,5,bus_cancer_hospital,Cancer Hospital,bus_kalitala_housing,Kalitala Housing,0.74,2.6,osrm_map_partitioned
+SEG_00181,bus_12c_1b,0,5,6,bus_kalitala_housing,Kalitala Housing,bus_kabardanga,Kabardanga,0.74,2.5,osrm_map_partitioned
+SEG_00182,bus_12c_1b,0,6,7,bus_kabardanga,Kabardanga,bus_keorapukur,Keorapukur,0.74,2.5,osrm_map_partitioned
+SEG_00183,bus_12c_1b,0,7,8,bus_keorapukur,Keorapukur,bus_haridevpur,Haridevpur,1.2,5.8,osrm_map_exact
+SEG_00184,bus_12c_1b,0,8,9,bus_haridevpur,Haridevpur,bus_tollygunge,Tollygunge,6.34,18.1,osrm_map_exact
+SEG_00185,bus_12c_1b,0,9,10,bus_tollygunge,Tollygunge,bus_rabindra_sarovar,Rabindra Sarovar,0.25,1.6,osrm_map_exact
+SEG_00186,bus_12c_1b,0,10,11,bus_rabindra_sarovar,Rabindra Sarovar,bus_rashbehari,Rashbehari,1.26,4.5,osrm_map_exact
+SEG_00187,bus_12c_1b,0,11,12,bus_rashbehari,Rashbehari,bus_kalighat,Kalighat,0.66,2.6,osrm_map_exact
+SEG_00188,bus_12c_1b,0,12,13,bus_kalighat,Kalighat,bus_hazra_more,Hazra More,1.06,3.5,osrm_map_exact
+SEG_00189,bus_12c_1b,0,13,14,bus_hazra_more,Hazra More,bus_bhowanipore,Bhowanipore,1.89,7.5,osrm_map_exact
+SEG_00190,bus_12c_1b,0,14,15,bus_bhowanipore,Bhowanipore,bus_rabindra_sadan,Rabindra Sadan,0.86,3.4,osrm_map_exact
+SEG_00191,bus_12c_1b,0,15,16,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00192,bus_12c_1b,0,16,17,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.6,osrm_map_exact
+SEG_00193,bus_12c_1b,0,17,18,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.1,osrm_map_exact
+SEG_00194,bus_12c_1b,0,18,19,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00195,bus_12c_1b,0,19,20,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00196,bus_12c_1b,0,20,21,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00197,bus_13,0,1,2,bus_parnashree,Parnashree,bus_jhinjhira_bazar,Jhinjhira Bazar,1.29,4.5,osrm_map_exact
+SEG_00198,bus_13,0,2,3,bus_jhinjhira_bazar,Jhinjhira Bazar,bus_brace_bridge,Brace Bridge,1.2,3.4,osrm_map_exact
+SEG_00199,bus_13,0,3,4,bus_brace_bridge,Brace Bridge,bus_taratala,Taratala,2.5,6.8,osrm_map_exact
+SEG_00200,bus_13,0,4,5,bus_taratala,Taratala,bus_majherhat,Majherhat,1.41,2.8,osrm_map_exact
+SEG_00201,bus_13,0,5,6,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00202,bus_13,0,6,7,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00203,bus_13,0,7,8,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00204,bus_13,0,8,9,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.8,osrm_map_exact
+SEG_00205,bus_13,0,9,10,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.8,osrm_map_exact
+SEG_00206,bus_13,0,10,11,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.7,osrm_map_exact
+SEG_00207,bus_13,0,11,12,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00208,bus_13,0,12,13,bus_dalhousie,Dalhousie,bus_central_metro,Central Metro,2.47,6.1,osrm_map_exact
+SEG_00209,bus_13,0,13,14,bus_central_metro,Central Metro,bus_bowbazar,Bowbazar,0.53,2.8,osrm_map_exact
+SEG_00210,bus_13,0,14,15,bus_bowbazar,Bowbazar,bus_medical_college,Medical College,0.21,1.4,osrm_map_exact
+SEG_00211,bus_13,0,15,16,bus_medical_college,Medical College,bus_college_street,College Street,0.8,2.9,osrm_map_exact
+SEG_00212,bus_13,0,16,17,bus_college_street,College Street,bus_sealdah_station,Sealdah Station,1.6,3.9,osrm_map_exact
+SEG_00213,bus_13a,0,1,2,bus_s_m_nagar,S.M. Nagar,bus_sarkarpool,Sarkarpool,2.35,6.3,terminal_corridor_estimated
+SEG_00214,bus_13a,0,2,3,bus_sarkarpool,Sarkarpool,bus_jhinjhira_bazar,Jhinjhira Bazar,2.35,6.3,terminal_corridor_estimated
+SEG_00215,bus_13a,0,3,4,bus_jhinjhira_bazar,Jhinjhira Bazar,bus_brace_bridge,Brace Bridge,1.2,3.4,osrm_map_exact
+SEG_00216,bus_13a,0,4,5,bus_brace_bridge,Brace Bridge,bus_taratala,Taratala,2.5,6.8,osrm_map_exact
+SEG_00217,bus_13a,0,5,6,bus_taratala,Taratala,bus_majherhat,Majherhat,1.41,2.8,osrm_map_exact
+SEG_00218,bus_13a,0,6,7,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00219,bus_13a,0,7,8,bus_mominpore,Mominpore,bus_alipore_court,Alipore Court,0.78,1.5,osrm_map_exact
+SEG_00220,bus_13a,0,8,9,bus_alipore_court,Alipore Court,bus_kalighat,Kalighat,2.73,6.9,osrm_map_exact
+SEG_00221,bus_13a,0,9,10,bus_kalighat,Kalighat,bus_hazra_more,Hazra More,1.06,3.6,osrm_map_exact
+SEG_00222,bus_13a,0,10,11,bus_hazra_more,Hazra More,bus_bhowanipore,Bhowanipore,1.89,7.4,osrm_map_exact
+SEG_00223,bus_13a,0,11,12,bus_bhowanipore,Bhowanipore,bus_rabindra_sadan,Rabindra Sadan,0.86,3.4,osrm_map_exact
+SEG_00224,bus_13a,0,12,13,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00225,bus_13a,0,13,14,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.6,osrm_map_exact
+SEG_00226,bus_13a,0,14,15,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.2,osrm_map_exact
+SEG_00227,bus_13a,0,15,16,bus_esplanade,Esplanade,bus_bbd_bag,BBD Bag,1.29,3.9,osrm_map_exact
+SEG_00228,bus_14a,0,1,2,bus_bichali_ghat,Bichali Ghat,bus_h_m_g_college,H.M.G. College,1.01,2.3,osrm_map_partitioned
+SEG_00229,bus_14a,0,2,3,bus_h_m_g_college,H.M.G. College,bus_metiabruj,Metiabruj,1.01,2.3,osrm_map_partitioned
+SEG_00230,bus_14a,0,3,4,bus_metiabruj,Metiabruj,bus_halder_para,Halder Para,16.89,32.2,osrm_map_exact
+SEG_00231,bus_14a,0,4,5,bus_halder_para,Halder Para,bus_abestors_more,Abestors More,2.49,5.8,osrm_map_partitioned
+SEG_00232,bus_14a,0,5,6,bus_abestors_more,Abestors More,bus_ramnagar_more,Ramnagar More,2.49,5.7,osrm_map_partitioned
+SEG_00233,bus_14a,0,6,7,bus_ramnagar_more,Ramnagar More,bus_dockyard,Dockyard,2.49,5.7,osrm_map_partitioned
+SEG_00234,bus_14a,0,7,8,bus_dockyard,Dockyard,bus_kidderpore,Kidderpore,2.49,5.7,osrm_map_partitioned
+SEG_00235,bus_14a,0,8,9,bus_kidderpore,Kidderpore,bus_fancy_market,Fancy Market,0.71,4.1,osrm_map_exact
+SEG_00236,bus_14a,0,9,10,bus_fancy_market,Fancy Market,bus_hastings,Hastings,1.79,6.2,osrm_map_exact
+SEG_00237,bus_14a,0,10,11,bus_hastings,Hastings,bus_j_k_island,J.K.Island,1.76,4.7,osrm_map_partitioned
+SEG_00238,bus_14a,0,11,12,bus_j_k_island,J.K.Island,bus_mayo_road,Mayo Road,1.76,4.8,osrm_map_partitioned
+SEG_00239,bus_14a,0,12,13,bus_mayo_road,Mayo Road,bus_esplanade,Esplanade,1.34,5.3,osrm_map_exact
+SEG_00240,bus_14a,0,13,14,bus_esplanade,Esplanade,bus_s_k_mallick_rd,S.K.Mallick Rd,0.95,2.5,osrm_map_partitioned
+SEG_00241,bus_14a,0,14,15,bus_s_k_mallick_rd,S.K.Mallick Rd,bus_moulali,Moulali,0.95,2.6,osrm_map_partitioned
+SEG_00242,bus_14a,0,15,16,bus_moulali,Moulali,bus_sealdah,Sealdah,0.95,2.6,osrm_map_partitioned
+SEG_00243,bus_14a,0,16,17,bus_sealdah,Sealdah,bus_cannel_bridge,Cannel Bridge,1.57,3.8,osrm_map_partitioned
+SEG_00244,bus_14a,0,17,18,bus_cannel_bridge,Cannel Bridge,bus_rashmoni_bazar,Rashmoni Bazar,1.57,3.7,osrm_map_partitioned
+SEG_00245,bus_14a,0,18,19,bus_rashmoni_bazar,Rashmoni Bazar,bus_joramandir,Joramandir,11.14,24.4,osrm_map_exact
+SEG_00246,bus_14a,0,19,20,bus_joramandir,Joramandir,bus_beliaghata_main_road,Beliaghata Main Road,2.25,6.4,osrm_map_partitioned
+SEG_00247,bus_14a,0,20,21,bus_beliaghata_main_road,Beliaghata Main Road,bus_central_park,Central Park,2.25,6.5,osrm_map_partitioned
+SEG_00248,bus_14a,0,21,22,bus_central_park,Central Park,bus_karunamoyee_unnayan_bhavan,Karunamoyee. Unnayan Bhavan,0.65,2.3,osrm_map_partitioned
+SEG_00249,bus_14a,0,22,23,bus_karunamoyee_unnayan_bhavan,Karunamoyee. Unnayan Bhavan,bus_bikash_bhawan,Bikash Bhawan,0.65,2.2,osrm_map_partitioned
+SEG_00250,bus_17,0,1,2,bus_chetla,Chetla,bus_rashbehari,Rashbehari,0.84,1.9,osrm_map_exact
+SEG_00251,bus_17,0,2,3,bus_rashbehari,Rashbehari,bus_kalighat,Kalighat,0.66,2.5,osrm_map_exact
+SEG_00252,bus_17,0,3,4,bus_kalighat,Kalighat,bus_hazra_more,Hazra More,1.06,3.6,osrm_map_exact
+SEG_00253,bus_17,0,4,5,bus_hazra_more,Hazra More,bus_alipore_court,Alipore Court,1.98,6.0,osrm_map_exact
+SEG_00254,bus_17,0,5,6,bus_alipore_court,Alipore Court,bus_mominpore,Mominpore,1.84,3.0,osrm_map_exact
+SEG_00255,bus_17,0,6,7,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00256,bus_17,0,7,8,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00257,bus_17,0,8,9,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.8,osrm_map_exact
+SEG_00258,bus_17,0,9,10,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.8,osrm_map_exact
+SEG_00259,bus_17,0,10,11,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.7,osrm_map_exact
+SEG_00260,bus_17,0,11,12,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00261,bus_17,0,12,13,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00262,bus_17,0,13,14,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00263,bus_18a,0,1,2,bus_greenfield_city,Greenfield City,bus_shibrampur,Shibrampur,1.99,8.7,osrm_map_exact
+SEG_00264,bus_18a,0,2,3,bus_shibrampur,Shibrampur,bus_shakuntala_park,Shakuntala Park,2.52,7.2,osrm_map_exact
+SEG_00265,bus_18a,0,3,4,bus_shakuntala_park,Shakuntala Park,bus_bakultala,Bakultala,1.34,2.7,osrm_map_exact
+SEG_00266,bus_18a,0,4,5,bus_bakultala,Bakultala,bus_behala_chowrasta,Behala Chowrasta,1.16,2.5,osrm_map_exact
+SEG_00267,bus_18a,0,5,6,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.8,osrm_map_exact
+SEG_00268,bus_18a,0,6,7,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.7,osrm_map_exact
+SEG_00269,bus_18a,0,7,8,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.2,osrm_map_exact
+SEG_00270,bus_18a,0,8,9,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00271,bus_18a,0,9,10,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00272,bus_18a,0,10,11,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.8,osrm_map_exact
+SEG_00273,bus_18a,0,11,12,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.7,osrm_map_exact
+SEG_00274,bus_18a,0,12,13,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.8,osrm_map_exact
+SEG_00275,bus_18a,0,13,14,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00276,bus_18a,0,14,15,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.4,osrm_map_exact
+SEG_00277,bus_18a,0,15,16,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00278,bus_18d,0,1,2,bus_suryasen_nagar,Suryasen Nagar,bus_sarsuna,Sarsuna,2.98,8.1,terminal_corridor_estimated
+SEG_00279,bus_18d,0,2,3,bus_sarsuna,Sarsuna,bus_bakultala,Bakultala,4.18,9.9,osrm_map_exact
+SEG_00280,bus_18d,0,3,4,bus_bakultala,Bakultala,bus_behala_chowrasta,Behala Chowrasta,1.16,2.4,osrm_map_exact
+SEG_00281,bus_18d,0,4,5,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.9,osrm_map_exact
+SEG_00282,bus_18d,0,5,6,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.7,osrm_map_exact
+SEG_00283,bus_18d,0,6,7,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.2,osrm_map_exact
+SEG_00284,bus_18d,0,7,8,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00285,bus_18d,0,8,9,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.4,osrm_map_exact
+SEG_00286,bus_18d,0,9,10,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.9,osrm_map_exact
+SEG_00287,bus_18d,0,10,11,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.7,osrm_map_exact
+SEG_00288,bus_18d,0,11,12,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.8,osrm_map_exact
+SEG_00289,bus_18d,0,12,13,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,3.9,osrm_map_exact
+SEG_00290,bus_18d,0,13,14,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00291,bus_18d,0,14,15,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00292,bus_205,0,1,2,bus_bansdroni,Bansdroni,bus_netaji_nagar,Netaji Nagar,1.45,5.8,osrm_map_exact
+SEG_00293,bus_205,0,2,3,bus_netaji_nagar,Netaji Nagar,bus_ranikuthi,Ranikuthi,1.06,5.2,osrm_map_exact
+SEG_00294,bus_205,0,3,4,bus_ranikuthi,Ranikuthi,bus_malancha_cinema,Malancha Cinema,1.75,6.6,osrm_map_partitioned
+SEG_00295,bus_205,0,4,5,bus_malancha_cinema,Malancha Cinema,bus_tollygunge,Tollygunge,1.75,6.6,osrm_map_partitioned
+SEG_00296,bus_205,0,5,6,bus_tollygunge,Tollygunge,bus_rabindra_sarovar,Rabindra Sarovar,0.25,1.5,osrm_map_exact
+SEG_00297,bus_205,0,6,7,bus_rabindra_sarovar,Rabindra Sarovar,bus_kalighat,Kalighat,1.4,5.6,osrm_map_exact
+SEG_00298,bus_205,0,7,8,bus_kalighat,Kalighat,bus_hazra_more,Hazra More,1.06,3.5,osrm_map_exact
+SEG_00299,bus_205,0,8,9,bus_hazra_more,Hazra More,bus_bhowanipore,Bhowanipore,1.89,7.5,osrm_map_exact
+SEG_00300,bus_205,0,9,10,bus_bhowanipore,Bhowanipore,bus_rabindra_sadan,Rabindra Sadan,0.86,3.4,osrm_map_exact
+SEG_00301,bus_205,0,10,11,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00302,bus_205,0,11,12,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.6,osrm_map_exact
+SEG_00303,bus_205,0,12,13,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.1,osrm_map_exact
+SEG_00304,bus_205,0,13,14,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00305,bus_205,0,14,15,bus_dalhousie,Dalhousie,bus_babughat,Babughat,2.08,6.0,osrm_map_exact
+SEG_00306,bus_205a,0,1,2,bus_bansdroni,Bansdroni,bus_netaji_nagar,Netaji Nagar,1.45,5.8,osrm_map_exact
+SEG_00307,bus_205a,0,2,3,bus_netaji_nagar,Netaji Nagar,bus_ranikuthi,Ranikuthi,1.06,5.2,osrm_map_exact
+SEG_00308,bus_205a,0,3,4,bus_ranikuthi,Ranikuthi,bus_malancha_cinema,Malancha Cinema,1.75,6.6,osrm_map_partitioned
+SEG_00309,bus_205a,0,4,5,bus_malancha_cinema,Malancha Cinema,bus_tollygunge,Tollygunge,1.75,6.6,osrm_map_partitioned
+SEG_00310,bus_205a,0,5,6,bus_tollygunge,Tollygunge,bus_rabindra_sarovar,Rabindra Sarovar,0.25,1.5,osrm_map_exact
+SEG_00311,bus_205a,0,6,7,bus_rabindra_sarovar,Rabindra Sarovar,bus_rashbehari,Rashbehari,1.26,4.6,osrm_map_exact
+SEG_00312,bus_205a,0,7,8,bus_rashbehari,Rashbehari,bus_deshapriya_park,Deshapriya Park,0.74,2.6,osrm_map_exact
+SEG_00313,bus_205a,0,8,9,bus_deshapriya_park,Deshapriya Park,bus_gariahat,Gariahat,1.33,4.4,osrm_map_exact
+SEG_00314,bus_205a,0,9,10,bus_gariahat,Gariahat,bus_ballygunge_phari,Ballygunge Phari,1.38,4.8,osrm_map_exact
+SEG_00315,bus_205a,0,10,11,bus_ballygunge_phari,Ballygunge Phari,bus_quest_mall,Quest Mall,1.52,5.7,osrm_map_exact
+SEG_00316,bus_205a,0,11,12,bus_quest_mall,Quest Mall,bus_park_circus,Park Circus,2.26,8.5,osrm_map_exact
+SEG_00317,bus_205a,0,12,13,bus_park_circus,Park Circus,bus_mallick_bazar,Mallick Bazar,1.73,6.4,osrm_map_exact
+SEG_00318,bus_205a,0,13,14,bus_mallick_bazar,Mallick Bazar,bus_moulali_more,Moulali More,1.25,3.8,osrm_map_partitioned
+SEG_00319,bus_205a,0,14,15,bus_moulali_more,Moulali More,bus_wellington,Wellington,1.25,3.9,osrm_map_partitioned
+SEG_00320,bus_205a,0,15,16,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.99,3.9,osrm_map_partitioned
+SEG_00321,bus_205a,0,16,17,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.99,3.9,osrm_map_partitioned
+SEG_00322,bus_205a,0,17,18,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,3.9,osrm_map_exact
+SEG_00323,bus_205a,0,18,19,bus_dalhousie,Dalhousie,bus_babughat,Babughat,2.08,6.1,osrm_map_exact
+SEG_00324,bus_208,0,1,2,bus_kudghat,Kudghat,bus_tollygunge,Tollygunge,3.41,11.6,osrm_map_exact
+SEG_00325,bus_208,0,2,3,bus_tollygunge,Tollygunge,bus_rabindra_sarovar,Rabindra Sarovar,0.25,1.6,osrm_map_exact
+SEG_00326,bus_208,0,3,4,bus_rabindra_sarovar,Rabindra Sarovar,bus_rashbehari,Rashbehari,1.26,4.5,osrm_map_exact
+SEG_00327,bus_208,0,4,5,bus_rashbehari,Rashbehari,bus_kalighat,Kalighat,0.66,2.6,osrm_map_exact
+SEG_00328,bus_208,0,5,6,bus_kalighat,Kalighat,bus_hazra_more,Hazra More,1.06,3.5,osrm_map_exact
+SEG_00329,bus_208,0,6,7,bus_hazra_more,Hazra More,bus_bhowanipore,Bhowanipore,1.89,7.5,osrm_map_exact
+SEG_00330,bus_208,0,7,8,bus_bhowanipore,Bhowanipore,bus_rabindra_sadan,Rabindra Sadan,0.86,3.4,osrm_map_exact
+SEG_00331,bus_208,0,8,9,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00332,bus_208,0,9,10,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.5,osrm_map_exact
+SEG_00333,bus_208,0,10,11,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.2,osrm_map_exact
+SEG_00334,bus_208,0,11,12,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00335,bus_208,0,12,13,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00336,bus_208,0,13,14,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.6,osrm_map_exact
+SEG_00337,bus_210,0,1,2,bus_raichak,Raichak,bus_sarisha_more,Sarisha More,13.48,31.3,osrm_map_exact
+SEG_00338,bus_210,0,2,3,bus_sarisha_more,Sarisha More,bus_dostipur,Dostipur,5.63,9.9,osrm_map_exact
+SEG_00339,bus_210,0,3,4,bus_dostipur,Dostipur,bus_fatehpur,Fatehpur,5.07,11.3,osrm_map_exact
+SEG_00340,bus_210,0,4,5,bus_fatehpur,Fatehpur,bus_shirakole,Shirakole,7.3,16.5,osrm_map_exact
+SEG_00341,bus_210,0,5,6,bus_shirakole,Shirakole,bus_amtala,Amtala,7.26,13.2,osrm_map_exact
+SEG_00342,bus_210,0,6,7,bus_amtala,Amtala,bus_bishnupur,Bishnupur,2.56,5.7,osrm_map_exact
+SEG_00343,bus_210,0,7,8,bus_bishnupur,Bishnupur,bus_khariberia,Khariberia,2.71,6.7,osrm_map_exact
+SEG_00344,bus_210,0,8,9,bus_khariberia,Khariberia,bus_bhasha_14no,Bhasha 14no,1.87,2.5,osrm_map_exact
+SEG_00345,bus_210,0,9,10,bus_bhasha_14no,Bhasha 14no,bus_pailan,Pailan,4.74,10.3,osrm_map_exact
+SEG_00346,bus_210,0,10,11,bus_pailan,Pailan,bus_joka_bridge,Joka Bridge,3.0,6.5,osrm_map_partitioned
+SEG_00347,bus_210,0,11,12,bus_joka_bridge,Joka Bridge,bus_thakurpukur,Thakurpukur,3.0,6.4,osrm_map_partitioned
+SEG_00348,bus_210,0,12,13,bus_thakurpukur,Thakurpukur,bus_shilpara,Shilpara,1.01,3.5,osrm_map_partitioned
+SEG_00349,bus_210,0,13,14,bus_shilpara,Shilpara,bus_sakher_bazar,Sakher Bazar,1.01,3.5,osrm_map_partitioned
+SEG_00350,bus_210,0,14,15,bus_sakher_bazar,Sakher Bazar,bus_behala_chowrasta,Behala Chowrasta,1.81,6.1,osrm_map_exact
+SEG_00351,bus_210,0,15,16,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.9,osrm_map_exact
+SEG_00352,bus_210,0,16,17,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.7,osrm_map_exact
+SEG_00353,bus_210,0,17,18,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00354,bus_210,0,18,19,bus_mominpore,Mominpore,bus_bhawani_bhawan,Bhawani Bhawan,1.61,4.0,osrm_map_partitioned
+SEG_00355,bus_210,0,19,20,bus_bhawani_bhawan,Bhawani Bhawan,bus_p_t_s_more,P.T.S. More,1.61,4.0,osrm_map_partitioned
+SEG_00356,bus_210,0,20,21,bus_p_t_s_more,P.T.S. More,bus_fort_william,Fort William,3.29,13.7,osrm_map_exact
+SEG_00357,bus_210,0,21,22,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.16,11.8,osrm_map_exact
+SEG_00358,bus_212,0,1,2,bus_palbazar_jadavpur_station,Palbazar (Jadavpur Station),bus_garfa_road,Garfa Road,1.65,5.2,terminal_corridor_estimated
+SEG_00359,bus_212,0,2,3,bus_garfa_road,Garfa Road,bus_sapuipara,Sapuipara,0.85,2.4,osrm_map_partitioned
+SEG_00360,bus_212,0,3,4,bus_sapuipara,Sapuipara,bus_ramlal_bazar,Ramlal Bazar,0.85,2.3,osrm_map_partitioned
+SEG_00361,bus_212,0,4,5,bus_ramlal_bazar,Ramlal Bazar,bus_haltu_bazar,Haltu Bazar,1.5,4.9,osrm_map_partitioned
+SEG_00362,bus_212,0,5,6,bus_haltu_bazar,Haltu Bazar,bus_kasba_post_office,Kasba Post Office,1.5,4.8,osrm_map_partitioned
+SEG_00363,bus_212,0,6,7,bus_kasba_post_office,Kasba Post Office,bus_ballygunge_station,Ballygunge Station,1.5,4.9,osrm_map_partitioned
+SEG_00364,bus_212,0,7,8,bus_ballygunge_station,Ballygunge Station,bus_gariahat,Gariahat,0.99,3.7,osrm_map_exact
+SEG_00365,bus_212,0,8,9,bus_gariahat,Gariahat,bus_deshapriya_park,Deshapriya Park,2.17,7.1,osrm_map_exact
+SEG_00366,bus_212,0,9,10,bus_deshapriya_park,Deshapriya Park,bus_sishu_mangal,Sishu Mangal,1.08,2.9,osrm_map_exact
+SEG_00367,bus_212,0,10,11,bus_sishu_mangal,Sishu Mangal,bus_lansdowne,Lansdowne,0.26,0.9,osrm_map_exact
+SEG_00368,bus_212,0,11,12,bus_lansdowne,Lansdowne,bus_minto_park,Minto Park,1.97,4.5,osrm_map_exact
+SEG_00369,bus_212,0,12,13,bus_minto_park,Minto Park,bus_rabindra_sadan,Rabindra Sadan,0.85,3.3,osrm_map_exact
+SEG_00370,bus_212,0,13,14,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00371,bus_212,0,14,15,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.6,osrm_map_exact
+SEG_00372,bus_212,0,15,16,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.1,osrm_map_exact
+SEG_00373,bus_212,0,16,17,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00374,bus_212,0,17,18,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.5,osrm_map_exact
+SEG_00375,bus_212,0,18,19,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.6,osrm_map_exact
+SEG_00376,bus_213,0,1,2,bus_ghatakpukur,Ghatakpukur,bus_nalmuri,Nalmuri,3.92,12.6,osrm_map_exact
+SEG_00377,bus_213,0,2,3,bus_nalmuri,Nalmuri,bus_boralighat,Boralighat,2.61,7.1,osrm_map_partitioned
+SEG_00378,bus_213,0,3,4,bus_boralighat,Boralighat,bus_paglarhat,Paglarhat,2.61,7.0,osrm_map_partitioned
+SEG_00379,bus_213,0,4,5,bus_paglarhat,Paglarhat,bus_bhojerhat,Bhojerhat,2.61,7.1,osrm_map_partitioned
+SEG_00380,bus_213,0,5,6,bus_bhojerhat,Bhojerhat,bus_kantatala,Kantatala,2.61,7.0,osrm_map_partitioned
+SEG_00381,bus_213,0,6,7,bus_kantatala,Kantatala,bus_leather_complex,Leather Complex,2.61,7.1,osrm_map_partitioned
+SEG_00382,bus_213,0,7,8,bus_leather_complex,Leather Complex,bus_bantala_bazar,Bantala Bazar,6.84,18.4,osrm_map_partitioned
+SEG_00383,bus_213,0,8,9,bus_bantala_bazar,Bantala Bazar,bus_chowbaga,Chowbaga,6.84,18.4,osrm_map_partitioned
+SEG_00384,bus_213,0,9,10,bus_chowbaga,Chowbaga,bus_science_city,Science City,1.79,7.3,osrm_map_exact
+SEG_00385,bus_213,0,10,11,bus_science_city,Science City,bus_topsia_more,Topsia More,1.63,6.4,osrm_map_exact
+SEG_00386,bus_213,0,11,12,bus_topsia_more,Topsia More,bus_tangra_more,Tangra More,2.08,5.8,osrm_map_exact
+SEG_00387,bus_213,0,12,13,bus_tangra_more,Tangra More,bus_palmer_bazar,Palmer Bazar,0.97,3.5,osrm_map_exact
+SEG_00388,bus_213,0,13,14,bus_palmer_bazar,Palmer Bazar,bus_sealdah_station,Sealdah Station,1.05,3.0,osrm_map_exact
+SEG_00389,bus_213,0,14,15,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.4,osrm_map_partitioned
+SEG_00390,bus_213,0,15,16,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.5,osrm_map_partitioned
+SEG_00391,bus_213,0,16,17,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00392,bus_213,0,17,18,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.2,osrm_map_partitioned
+SEG_00393,bus_213,0,18,19,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.7,osrm_map_exact
+SEG_00394,bus_214a,0,1,2,bus_sodepur_girja,Sodepur Girja,bus_kamarhati,Kamarhati,1.42,4.0,terminal_corridor_estimated
+SEG_00395,bus_214a,0,2,3,bus_kamarhati,Kamarhati,bus_rathtala_more,Rathtala More,1.78,3.8,osrm_map_partitioned
+SEG_00396,bus_214a,0,3,4,bus_rathtala_more,Rathtala More,bus_dunlop_more,Dunlop More,1.78,3.8,osrm_map_partitioned
+SEG_00397,bus_214a,0,4,5,bus_dunlop_more,Dunlop More,bus_bonhooghly,Bonhooghly,1.05,3.5,osrm_map_partitioned
+SEG_00398,bus_214a,0,5,6,bus_bonhooghly,Bonhooghly,bus_tobin_road,Tobin Road,1.05,3.4,osrm_map_partitioned
+SEG_00399,bus_214a,0,6,7,bus_tobin_road,Tobin Road,bus_sinthee_more,Sinthee More,1.14,4.2,osrm_map_exact
+SEG_00400,bus_214a,0,7,8,bus_sinthee_more,Sinthee More,bus_chiria_more,Chiria More,1.76,5.8,osrm_map_exact
+SEG_00401,bus_214a,0,8,9,bus_chiria_more,Chiria More,bus_shyambazar,Shyambazar,2.93,6.7,osrm_map_exact
+SEG_00402,bus_214a,0,9,10,bus_shyambazar,Shyambazar,bus_rajballavpara,Rajballavpara,0.69,2.4,osrm_map_partitioned
+SEG_00403,bus_214a,0,10,11,bus_rajballavpara,Rajballavpara,bus_sovabazar,Sovabazar,0.69,2.3,osrm_map_partitioned
+SEG_00404,bus_214a,0,11,12,bus_sovabazar,Sovabazar,bus_girish_park,Girish Park,1.9,4.6,osrm_map_exact
+SEG_00405,bus_214a,0,12,13,bus_girish_park,Girish Park,bus_m_g_road,M.G. Road,1.47,4.4,osrm_map_exact
+SEG_00406,bus_214a,0,13,14,bus_m_g_road,M.G. Road,bus_central_metro,Central Metro,1.65,4.2,osrm_map_exact
+SEG_00407,bus_214a,0,14,15,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,0.99,3.4,osrm_map_partitioned
+SEG_00408,bus_214a,0,15,16,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.99,3.3,osrm_map_partitioned
+SEG_00409,bus_217,0,1,2,bus_beraberi,Beraberi,bus_narayanpur,Narayanpur,2.72,7.4,terminal_corridor_estimated
+SEG_00410,bus_217,0,2,3,bus_narayanpur,Narayanpur,bus_bablatala,Bablatala,2.72,7.4,terminal_corridor_estimated
+SEG_00411,bus_217,0,3,4,bus_bablatala,Bablatala,bus_kalipark,Kalipark,2.72,7.4,terminal_corridor_estimated
+SEG_00412,bus_217,0,4,5,bus_kalipark,Kalipark,bus_gopalpur_house,Gopalpur House,2.72,7.4,terminal_corridor_estimated
+SEG_00413,bus_217,0,5,6,bus_gopalpur_house,Gopalpur House,bus_dashadrone,Dashadrone,2.72,7.4,terminal_corridor_estimated
+SEG_00414,bus_217,0,6,7,bus_dashadrone,Dashadrone,bus_kaikhali,Kaikhali,2.72,7.4,terminal_corridor_estimated
+SEG_00415,bus_217,0,7,8,bus_kaikhali,Kaikhali,bus_haldirams,Haldirams,4.39,11.5,osrm_map_exact
+SEG_00416,bus_217,0,8,9,bus_haldirams,Haldirams,bus_baguiati,Baguiati,7.19,16.1,osrm_map_exact
+SEG_00417,bus_217,0,9,10,bus_baguiati,Baguiati,bus_kestopur,Kestopur,5.84,13.6,osrm_map_exact
+SEG_00418,bus_217,0,10,11,bus_kestopur,Kestopur,bus_dumdum_park,Dumdum Park,6.0,13.6,osrm_map_exact
+SEG_00419,bus_217,0,11,12,bus_dumdum_park,Dumdum Park,bus_laketown,Laketown,1.46,4.0,osrm_map_exact
+SEG_00420,bus_217,0,12,13,bus_laketown,Laketown,bus_sreebhumi,Sreebhumi,4.15,11.2,osrm_map_exact
+SEG_00421,bus_217,0,13,14,bus_sreebhumi,Sreebhumi,bus_ultadanga,Ultadanga,3.64,9.0,osrm_map_exact
+SEG_00422,bus_217,0,14,15,bus_ultadanga,Ultadanga,bus_khanna_cinema,Khanna Cinema,0.78,3.7,osrm_map_partitioned
+SEG_00423,bus_217,0,15,16,bus_khanna_cinema,Khanna Cinema,bus_maniktala,Maniktala,0.78,3.7,osrm_map_partitioned
+SEG_00424,bus_217,0,16,17,bus_maniktala,Maniktala,bus_rajabazar,Rajabazar,2.93,9.2,osrm_map_exact
+SEG_00425,bus_217,0,17,18,bus_rajabazar,Rajabazar,bus_sealdah_station,Sealdah Station,1.05,3.5,osrm_map_exact
+SEG_00426,bus_217,0,18,19,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.5,osrm_map_partitioned
+SEG_00427,bus_217,0,19,20,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.5,osrm_map_partitioned
+SEG_00428,bus_217,0,20,21,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.2,osrm_map_partitioned
+SEG_00429,bus_217,0,21,22,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.3,osrm_map_partitioned
+SEG_00430,bus_217,0,22,23,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00431,bus_217a,0,1,2,bus_narayanpur,Narayanpur,bus_bablatala,Bablatala,2.62,7.1,terminal_corridor_estimated
+SEG_00432,bus_217a,0,2,3,bus_bablatala,Bablatala,bus_kalipark,Kalipark,2.62,7.1,terminal_corridor_estimated
+SEG_00433,bus_217a,0,3,4,bus_kalipark,Kalipark,bus_gopalpur_house,Gopalpur House,2.62,7.2,terminal_corridor_estimated
+SEG_00434,bus_217a,0,4,5,bus_gopalpur_house,Gopalpur House,bus_dashadrone,Dashadrone,2.62,7.1,terminal_corridor_estimated
+SEG_00435,bus_217a,0,5,6,bus_dashadrone,Dashadrone,bus_kaikhali,Kaikhali,2.62,7.1,terminal_corridor_estimated
+SEG_00436,bus_217a,0,6,7,bus_kaikhali,Kaikhali,bus_haldirams,Haldirams,4.39,11.6,osrm_map_exact
+SEG_00437,bus_217a,0,7,8,bus_haldirams,Haldirams,bus_baguiati,Baguiati,7.19,16.1,osrm_map_exact
+SEG_00438,bus_217a,0,8,9,bus_baguiati,Baguiati,bus_kestopur,Kestopur,5.84,13.5,osrm_map_exact
+SEG_00439,bus_217a,0,9,10,bus_kestopur,Kestopur,bus_dumdum_park,Dumdum Park,6.0,13.7,osrm_map_exact
+SEG_00440,bus_217a,0,10,11,bus_dumdum_park,Dumdum Park,bus_laketown,Laketown,1.46,3.9,osrm_map_exact
+SEG_00441,bus_217a,0,11,12,bus_laketown,Laketown,bus_sreebhumi,Sreebhumi,4.15,11.2,osrm_map_exact
+SEG_00442,bus_217a,0,12,13,bus_sreebhumi,Sreebhumi,bus_ultadanga,Ultadanga,3.64,9.1,osrm_map_exact
+SEG_00443,bus_217a,0,13,14,bus_ultadanga,Ultadanga,bus_khanna_cinema,Khanna Cinema,0.99,3.9,osrm_map_partitioned
+SEG_00444,bus_217a,0,14,15,bus_khanna_cinema,Khanna Cinema,bus_hatibagan,Hatibagan,0.99,3.9,osrm_map_partitioned
+SEG_00445,bus_217a,0,15,16,bus_hatibagan,Hatibagan,bus_hedua_more,Hedua More,0.81,1.8,osrm_map_exact
+SEG_00446,bus_217a,0,16,17,bus_hedua_more,Hedua More,bus_vivekananda_road,Vivekananda Road,1.09,3.4,osrm_map_exact
+SEG_00447,bus_217a,0,17,18,bus_vivekananda_road,Vivekananda Road,bus_college_street,College Street,2.94,8.5,osrm_map_exact
+SEG_00448,bus_217a,0,18,19,bus_college_street,College Street,bus_medical_college,Medical College,1.59,4.4,osrm_map_exact
+SEG_00449,bus_217a,0,19,20,bus_medical_college,Medical College,bus_bowbazar,Bowbazar,0.46,4.2,osrm_map_exact
+SEG_00450,bus_217a,0,20,21,bus_bowbazar,Bowbazar,bus_central_metro,Central Metro,1.38,5.3,osrm_map_exact
+SEG_00451,bus_217a,0,21,22,bus_central_metro,Central Metro,bus_dalhousie,Dalhousie,1.17,3.7,osrm_map_exact
+SEG_00452,bus_217a,0,22,23,bus_dalhousie,Dalhousie,bus_esplanade,Esplanade,0.97,4.5,osrm_map_exact
+SEG_00453,bus_217a,0,23,24,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00454,bus_217b,0,1,2,bus_derozio_college,Derozio College,bus_salua_bazar,Salua Bazar,1.55,3.7,osrm_map_partitioned
+SEG_00455,bus_217b,0,2,3,bus_salua_bazar,Salua Bazar,bus_chinar_park,Chinar Park,1.55,3.7,osrm_map_partitioned
+SEG_00456,bus_217b,0,3,4,bus_chinar_park,Chinar Park,bus_lokenath_mandir,Lokenath Mandir,2.43,5.0,osrm_map_partitioned
+SEG_00457,bus_217b,0,4,5,bus_lokenath_mandir,Lokenath Mandir,bus_baguiati,Baguiati,2.43,5.0,osrm_map_partitioned
+SEG_00458,bus_217b,0,5,6,bus_baguiati,Baguiati,bus_kestopur,Kestopur,5.84,13.5,osrm_map_exact
+SEG_00459,bus_217b,0,6,7,bus_kestopur,Kestopur,bus_dumdum_park,Dumdum Park,6.0,13.7,osrm_map_exact
+SEG_00460,bus_217b,0,7,8,bus_dumdum_park,Dumdum Park,bus_laketown,Laketown,1.46,4.0,osrm_map_exact
+SEG_00461,bus_217b,0,8,9,bus_laketown,Laketown,bus_sreebhumi,Sreebhumi,4.15,11.1,osrm_map_exact
+SEG_00462,bus_217b,0,9,10,bus_sreebhumi,Sreebhumi,bus_ultadanga,Ultadanga,3.64,9.1,osrm_map_exact
+SEG_00463,bus_217b,0,10,11,bus_ultadanga,Ultadanga,bus_kankurgachi,Kankurgachi,2.57,6.4,osrm_map_exact
+SEG_00464,bus_217b,0,11,12,bus_kankurgachi,Kankurgachi,bus_phoolbagan,Phoolbagan,1.2,2.8,osrm_map_exact
+SEG_00465,bus_217b,0,12,13,bus_phoolbagan,Phoolbagan,bus_beleghata,Beleghata,2.76,5.9,osrm_map_exact
+SEG_00466,bus_217b,0,13,14,bus_beleghata,Beleghata,bus_sealdah_station,Sealdah Station,4.23,8.6,osrm_map_exact
+SEG_00467,bus_217b,0,14,15,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.5,osrm_map_partitioned
+SEG_00468,bus_217b,0,15,16,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.5,osrm_map_partitioned
+SEG_00469,bus_217b,0,16,17,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00470,bus_217b,0,17,18,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.2,osrm_map_partitioned
+SEG_00471,bus_217b,0,18,19,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.7,osrm_map_exact
+SEG_00472,bus_218,0,1,2,bus_baruipur,Baruipur,bus_sibanipith,sibanipith,0.25,1.2,osrm_map_partitioned
+SEG_00473,bus_218,0,2,3,bus_sibanipith,sibanipith,bus_baruipur_hospital,Baruipur Hospital,0.25,1.2,osrm_map_partitioned
+SEG_00474,bus_218,0,3,4,bus_baruipur_hospital,Baruipur Hospital,bus_baruipur_station,Baruipur Station,0.53,3.3,osrm_map_exact
+SEG_00475,bus_218,0,4,5,bus_baruipur_station,Baruipur Station,bus_padmapukur,Padmapukur,2.36,5.6,osrm_map_partitioned
+SEG_00476,bus_218,0,5,6,bus_padmapukur,Padmapukur,bus_khasmallick,Khasmallick,2.36,5.6,osrm_map_partitioned
+SEG_00477,bus_218,0,6,7,bus_khasmallick,Khasmallick,bus_harinavi,Harinavi,2.36,5.7,osrm_map_partitioned
+SEG_00478,bus_218,0,7,8,bus_harinavi,Harinavi,bus_rajpur_bazar,Rajpur Bazar,1.44,4.7,osrm_map_exact
+SEG_00479,bus_218,0,8,9,bus_rajpur_bazar,Rajpur Bazar,bus_narendrapur,Narendrapur,2.52,8.2,osrm_map_exact
+SEG_00480,bus_218,0,9,10,bus_narendrapur,Narendrapur,bus_kamalgazi,Kamalgazi,1.41,5.2,osrm_map_exact
+SEG_00481,bus_218,0,10,11,bus_kamalgazi,Kamalgazi,bus_mahamayatala,Mahamayatala,2.06,6.3,osrm_map_partitioned
+SEG_00482,bus_218,0,11,12,bus_mahamayatala,Mahamayatala,bus_garia_metro,Garia Metro,2.06,6.4,osrm_map_partitioned
+SEG_00483,bus_218,0,12,13,bus_garia_metro,Garia Metro,bus_ramgarh,Ramgarh,3.34,12.6,osrm_map_exact
+SEG_00484,bus_218,0,13,14,bus_ramgarh,Ramgarh,bus_baghajatin,Baghajatin,1.08,4.2,osrm_map_exact
+SEG_00485,bus_218,0,14,15,bus_baghajatin,Baghajatin,bus_jadavpur_8b,Jadavpur 8B,1.46,5.1,osrm_map_exact
+SEG_00486,bus_218,0,15,16,bus_jadavpur_8b,Jadavpur 8B,bus_dhakuria,Dhakuria,1.43,4.8,osrm_map_exact
+SEG_00487,bus_218,0,16,17,bus_dhakuria,Dhakuria,bus_golpark,Golpark,0.87,3.0,osrm_map_exact
+SEG_00488,bus_218,0,17,18,bus_golpark,Golpark,bus_gariahat,Gariahat,0.59,2.5,osrm_map_exact
+SEG_00489,bus_218,0,18,19,bus_gariahat,Gariahat,bus_ballygunge_phari,Ballygunge Phari,1.38,4.7,osrm_map_exact
+SEG_00490,bus_218,0,19,20,bus_ballygunge_phari,Ballygunge Phari,bus_quest_mall,Quest Mall,1.52,5.7,osrm_map_exact
+SEG_00491,bus_218,0,20,21,bus_quest_mall,Quest Mall,bus_park_circus,Park Circus,2.26,8.5,osrm_map_exact
+SEG_00492,bus_218,0,21,22,bus_park_circus,Park Circus,bus_mallick_bazar,Mallick Bazar,1.73,6.4,osrm_map_exact
+SEG_00493,bus_218,0,22,23,bus_mallick_bazar,Mallick Bazar,bus_moulali_more,Moulali More,1.25,3.9,osrm_map_partitioned
+SEG_00494,bus_218,0,23,24,bus_moulali_more,Moulali More,bus_wellington,Wellington,1.25,3.9,osrm_map_partitioned
+SEG_00495,bus_218,0,24,25,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.99,3.8,osrm_map_partitioned
+SEG_00496,bus_218,0,25,26,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.99,3.9,osrm_map_partitioned
+SEG_00497,bus_218,0,26,27,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00498,bus_222,0,1,2,bus_sakher_bazar,Sakher Bazar,bus_behala_chowrasta,Behala Chowrasta,1.81,6.1,osrm_map_exact
+SEG_00499,bus_222,0,2,3,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.8,osrm_map_exact
+SEG_00500,bus_222,0,3,4,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.8,osrm_map_exact
+SEG_00501,bus_222,0,4,5,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00502,bus_222,0,5,6,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00503,bus_222,0,6,7,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00504,bus_222,0,7,8,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.55,9.0,osrm_map_exact
+SEG_00505,bus_222,0,8,9,bus_hastings,Hastings,bus_p_t_s_more,P.T.S. More,2.56,10.5,osrm_map_exact
+SEG_00506,bus_222,0,9,10,bus_p_t_s_more,P.T.S. More,bus_rabindra_sadan,Rabindra Sadan,1.56,5.4,osrm_map_exact
+SEG_00507,bus_222,0,10,11,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00508,bus_222,0,11,12,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.5,osrm_map_exact
+SEG_00509,bus_222,0,12,13,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.2,osrm_map_exact
+SEG_00510,bus_222,0,13,14,bus_esplanade,Esplanade,bus_chandni_market,Chandni Market,0.99,2.4,osrm_map_partitioned
+SEG_00511,bus_222,0,14,15,bus_chandni_market,Chandni Market,bus_central_metro,Central Metro,0.99,2.4,osrm_map_partitioned
+SEG_00512,bus_222,0,15,16,bus_central_metro,Central Metro,bus_m_g_road,M.G. Road,1.18,3.5,osrm_map_exact
+SEG_00513,bus_222,0,16,17,bus_m_g_road,M.G. Road,bus_girish_park,Girish Park,1.42,4.4,osrm_map_exact
+SEG_00514,bus_222,0,17,18,bus_girish_park,Girish Park,bus_sovabazar,Sovabazar,1.32,4.0,osrm_map_exact
+SEG_00515,bus_222,0,18,19,bus_sovabazar,Sovabazar,bus_rajballavpara,Rajballavpara,0.68,2.1,osrm_map_partitioned
+SEG_00516,bus_222,0,19,20,bus_rajballavpara,Rajballavpara,bus_shyambazar,Shyambazar,0.68,2.2,osrm_map_partitioned
+SEG_00517,bus_222,0,20,21,bus_shyambazar,Shyambazar,bus_chiria_more,Chiria More,3.06,7.0,osrm_map_exact
+SEG_00518,bus_222,0,21,22,bus_chiria_more,Chiria More,bus_sinthee_more,Sinthee More,1.76,5.8,osrm_map_exact
+SEG_00519,bus_222,0,22,23,bus_sinthee_more,Sinthee More,bus_tobin_road,Tobin Road,0.9,3.4,osrm_map_exact
+SEG_00520,bus_222,0,23,24,bus_tobin_road,Tobin Road,bus_bonhooghly,Bonhooghly,1.4,3.6,osrm_map_partitioned
+SEG_00521,bus_222,0,24,25,bus_bonhooghly,Bonhooghly,bus_dunlop_more,Dunlop More,1.4,3.7,osrm_map_partitioned
+SEG_00522,bus_228,0,1,2,bus_mahamayatala,Mahamayatala,bus_garia_metro,Garia Metro,1.84,6.6,terminal_corridor_estimated
+SEG_00523,bus_228,0,2,3,bus_garia_metro,Garia Metro,bus_naktala,Naktala,5.44,16.7,osrm_map_exact
+SEG_00524,bus_228,0,3,4,bus_naktala,Naktala,bus_bansdroni,Bansdroni,0.49,2.4,osrm_map_exact
+SEG_00525,bus_228,0,4,5,bus_bansdroni,Bansdroni,bus_netaji_nagar,Netaji Nagar,1.45,5.8,osrm_map_exact
+SEG_00526,bus_228,0,5,6,bus_netaji_nagar,Netaji Nagar,bus_ranikuthi,Ranikuthi,1.06,5.2,osrm_map_exact
+SEG_00527,bus_228,0,6,7,bus_ranikuthi,Ranikuthi,bus_malancha_cinema,Malancha Cinema,1.75,6.6,osrm_map_partitioned
+SEG_00528,bus_228,0,7,8,bus_malancha_cinema,Malancha Cinema,bus_tollygunge,Tollygunge,1.75,6.6,osrm_map_partitioned
+SEG_00529,bus_228,0,8,9,bus_tollygunge,Tollygunge,bus_rabindra_sarovar,Rabindra Sarovar,0.25,1.5,osrm_map_exact
+SEG_00530,bus_228,0,9,10,bus_rabindra_sarovar,Rabindra Sarovar,bus_rashbehari,Rashbehari,1.26,4.6,osrm_map_exact
+SEG_00531,bus_228,0,10,11,bus_rashbehari,Rashbehari,bus_kalighat,Kalighat,0.66,2.5,osrm_map_exact
+SEG_00532,bus_228,0,11,12,bus_kalighat,Kalighat,bus_hazra_more,Hazra More,1.06,3.6,osrm_map_exact
+SEG_00533,bus_228,0,12,13,bus_hazra_more,Hazra More,bus_bhawani_bhawan,Bhawani Bhawan,1.92,5.5,osrm_map_partitioned
+SEG_00534,bus_228,0,13,14,bus_bhawani_bhawan,Bhawani Bhawan,bus_p_t_s_more,P.T.S. More,1.92,5.5,osrm_map_partitioned
+SEG_00535,bus_228,0,14,15,bus_p_t_s_more,P.T.S. More,bus_fort_william,Fort William,3.29,13.7,osrm_map_exact
+SEG_00536,bus_228,0,15,16,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.2,12.8,osrm_map_exact
+SEG_00537,bus_228,0,16,17,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00538,bus_230_2,0,1,2,bus_alipore_zoo,Alipore Zoo,bus_p_t_s_more,P.T.S. More,2.36,9.4,osrm_map_exact
+SEG_00539,bus_230_2,0,2,3,bus_p_t_s_more,P.T.S. More,bus_rabindra_sadan,Rabindra Sadan,1.56,5.4,osrm_map_exact
+SEG_00540,bus_230_2,0,3,4,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00541,bus_230_2,0,4,5,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.6,osrm_map_exact
+SEG_00542,bus_230_2,0,5,6,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.1,osrm_map_exact
+SEG_00543,bus_230_2,0,6,7,bus_esplanade,Esplanade,bus_chandni_market,Chandni Market,0.64,2.0,osrm_map_partitioned
+SEG_00544,bus_230_2,0,7,8,bus_chandni_market,Chandni Market,bus_wellington,Wellington,0.64,2.0,osrm_map_partitioned
+SEG_00545,bus_230_2,0,8,9,bus_wellington,Wellington,bus_moulali_more,Moulali More,0.83,2.9,osrm_map_partitioned
+SEG_00546,bus_230_2,0,9,10,bus_moulali_more,Moulali More,bus_sealdah_station,Sealdah Station,0.83,2.8,osrm_map_partitioned
+SEG_00547,bus_230_2,0,10,11,bus_sealdah_station,Sealdah Station,bus_rajabazar,Rajabazar,1.29,5.0,osrm_map_exact
+SEG_00548,bus_230_2,0,11,12,bus_rajabazar,Rajabazar,bus_maniktala,Maniktala,3.22,9.6,osrm_map_exact
+SEG_00549,bus_230_2,0,12,13,bus_maniktala,Maniktala,bus_khanna_cinema,Khanna Cinema,1.37,4.5,osrm_map_partitioned
+SEG_00550,bus_230_2,0,13,14,bus_khanna_cinema,Khanna Cinema,bus_shyambazar,Shyambazar,1.37,4.5,osrm_map_partitioned
+SEG_00551,bus_230_2,0,14,15,bus_shyambazar,Shyambazar,bus_chiria_more,Chiria More,3.06,7.0,osrm_map_exact
+SEG_00552,bus_230_2,0,15,16,bus_chiria_more,Chiria More,bus_sinthee_more,Sinthee More,1.76,5.8,osrm_map_exact
+SEG_00553,bus_230_2,0,16,17,bus_sinthee_more,Sinthee More,bus_tobin_road,Tobin Road,0.9,3.4,osrm_map_exact
+SEG_00554,bus_230_2,0,17,18,bus_tobin_road,Tobin Road,bus_bonhooghly,Bonhooghly,1.4,3.7,osrm_map_partitioned
+SEG_00555,bus_230_2,0,18,19,bus_bonhooghly,Bonhooghly,bus_dunlop_more,Dunlop More,1.4,3.6,osrm_map_partitioned
+SEG_00556,bus_230_2,0,19,20,bus_dunlop_more,Dunlop More,bus_rathtala_more,Rathtala More,1.79,3.9,osrm_map_partitioned
+SEG_00557,bus_230_2,0,20,21,bus_rathtala_more,Rathtala More,bus_kamarhati,Kamarhati,1.79,3.9,osrm_map_partitioned
+SEG_00558,bus_230_2,0,21,22,bus_kamarhati,Kamarhati,bus_agarpara_station,Agarpara Station,2.97,8.5,osrm_map_exact
+SEG_00559,bus_234_1,0,1,2,bus_belgharia_station,Belgharia Station,bus_rathtala_more,Rathtala More,1.38,3.0,osrm_map_partitioned
+SEG_00560,bus_234_1,0,2,3,bus_rathtala_more,Rathtala More,bus_dunlop_more,Dunlop More,1.38,3.1,osrm_map_partitioned
+SEG_00561,bus_234_1,0,3,4,bus_dunlop_more,Dunlop More,bus_bonhooghly,Bonhooghly,1.05,3.4,osrm_map_partitioned
+SEG_00562,bus_234_1,0,4,5,bus_bonhooghly,Bonhooghly,bus_tobin_road,Tobin Road,1.05,3.4,osrm_map_partitioned
+SEG_00563,bus_234_1,0,5,6,bus_tobin_road,Tobin Road,bus_sinthee_more,Sinthee More,1.14,4.2,osrm_map_exact
+SEG_00564,bus_234_1,0,6,7,bus_sinthee_more,Sinthee More,bus_chiria_more,Chiria More,1.76,5.8,osrm_map_exact
+SEG_00565,bus_234_1,0,7,8,bus_chiria_more,Chiria More,bus_shyambazar,Shyambazar,2.93,6.8,osrm_map_exact
+SEG_00566,bus_234_1,0,8,9,bus_shyambazar,Shyambazar,bus_hatibagan,Hatibagan,0.68,2.4,osrm_map_exact
+SEG_00567,bus_234_1,0,9,10,bus_hatibagan,Hatibagan,bus_hedua_more,Hedua More,0.81,1.9,osrm_map_exact
+SEG_00568,bus_234_1,0,10,11,bus_hedua_more,Hedua More,bus_vivekananda_road,Vivekananda Road,1.09,3.4,osrm_map_exact
+SEG_00569,bus_234_1,0,11,12,bus_vivekananda_road,Vivekananda Road,bus_college_street,College Street,2.94,8.5,osrm_map_exact
+SEG_00570,bus_234_1,0,12,13,bus_college_street,College Street,bus_medical_college,Medical College,1.59,4.4,osrm_map_exact
+SEG_00571,bus_234_1,0,13,14,bus_medical_college,Medical College,bus_bowbazar,Bowbazar,0.46,4.2,osrm_map_exact
+SEG_00572,bus_234_1,0,14,15,bus_bowbazar,Bowbazar,bus_central_metro,Central Metro,1.38,5.3,osrm_map_exact
+SEG_00573,bus_234_1,0,15,16,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,1.01,3.8,osrm_map_partitioned
+SEG_00574,bus_234_1,0,16,17,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,1.01,3.9,osrm_map_partitioned
+SEG_00575,bus_234_1,0,17,18,bus_esplanade,Esplanade,bus_park_street,Park Street,1.31,3.5,osrm_map_exact
+SEG_00576,bus_234_1,0,18,19,bus_park_street,Park Street,bus_maidan_metro,Maidan Metro,0.62,1.8,osrm_map_exact
+SEG_00577,bus_234_1,0,19,20,bus_maidan_metro,Maidan Metro,bus_rabindra_sadan,Rabindra Sadan,0.9,2.8,osrm_map_exact
+SEG_00578,bus_234_1,0,20,21,bus_rabindra_sadan,Rabindra Sadan,bus_bhowanipore,Bhowanipore,0.79,3.1,osrm_map_exact
+SEG_00579,bus_234_1,0,21,22,bus_bhowanipore,Bhowanipore,bus_hazra_more,Hazra More,1.9,6.0,osrm_map_exact
+SEG_00580,bus_234_1,0,22,23,bus_hazra_more,Hazra More,bus_kalighat,Kalighat,1.48,5.0,osrm_map_exact
+SEG_00581,bus_234_1,0,23,24,bus_kalighat,Kalighat,bus_rashbehari,Rashbehari,0.2,1.0,osrm_map_exact
+SEG_00582,bus_234_1,0,24,25,bus_rashbehari,Rashbehari,bus_rabindra_sarovar,Rabindra Sarovar,1.13,4.3,osrm_map_exact
+SEG_00583,bus_234_1,0,25,26,bus_rabindra_sarovar,Rabindra Sarovar,bus_tollygunge_phari,Tollygunge Phari,1.0,3.5,osrm_map_partitioned
+SEG_00584,bus_234_1,0,26,27,bus_tollygunge_phari,Tollygunge Phari,bus_anwar_shah_road,Anwar Shah Road,1.0,3.5,osrm_map_partitioned
+SEG_00585,bus_234_1,0,27,28,bus_anwar_shah_road,Anwar Shah Road,bus_lake_gardens,Lake Gardens,1.11,4.6,osrm_map_exact
+SEG_00586,bus_234_1,0,28,29,bus_lake_gardens,Lake Gardens,bus_doordarshan_bhawan,Doordarshan Bhawan,1.06,4.0,osrm_map_partitioned
+SEG_00587,bus_234_1,0,29,30,bus_doordarshan_bhawan,Doordarshan Bhawan,bus_golf_green,Golf Green,1.06,3.9,osrm_map_partitioned
+SEG_00588,bus_235,0,1,2,bus_amtala,Amtala,bus_bishnupur,Bishnupur,2.56,5.7,osrm_map_exact
+SEG_00589,bus_235,0,2,3,bus_bishnupur,Bishnupur,bus_khariberia,Khariberia,2.71,6.7,osrm_map_exact
+SEG_00590,bus_235,0,3,4,bus_khariberia,Khariberia,bus_bhasha_14no,Bhasha 14no,1.87,2.5,osrm_map_exact
+SEG_00591,bus_235,0,4,5,bus_bhasha_14no,Bhasha 14no,bus_pailan,Pailan,4.74,10.3,osrm_map_exact
+SEG_00592,bus_235,0,5,6,bus_pailan,Pailan,bus_joka_bridge,Joka Bridge,3.0,6.4,osrm_map_partitioned
+SEG_00593,bus_235,0,6,7,bus_joka_bridge,Joka Bridge,bus_thakurpukur,Thakurpukur,3.0,6.5,osrm_map_partitioned
+SEG_00594,bus_235,0,7,8,bus_thakurpukur,Thakurpukur,bus_shilpara,Shilpara,1.01,3.5,osrm_map_partitioned
+SEG_00595,bus_235,0,8,9,bus_shilpara,Shilpara,bus_sakher_bazar,Sakher Bazar,1.01,3.5,osrm_map_partitioned
+SEG_00596,bus_235,0,9,10,bus_sakher_bazar,Sakher Bazar,bus_behala_chowrasta,Behala Chowrasta,1.81,6.1,osrm_map_exact
+SEG_00597,bus_235,0,10,11,bus_behala_chowrasta,Behala Chowrasta,bus_behala_14no,Behala 14no,2.81,6.8,osrm_map_exact
+SEG_00598,bus_235,0,11,12,bus_behala_14no,Behala 14no,bus_majherhat,Majherhat,2.68,5.8,osrm_map_exact
+SEG_00599,bus_235,0,12,13,bus_majherhat,Majherhat,bus_mominpore,Mominpore,9.39,17.1,osrm_map_exact
+SEG_00600,bus_235,0,13,14,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00601,bus_235,0,14,15,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00602,bus_235,0,15,16,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.55,9.0,osrm_map_exact
+SEG_00603,bus_235,0,16,17,bus_hastings,Hastings,bus_p_t_s_more,P.T.S. More,2.56,10.5,osrm_map_exact
+SEG_00604,bus_235,0,17,18,bus_p_t_s_more,P.T.S. More,bus_rabindra_sadan,Rabindra Sadan,1.56,5.4,osrm_map_exact
+SEG_00605,bus_235,0,18,19,bus_rabindra_sadan,Rabindra Sadan,bus_maidan_metro,Maidan Metro,2.38,7.4,osrm_map_exact
+SEG_00606,bus_235,0,19,20,bus_maidan_metro,Maidan Metro,bus_park_street,Park Street,1.49,5.5,osrm_map_exact
+SEG_00607,bus_235,0,20,21,bus_park_street,Park Street,bus_esplanade,Esplanade,3.62,12.2,osrm_map_exact
+SEG_00608,bus_235,0,21,22,bus_esplanade,Esplanade,bus_chandni_market,Chandni Market,0.64,2.0,osrm_map_partitioned
+SEG_00609,bus_235,0,22,23,bus_chandni_market,Chandni Market,bus_wellington,Wellington,0.64,2.0,osrm_map_partitioned
+SEG_00610,bus_235,0,23,24,bus_wellington,Wellington,bus_moulali_more,Moulali More,0.83,2.8,osrm_map_partitioned
+SEG_00611,bus_235,0,24,25,bus_moulali_more,Moulali More,bus_sealdah_station,Sealdah Station,0.83,2.9,osrm_map_partitioned
+SEG_00612,bus_235,0,25,26,bus_sealdah_station,Sealdah Station,bus_rajabazar_saltlake,Rajabazar (Saltlake),1.29,5.0,osrm_map_exact
+SEG_00613,bus_237,0,1,2,bus_birati_tantkal,Birati Tantkal,bus_birati_station,Birati Station,2.73,7.2,terminal_corridor_estimated
+SEG_00614,bus_237,0,2,3,bus_birati_station,Birati Station,bus_airport_3no,Airport 3no,1.94,4.9,osrm_map_partitioned
+SEG_00615,bus_237,0,3,4,bus_airport_3no,Airport 3no,bus_airport_1no,Airport 1no,1.94,4.9,osrm_map_partitioned
+SEG_00616,bus_237,0,4,5,bus_airport_1no,Airport 1no,bus_kaikhali,Kaikhali,0.9,2.2,osrm_map_exact
+SEG_00617,bus_237,0,5,6,bus_kaikhali,Kaikhali,bus_haldirams,Haldirams,4.39,11.6,osrm_map_exact
+SEG_00618,bus_237,0,6,7,bus_haldirams,Haldirams,bus_baguiati,Baguiati,7.19,16.1,osrm_map_exact
+SEG_00619,bus_237,0,7,8,bus_baguiati,Baguiati,bus_kestopur,Kestopur,5.84,13.5,osrm_map_exact
+SEG_00620,bus_237,0,8,9,bus_kestopur,Kestopur,bus_dumdum_park,Dumdum Park,6.0,13.7,osrm_map_exact
+SEG_00621,bus_237,0,9,10,bus_dumdum_park,Dumdum Park,bus_laketown,Laketown,1.46,4.0,osrm_map_exact
+SEG_00622,bus_237,0,10,11,bus_laketown,Laketown,bus_sreebhumi,Sreebhumi,4.15,11.1,osrm_map_exact
+SEG_00623,bus_237,0,11,12,bus_sreebhumi,Sreebhumi,bus_ultadanga,Ultadanga,3.64,9.1,osrm_map_exact
+SEG_00624,bus_237,0,12,13,bus_ultadanga,Ultadanga,bus_kankurgachi,Kankurgachi,2.57,6.4,osrm_map_exact
+SEG_00625,bus_237,0,13,14,bus_kankurgachi,Kankurgachi,bus_maniktala,Maniktala,1.57,5.8,osrm_map_exact
+SEG_00626,bus_237,0,14,15,bus_maniktala,Maniktala,bus_vivekananda_road,Vivekananda Road,1.43,5.2,osrm_map_exact
+SEG_00627,bus_237,0,15,16,bus_vivekananda_road,Vivekananda Road,bus_girish_park,Girish Park,1.71,5.5,osrm_map_exact
+SEG_00628,bus_237,0,16,17,bus_girish_park,Girish Park,bus_m_g_road,M.G. Road,1.47,4.4,osrm_map_exact
+SEG_00629,bus_237,0,17,18,bus_m_g_road,M.G. Road,bus_central_metro,Central Metro,1.65,4.2,osrm_map_exact
+SEG_00630,bus_237,0,18,19,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,1.01,3.8,osrm_map_partitioned
+SEG_00631,bus_237,0,19,20,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,1.01,3.9,osrm_map_partitioned
+SEG_00632,bus_237,0,20,21,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00633,bus_239_white_board,0,1,2,bus_bikash_bhawan,Bikash Bhawan,bus_karunamoyee,Karunamoyee,1.08,3.4,osrm_map_exact
+SEG_00634,bus_239_white_board,0,2,3,bus_karunamoyee,Karunamoyee,bus_saltlake_12no_tank,Saltlake 12no. Tank,0.75,2.1,osrm_map_partitioned
+SEG_00635,bus_239_white_board,0,3,4,bus_saltlake_12no_tank,Saltlake 12no. Tank,bus_sushrut_hospital,Sushrut Hospital,0.75,2.1,osrm_map_partitioned
+SEG_00636,bus_239_white_board,0,4,5,bus_sushrut_hospital,Sushrut Hospital,bus_saltlake_14no_tank,Saltlake 14no. Tank,0.75,2.1,osrm_map_partitioned
+SEG_00637,bus_239_white_board,0,5,6,bus_saltlake_14no_tank,Saltlake 14no. Tank,bus_saltlake_16no_tank,Saltlake 16no. Tank,0.75,2.1,osrm_map_partitioned
+SEG_00638,bus_239_white_board,0,6,7,bus_saltlake_16no_tank,Saltlake 16no. Tank,bus_building_more,Building More,0.75,2.1,osrm_map_partitioned
+SEG_00639,bus_239_white_board,0,7,8,bus_building_more,Building More,bus_beleghata,Beleghata,1.28,3.5,osrm_map_exact
+SEG_00640,bus_239_white_board,0,8,9,bus_beleghata,Beleghata,bus_sealdah_station,Sealdah Station,4.23,8.7,osrm_map_exact
+SEG_00641,bus_239_white_board,0,9,10,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.4,osrm_map_partitioned
+SEG_00642,bus_239_white_board,0,10,11,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.5,osrm_map_partitioned
+SEG_00643,bus_239_white_board,0,11,12,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00644,bus_239_white_board,0,12,13,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.3,osrm_map_partitioned
+SEG_00645,bus_239_white_board,0,13,14,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00646,bus_239_yellow_board,0,1,2,bus_shapoorji,Shapoorji,bus_sukhobrishti_more,Sukhobrishti More,0.92,3.3,osrm_map_exact
+SEG_00647,bus_239_yellow_board,0,2,3,bus_sukhobrishti_more,Sukhobrishti More,bus_karigari_bhawan,Karigari Bhawan,5.5,13.0,osrm_map_exact
+SEG_00648,bus_239_yellow_board,0,3,4,bus_karigari_bhawan,Karigari Bhawan,bus_u_e_m_campus,U.E.M. Campus,1.69,5.8,osrm_map_partitioned
+SEG_00649,bus_239_yellow_board,0,4,5,bus_u_e_m_campus,U.E.M. Campus,bus_unitech_gate_1,Unitech Gate 1,1.69,5.7,osrm_map_partitioned
+SEG_00650,bus_239_yellow_board,0,5,6,bus_unitech_gate_1,Unitech Gate 1,bus_narkelbagan,Narkelbagan,1.06,2.0,osrm_map_exact
+SEG_00651,bus_239_yellow_board,0,6,7,bus_narkelbagan,Narkelbagan,bus_axis_mall,Axis Mall,1.5,3.9,osrm_map_exact
+SEG_00652,bus_239_yellow_board,0,7,8,bus_axis_mall,Axis Mall,bus_newtown,Newtown,1.14,4.0,osrm_map_exact
+SEG_00653,bus_239_yellow_board,0,8,9,bus_newtown,Newtown,bus_dlf1,DLF1,0.4,1.7,osrm_map_exact
+SEG_00654,bus_239_yellow_board,0,9,10,bus_dlf1,DLF1,bus_college_more,College More,2.57,6.3,osrm_map_exact
+SEG_00655,bus_239_yellow_board,0,10,11,bus_college_more,College More,bus_s_d_f_more,S.D.F. More,1.79,4.9,osrm_map_exact
+SEG_00656,bus_239_yellow_board,0,11,12,bus_s_d_f_more,S.D.F. More,bus_nicco_park,Nicco Park,1.19,3.0,osrm_map_exact
+SEG_00657,bus_239_yellow_board,0,12,13,bus_nicco_park,Nicco Park,bus_chingrighata,Chingrighata,2.1,5.4,osrm_map_exact
+SEG_00658,bus_239_yellow_board,0,13,14,bus_chingrighata,Chingrighata,bus_building_more,Building More,2.46,5.7,osrm_map_exact
+SEG_00659,bus_239_yellow_board,0,14,15,bus_building_more,Building More,bus_beleghata,Beleghata,1.28,3.5,osrm_map_exact
+SEG_00660,bus_239_yellow_board,0,15,16,bus_beleghata,Beleghata,bus_sealdah_station,Sealdah Station,4.23,8.6,osrm_map_exact
+SEG_00661,bus_239_yellow_board,0,16,17,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.5,osrm_map_partitioned
+SEG_00662,bus_239_yellow_board,0,17,18,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.5,osrm_map_partitioned
+SEG_00663,bus_239_yellow_board,0,18,19,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00664,bus_239_yellow_board,0,19,20,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.2,osrm_map_partitioned
+SEG_00665,bus_239_yellow_board,0,20,21,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.7,osrm_map_exact
+SEG_00666,bus_241,0,1,2,bus_santoshpur_station,Santoshpur Station,bus_akra_fatak,Akra Fatak,1.48,4.2,osrm_map_partitioned
+SEG_00667,bus_241,0,2,3,bus_akra_fatak,Akra Fatak,bus_bartala_bazar,Bartala Bazar,1.48,4.2,osrm_map_partitioned
+SEG_00668,bus_241,0,3,4,bus_bartala_bazar,Bartala Bazar,bus_metiabruz,Metiabruz,1.48,4.3,osrm_map_partitioned
+SEG_00669,bus_241,0,4,5,bus_metiabruz,Metiabruz,bus_bichali_ghat,Bichali Ghat,2.01,4.2,osrm_map_exact
+SEG_00670,bus_241,0,5,6,bus_bichali_ghat,Bichali Ghat,bus_kamal_talkies,Kamal Talkies,1.8,4.6,osrm_map_partitioned
+SEG_00671,bus_241,0,6,7,bus_kamal_talkies,Kamal Talkies,bus_ramnagar,Ramnagar,1.8,4.6,osrm_map_partitioned
+SEG_00672,bus_241,0,7,8,bus_ramnagar,Ramnagar,bus_garden_reach,Garden Reach,1.8,4.6,osrm_map_partitioned
+SEG_00673,bus_241,0,8,9,bus_garden_reach,Garden Reach,bus_babubazar,Babubazar,1.32,5.9,osrm_map_exact
+SEG_00674,bus_241,0,9,10,bus_babubazar,Babubazar,bus_kidderpore,Kidderpore,0.38,2.5,osrm_map_exact
+SEG_00675,bus_241,0,10,11,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.09,7.1,osrm_map_exact
+SEG_00676,bus_241,0,11,12,bus_hastings,Hastings,bus_fort_william,Fort William,2.27,11.7,osrm_map_exact
+SEG_00677,bus_241,0,12,13,bus_fort_william,Fort William,bus_esplanade,Esplanade,3.16,11.8,osrm_map_exact
+SEG_00678,bus_242,0,1,2,bus_cossipore,Cossipore,bus_bibibazar,Bibibazar,0.6,1.8,osrm_map_partitioned
+SEG_00679,bus_242,0,2,3,bus_bibibazar,Bibibazar,bus_chitpur_bridge,Chitpur Bridge,0.6,1.8,osrm_map_partitioned
+SEG_00680,bus_242,0,3,4,bus_chitpur_bridge,Chitpur Bridge,bus_bagbazar,Bagbazar,1.15,3.5,osrm_map_exact
+SEG_00681,bus_242,0,4,5,bus_bagbazar,Bagbazar,bus_sovabazar,Sovabazar,1.4,4.5,osrm_map_exact
+SEG_00682,bus_242,0,5,6,bus_sovabazar,Sovabazar,bus_girish_park,Girish Park,1.9,4.6,osrm_map_exact
+SEG_00683,bus_242,0,6,7,bus_girish_park,Girish Park,bus_m_g_road,M.G. Road,1.47,4.4,osrm_map_exact
+SEG_00684,bus_242,0,7,8,bus_m_g_road,M.G. Road,bus_central_metro,Central Metro,1.65,4.2,osrm_map_exact
+SEG_00685,bus_242,0,8,9,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,0.99,3.4,osrm_map_partitioned
+SEG_00686,bus_242,0,9,10,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.99,3.4,osrm_map_partitioned
+SEG_00687,bus_24a,0,1,2,bus_topsia,Topsia,bus_christopher_road,Christopher Road,2.47,6.7,osrm_map_exact
+SEG_00688,bus_24a,0,2,3,bus_christopher_road,Christopher Road,bus_panchkari_more,Panchkari More,0.52,2.7,osrm_map_partitioned
+SEG_00689,bus_24a,0,3,4,bus_panchkari_more,Panchkari More,bus_tangra_more,Tangra More,0.52,2.6,osrm_map_partitioned
+SEG_00690,bus_24a,0,4,5,bus_tangra_more,Tangra More,bus_r_n_chowdhury_road,R.N.Chowdhury Road,0.49,2.0,osrm_map_partitioned
+SEG_00691,bus_24a,0,5,6,bus_r_n_chowdhury_road,R.N.Chowdhury Road,bus_palmer_bazar,Palmer Bazar,0.49,2.0,osrm_map_partitioned
+SEG_00692,bus_24a,0,6,7,bus_palmer_bazar,Palmer Bazar,bus_sealdah_station,Sealdah Station,1.05,2.9,osrm_map_exact
+SEG_00693,bus_24a,0,7,8,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.5,osrm_map_partitioned
+SEG_00694,bus_24a,0,8,9,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.4,osrm_map_partitioned
+SEG_00695,bus_24a,0,9,10,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00696,bus_24a,0,10,11,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.3,osrm_map_partitioned
+SEG_00697,bus_24a,0,11,12,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00698,bus_24a,0,12,13,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.4,osrm_map_exact
+SEG_00699,bus_24a,0,13,14,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00700,bus_24a,0,14,15,bus_howrah_station,Howrah Station,bus_howrah_maidan,Howrah Maidan,1.23,3.9,osrm_map_exact
+SEG_00701,bus_24a,0,15,16,bus_howrah_maidan,Howrah Maidan,bus_pilkhana_more,Pilkhana More,1.42,4.9,osrm_map_exact
+SEG_00702,bus_24a,0,16,17,bus_pilkhana_more,Pilkhana More,bus_salkia_chowrasta,Salkia Chowrasta,1.24,4.2,terminal_corridor_estimated
+SEG_00703,bus_24a,0,17,18,bus_salkia_chowrasta,Salkia Chowrasta,bus_bandha_ghat,Bandha Ghat,1.24,4.2,terminal_corridor_estimated
+SEG_00704,bus_24a_1,0,1,2,bus_mukundapur,Mukundapur,bus_em_bypass,EM Bypass,1.04,2.6,osrm_map_partitioned
+SEG_00705,bus_24a_1,0,2,3,bus_em_bypass,EM Bypass,bus_kalikapur,Kalikapur,1.04,2.7,osrm_map_partitioned
+SEG_00706,bus_24a_1,0,3,4,bus_kalikapur,Kalikapur,bus_ruby_hospital,Ruby Hospital,1.7,5.2,osrm_map_exact
+SEG_00707,bus_24a_1,0,4,5,bus_ruby_hospital,Ruby Hospital,bus_vip_bazar,VIP Bazar,3.31,9.9,osrm_map_exact
+SEG_00708,bus_24a_1,0,5,6,bus_vip_bazar,VIP Bazar,bus_science_city,Science City,1.81,5.5,osrm_map_exact
+SEG_00709,bus_24a_1,0,6,7,bus_science_city,Science City,bus_topsia_more,Topsia More,2.12,7.4,osrm_map_exact
+SEG_00710,bus_24a_1,0,7,8,bus_topsia_more,Topsia More,bus_4no_bridge,4no. Bridge,0.86,2.5,osrm_map_partitioned
+SEG_00711,bus_24a_1,0,8,9,bus_4no_bridge,4no. Bridge,bus_chittaranjan_hospital,Chittaranjan Hospital,0.86,2.5,osrm_map_partitioned
+SEG_00712,bus_24a_1,0,9,10,bus_chittaranjan_hospital,Chittaranjan Hospital,bus_c_i_t_road,C.I.T. Road,0.86,2.5,osrm_map_partitioned
+SEG_00713,bus_24a_1,0,10,11,bus_c_i_t_road,C.I.T. Road,bus_moulali_more,Moulali More,1.37,3.8,osrm_map_partitioned
+SEG_00714,bus_24a_1,0,11,12,bus_moulali_more,Moulali More,bus_wellington,Wellington,1.37,3.8,osrm_map_partitioned
+SEG_00715,bus_24a_1,0,12,13,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00716,bus_24a_1,0,13,14,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.3,osrm_map_partitioned
+SEG_00717,bus_24a_1,0,14,15,bus_esplanade,Esplanade,bus_dalhousie,Dalhousie,1.29,4.0,osrm_map_exact
+SEG_00718,bus_24a_1,0,15,16,bus_dalhousie,Dalhousie,bus_barabazar,Barabazar,2.84,7.4,osrm_map_exact
+SEG_00719,bus_24a_1,0,16,17,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.94,10.7,osrm_map_exact
+SEG_00720,bus_24a_1,0,17,18,bus_howrah_station,Howrah Station,bus_howrah_fire_station,Howrah Fire Station,1.56,4.8,terminal_corridor_estimated
+SEG_00721,bus_253,0,1,2,bus_basirhat,Basirhat,bus_trimohini,Trimohini,4.02,7.7,osrm_map_partitioned
+SEG_00722,bus_253,0,2,3,bus_trimohini,Trimohini,bus_kholapota,Kholapota,4.02,7.8,osrm_map_partitioned
+SEG_00723,bus_253,0,3,4,bus_kholapota,Kholapota,bus_gopalpur,Gopalpur,3.44,6.7,osrm_map_partitioned
+SEG_00724,bus_253,0,4,5,bus_gopalpur,Gopalpur,bus_matia_bridge,Matia Bridge,3.44,6.7,osrm_map_partitioned
+SEG_00725,bus_253,0,5,6,bus_matia_bridge,Matia Bridge,bus_swarupnagar_2,Swarupnagar,3.44,6.7,osrm_map_partitioned
+SEG_00726,bus_253,0,6,7,bus_swarupnagar_2,Swarupnagar,bus_berachampa,Berachampa,6.04,13.5,osrm_map_exact
+SEG_00727,bus_253,0,7,8,bus_berachampa,Berachampa,bus_deganga_2,Deganga,3.31,8.5,osrm_map_exact
+SEG_00728,bus_253,0,8,9,bus_deganga_2,Deganga,bus_kartickpur,Kartickpur,2.5,4.2,osrm_map_partitioned
+SEG_00729,bus_253,0,9,10,bus_kartickpur,Kartickpur,bus_beleghata_2,Beleghata,2.5,4.1,osrm_map_partitioned
+SEG_00730,bus_253,0,10,11,bus_beleghata_2,Beleghata,bus_golabari_more,Golabari More,2.5,4.2,osrm_map_partitioned
+SEG_00731,bus_253,0,11,12,bus_golabari_more,Golabari More,bus_goakhali_more,Goakhali More,2.5,4.2,osrm_map_partitioned
+SEG_00732,bus_253,0,12,13,bus_goakhali_more,Goakhali More,bus_kadambagachi,Kadambagachi,2.5,4.2,osrm_map_partitioned
+SEG_00733,bus_253,0,13,14,bus_kadambagachi,Kadambagachi,bus_kazipara_depot,Kazipara Depot,3.29,6.1,osrm_map_partitioned
+SEG_00734,bus_253,0,14,15,bus_kazipara_depot,Kazipara Depot,bus_chapadali_more,Chapadali More,3.29,6.1,osrm_map_partitioned
+SEG_00735,bus_253,0,15,16,bus_chapadali_more,Chapadali More,bus_madhyamgram,Madhyamgram,3.29,6.2,osrm_map_partitioned
+SEG_00736,bus_253,0,16,17,bus_madhyamgram,Madhyamgram,bus_doltala_more,Doltala More,1.64,4.5,osrm_map_partitioned
+SEG_00737,bus_253,0,17,18,bus_doltala_more,Doltala More,bus_b_t_college,B.T. College,1.64,4.5,osrm_map_partitioned
+SEG_00738,bus_253,0,18,19,bus_b_t_college,B.T. College,bus_michael_nagar,Michael Nagar,1.64,4.6,osrm_map_partitioned
+SEG_00739,bus_253,0,19,20,bus_michael_nagar,Michael Nagar,bus_birati_more,Birati More,2.65,7.7,osrm_map_exact
+SEG_00740,bus_253,0,20,21,bus_birati_more,Birati More,bus_airport_3no,Airport 3no,1.94,4.9,osrm_map_partitioned
+SEG_00741,bus_253,0,21,22,bus_airport_3no,Airport 3no,bus_airport_1no,Airport 1no,1.94,4.9,osrm_map_partitioned
+SEG_00742,bus_253,0,22,23,bus_airport_1no,Airport 1no,bus_kaikhali,Kaikhali,0.9,2.3,osrm_map_exact
+SEG_00743,bus_253,0,23,24,bus_kaikhali,Kaikhali,bus_haldirams,Haldirams,4.39,11.5,osrm_map_exact
+SEG_00744,bus_253,0,24,25,bus_haldirams,Haldirams,bus_baguiati,Baguiati,7.19,16.1,osrm_map_exact
+SEG_00745,bus_253,0,25,26,bus_baguiati,Baguiati,bus_kestopur,Kestopur,5.84,13.6,osrm_map_exact
+SEG_00746,bus_253,0,26,27,bus_kestopur,Kestopur,bus_dumdum_park,Dumdum Park,6.0,13.6,osrm_map_exact
+SEG_00747,bus_253,0,27,28,bus_dumdum_park,Dumdum Park,bus_laketown,Laketown,1.46,4.0,osrm_map_exact
+SEG_00748,bus_253,0,28,29,bus_laketown,Laketown,bus_sreebhumi,Sreebhumi,4.15,11.2,osrm_map_exact
+SEG_00749,bus_253,0,29,30,bus_sreebhumi,Sreebhumi,bus_ultadanga,Ultadanga,3.64,9.0,osrm_map_exact
+SEG_00750,bus_253,0,30,31,bus_ultadanga,Ultadanga,bus_kankurgachi,Kankurgachi,2.57,6.4,osrm_map_exact
+SEG_00751,bus_253,0,31,32,bus_kankurgachi,Kankurgachi,bus_phoolbagan,Phoolbagan,1.2,2.8,osrm_map_exact
+SEG_00752,bus_253,0,32,33,bus_phoolbagan,Phoolbagan,bus_beleghata_2,Beleghata,1.56,3.8,osrm_map_partitioned
+SEG_00753,bus_253,0,33,34,bus_beleghata_2,Beleghata,bus_sealdah_station,Sealdah Station,1.56,3.9,osrm_map_partitioned
+SEG_00754,bus_253,0,34,35,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.97,3.4,osrm_map_partitioned
+SEG_00755,bus_253,0,35,36,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.97,3.4,osrm_map_partitioned
+SEG_00756,bus_253,0,36,37,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.97,3.4,osrm_map_partitioned
+SEG_00757,bus_253,0,37,38,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.97,3.4,osrm_map_partitioned
+SEG_00758,bus_259,0,1,2,bus_akta_bazar,Akta Bazar,bus_akra_station,Akra Station,1.64,4.5,terminal_corridor_estimated
+SEG_00759,bus_259,0,2,3,bus_akra_station,Akra Station,bus_dakghar,Dakghar,1.08,3.0,osrm_map_partitioned
+SEG_00760,bus_259,0,3,4,bus_dakghar,Dakghar,bus_mollargate,Mollargate,1.08,2.9,osrm_map_partitioned
+SEG_00761,bus_259,0,4,5,bus_mollargate,Mollargate,bus_rampur_quarter,Rampur Quarter,1.08,3.0,osrm_map_partitioned
+SEG_00762,bus_259,0,5,6,bus_rampur_quarter,Rampur Quarter,bus_s_m_nagar,S.M. Nagar,1.08,2.9,osrm_map_partitioned
+SEG_00763,bus_259,0,6,7,bus_s_m_nagar,S.M. Nagar,bus_sarkarpool,Sarkarpool,1.08,3.0,osrm_map_partitioned
+SEG_00764,bus_259,0,7,8,bus_sarkarpool,Sarkarpool,bus_jhinjhira_bazar,Jhinjhira Bazar,1.08,2.9,osrm_map_partitioned
+SEG_00765,bus_259,0,8,9,bus_jhinjhira_bazar,Jhinjhira Bazar,bus_brace_bridge,Brace Bridge,1.2,3.4,osrm_map_exact
+SEG_00766,bus_259,0,9,10,bus_brace_bridge,Brace Bridge,bus_taratala,Taratala,2.5,6.8,osrm_map_exact
+SEG_00767,bus_259,0,10,11,bus_taratala,Taratala,bus_mahjerhat,Mahjerhat,0.82,1.5,osrm_map_partitioned
+SEG_00768,bus_259,0,11,12,bus_mahjerhat,Mahjerhat,bus_mominpore,Mominpore,0.82,1.6,osrm_map_partitioned
+SEG_00769,bus_259,0,12,13,bus_mominpore,Mominpore,bus_ekbalpur,Ekbalpur,3.49,7.2,osrm_map_exact
+SEG_00770,bus_259,0,13,14,bus_ekbalpur,Ekbalpur,bus_kidderpore,Kidderpore,0.21,1.5,osrm_map_exact
+SEG_00771,bus_259,0,14,15,bus_kidderpore,Kidderpore,bus_hastings,Hastings,2.29,7.8,osrm_map_exact
+SEG_00772,bus_259,0,15,16,bus_hastings,Hastings,bus_princep_ghat,Princep Ghat,1.02,4.0,osrm_map_exact
+SEG_00773,bus_259,0,16,17,bus_princep_ghat,Princep Ghat,bus_babughat,Babughat,1.28,4.1,osrm_map_exact
+SEG_00774,bus_259,0,17,18,bus_babughat,Babughat,bus_esplanade,Esplanade,1.74,6.4,osrm_map_exact
+SEG_00775,bus_259,0,18,19,bus_esplanade,Esplanade,bus_barabazar,Barabazar,4.92,10.7,osrm_map_exact
+SEG_00776,bus_259,0,19,20,bus_barabazar,Barabazar,bus_howrah_station,Howrah Station,2.76,9.2,osrm_map_exact
+SEG_00777,bus_260,0,1,2,bus_unitech_gate_1,Unitech Gate 1,bus_narkelbagan,Narkelbagan,1.06,2.0,osrm_map_exact
+SEG_00778,bus_260,0,2,3,bus_narkelbagan,Narkelbagan,bus_axis_mall,Axis Mall,1.5,3.9,osrm_map_exact
+SEG_00779,bus_260,0,3,4,bus_axis_mall,Axis Mall,bus_newtown,Newtown,1.14,4.0,osrm_map_exact
+SEG_00780,bus_260,0,4,5,bus_newtown,Newtown,bus_dlf1,DLF1,0.4,1.7,osrm_map_exact
+SEG_00781,bus_260,0,5,6,bus_dlf1,DLF1,bus_college_more,College More,2.57,6.3,osrm_map_exact
+SEG_00782,bus_260,0,6,7,bus_college_more,College More,bus_wipro_more,Wipro More,1.31,3.2,osrm_map_exact
+SEG_00783,bus_260,0,7,8,bus_wipro_more,Wipro More,bus_karunamoyee,Karunamoyee,1.39,4.1,osrm_map_exact
+SEG_00784,bus_260,0,8,9,bus_karunamoyee,Karunamoyee,bus_bikash_bhawan,Bikash Bhawan,1.69,5.2,osrm_map_exact
+SEG_00785,bus_260,0,9,10,bus_bikash_bhawan,Bikash Bhawan,bus_city_center_1,City Center 1,1.6,4.7,osrm_map_exact
+SEG_00786,bus_260,0,10,11,bus_city_center_1,City Center 1,bus_saltlake_c_a_block,Saltlake C.A. Block,1.32,3.5,osrm_map_partitioned
+SEG_00787,bus_260,0,11,12,bus_saltlake_c_a_block,Saltlake C.A. Block,bus_saltlake_p_n_b,Saltlake P.N.B,1.32,3.6,osrm_map_partitioned
+SEG_00788,bus_260,0,12,13,bus_saltlake_p_n_b,Saltlake P.N.B,bus_ultadanga,Ultadanga,1.32,3.5,osrm_map_partitioned
+SEG_00789,bus_260,0,13,14,bus_ultadanga,Ultadanga,bus_khanna_cinema,Khanna Cinema,0.78,3.7,osrm_map_partitioned
+SEG_00790,bus_260,0,14,15,bus_khanna_cinema,Khanna Cinema,bus_maniktala,Maniktala,0.78,3.7,osrm_map_partitioned
+SEG_00791,bus_260,0,15,16,bus_maniktala,Maniktala,bus_rajabazar,Rajabazar,2.93,9.2,osrm_map_exact
+SEG_00792,bus_260,0,16,17,bus_rajabazar,Rajabazar,bus_sealdah_station,Sealdah Station,1.05,3.6,osrm_map_exact
+SEG_00793,bus_260,0,17,18,bus_sealdah_station,Sealdah Station,bus_moulali_more,Moulali More,0.85,3.4,osrm_map_partitioned
+SEG_00794,bus_260,0,18,19,bus_moulali_more,Moulali More,bus_wellington,Wellington,0.85,3.5,osrm_map_partitioned
+SEG_00795,bus_260,0,19,20,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00796,bus_260,0,20,21,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.2,osrm_map_partitioned
+SEG_00797,bus_260,0,21,22,bus_esplanade,Esplanade,bus_park_street,Park Street,1.31,3.5,osrm_map_exact
+SEG_00798,bus_260,0,22,23,bus_park_street,Park Street,bus_maidan_metro,Maidan Metro,0.62,1.9,osrm_map_exact
+SEG_00799,bus_260,0,23,24,bus_maidan_metro,Maidan Metro,bus_rabindra_sadan,Rabindra Sadan,0.9,2.8,osrm_map_exact
+SEG_00800,bus_260,0,24,25,bus_rabindra_sadan,Rabindra Sadan,bus_p_t_s_more,P.T.S. More,1.92,7.3,osrm_map_exact
+SEG_00801,bus_260,0,25,26,bus_p_t_s_more,P.T.S. More,bus_alipore_zoo,Alipore Zoo,2.0,8.0,osrm_map_exact
+SEG_00802,bus_30a,0,1,2,bus_sinthi,Sinthi,bus_chiria_more,Chiria More,1.56,5.4,osrm_map_exact
+SEG_00803,bus_30a,0,2,3,bus_chiria_more,Chiria More,bus_shyambazar,Shyambazar,2.93,6.7,osrm_map_exact
+SEG_00804,bus_30a,0,3,4,bus_shyambazar,Shyambazar,bus_rajballavpara,Rajballavpara,0.69,2.4,osrm_map_partitioned
+SEG_00805,bus_30a,0,4,5,bus_rajballavpara,Rajballavpara,bus_sovabazar,Sovabazar,0.69,2.3,osrm_map_partitioned
+SEG_00806,bus_30a,0,5,6,bus_sovabazar,Sovabazar,bus_girish_park,Girish Park,1.9,4.6,osrm_map_exact
+SEG_00807,bus_30a,0,6,7,bus_girish_park,Girish Park,bus_m_g_road,M.G. Road,1.47,4.4,osrm_map_exact
+SEG_00808,bus_30a,0,7,8,bus_m_g_road,M.G. Road,bus_central_metro,Central Metro,1.65,4.2,osrm_map_exact
+SEG_00809,bus_30a,0,8,9,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,0.99,3.4,osrm_map_partitioned
+SEG_00810,bus_30a,0,9,10,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.99,3.3,osrm_map_partitioned
+SEG_00811,bus_30b,0,1,2,bus_gouripur,Gouripur,bus_birati_more,Birati More,1.57,5.1,terminal_corridor_estimated
+SEG_00812,bus_30b,0,2,3,bus_birati_more,Birati More,bus_airport_3no,Airport 3no,1.94,5.0,osrm_map_partitioned
+SEG_00813,bus_30b,0,3,4,bus_airport_3no,Airport 3no,bus_airport_1no,Airport 1no,1.94,4.9,osrm_map_partitioned
+SEG_00814,bus_30b,0,4,5,bus_airport_1no,Airport 1no,bus_central_jail,Central Jail,3.46,10.3,osrm_map_exact
+SEG_00815,bus_30b,0,5,6,bus_central_jail,Central Jail,bus_nagerbazar,Nagerbazar,1.57,4.8,osrm_map_exact
+SEG_00816,bus_30b,0,6,7,bus_nagerbazar,Nagerbazar,bus_diamond_plaza,Diamond Plaza,0.86,3.0,osrm_map_exact
+SEG_00817,bus_30b,0,7,8,bus_diamond_plaza,Diamond Plaza,bus_bangur_avenue,Bangur Avenue,0.99,3.5,osrm_map_exact
+SEG_00818,bus_30b,0,8,9,bus_bangur_avenue,Bangur Avenue,bus_kalindi_more,Kalindi More,1.48,5.5,osrm_map_exact
+SEG_00819,bus_30b,0,9,10,bus_kalindi_more,Kalindi More,bus_patipukur,Patipukur,1.32,5.8,osrm_map_exact
+SEG_00820,bus_30b,0,10,11,bus_patipukur,Patipukur,bus_belgachia,Belgachia,1.5,5.7,osrm_map_exact
+SEG_00821,bus_30b,0,11,12,bus_belgachia,Belgachia,bus_r_g_kar_hospital,R.G.Kar Hospital,2.13,7.4,osrm_map_exact
+SEG_00822,bus_30b,0,12,13,bus_r_g_kar_hospital,R.G.Kar Hospital,bus_shyambazar,Shyambazar,1.01,3.9,osrm_map_exact
+SEG_00823,bus_30b,0,13,14,bus_shyambazar,Shyambazar,bus_khanna_cinema,Khanna Cinema,1.35,4.3,osrm_map_partitioned
+SEG_00824,bus_30b,0,14,15,bus_khanna_cinema,Khanna Cinema,bus_maniktala,Maniktala,1.35,4.3,osrm_map_partitioned
+SEG_00825,bus_30b,0,15,16,bus_maniktala,Maniktala,bus_rajabazar,Rajabazar,2.93,9.3,osrm_map_exact
+SEG_00826,bus_30b,0,16,17,bus_rajabazar,Rajabazar,bus_sealdah_station_moulali_more,Sealdah Station Moulali More,1.23,3.7,osrm_map_partitioned
+SEG_00827,bus_30b,0,17,18,bus_sealdah_station_moulali_more,Sealdah Station Moulali More,bus_wellington,Wellington,1.23,3.8,osrm_map_partitioned
+SEG_00828,bus_30b,0,18,19,bus_wellington,Wellington,bus_chandni_market,Chandni Market,0.82,3.3,osrm_map_partitioned
+SEG_00829,bus_30b,0,19,20,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,0.82,3.3,osrm_map_partitioned
+SEG_00830,bus_30b,0,20,21,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
+SEG_00831,bus_30c,0,1,2,bus_hatiara,Hatiara,bus_hela_battala,Hela Battala,1.18,3.3,osrm_map_partitioned
+SEG_00832,bus_30c,0,2,3,bus_hela_battala,Hela Battala,bus_jyangra,Jyangra,1.18,3.4,osrm_map_partitioned
+SEG_00833,bus_30c,0,3,4,bus_jyangra,Jyangra,bus_ashwini_nagar,Ashwini Nagar,2.12,4.7,osrm_map_partitioned
+SEG_00834,bus_30c,0,4,5,bus_ashwini_nagar,Ashwini Nagar,bus_baguiati,Baguiati,2.12,4.7,osrm_map_partitioned
+SEG_00835,bus_30c,0,5,6,bus_baguiati,Baguiati,bus_kestopur,Kestopur,5.84,13.5,osrm_map_exact
+SEG_00836,bus_30c,0,6,7,bus_kestopur,Kestopur,bus_dumdum_park,Dumdum Park,6.0,13.7,osrm_map_exact
+SEG_00837,bus_30c,0,7,8,bus_dumdum_park,Dumdum Park,bus_laketown,Laketown,1.46,4.0,osrm_map_exact
+SEG_00838,bus_30c,0,8,9,bus_laketown,Laketown,bus_kalindi_more,Kalindi More,5.91,15.5,osrm_map_exact
+SEG_00839,bus_30c,0,9,10,bus_kalindi_more,Kalindi More,bus_patipukur,Patipukur,1.32,5.7,osrm_map_exact
+SEG_00840,bus_30c,0,10,11,bus_patipukur,Patipukur,bus_belgachia,Belgachia,1.5,5.7,osrm_map_exact
+SEG_00841,bus_30c,0,11,12,bus_belgachia,Belgachia,bus_r_g_kar_hospital,R.G.Kar Hospital,2.13,7.5,osrm_map_exact
+SEG_00842,bus_30c,0,12,13,bus_r_g_kar_hospital,R.G.Kar Hospital,bus_shyambazar,Shyambazar,1.01,3.9,osrm_map_exact
+SEG_00843,bus_30c,0,13,14,bus_shyambazar,Shyambazar,bus_rajballavpara,Rajballavpara,0.69,2.3,osrm_map_partitioned
+SEG_00844,bus_30c,0,14,15,bus_rajballavpara,Rajballavpara,bus_sovabazar,Sovabazar,0.69,2.3,osrm_map_partitioned
+SEG_00845,bus_30c,0,15,16,bus_sovabazar,Sovabazar,bus_girish_park,Girish Park,1.9,4.6,osrm_map_exact
+SEG_00846,bus_30c,0,16,17,bus_girish_park,Girish Park,bus_m_g_road,M.G. Road,1.47,4.4,osrm_map_exact
+SEG_00847,bus_30c,0,17,18,bus_m_g_road,M.G. Road,bus_central_metro,Central Metro,1.65,4.2,osrm_map_exact
+SEG_00848,bus_30c,0,18,19,bus_central_metro,Central Metro,bus_chandni_market,Chandni Market,1.01,3.9,osrm_map_partitioned
+SEG_00849,bus_30c,0,19,20,bus_chandni_market,Chandni Market,bus_esplanade,Esplanade,1.01,3.8,osrm_map_partitioned
+SEG_00850,bus_30c,0,20,21,bus_esplanade,Esplanade,bus_babughat,Babughat,2.03,5.6,osrm_map_exact
