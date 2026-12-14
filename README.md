@@ -134,3 +134,19 @@ Open **`http://127.0.0.1:8000/docs`** in a browser to submit live commuter reque
 - **Technical Manuscript & Testing Reports:** `Project Report.docx`, `Validation and Testing.docx`, `SYSTEM_IMPLEMENTATION_REPORT.docx`
 - **Planning & Architecture Notes:** `PROJECT_SYNOPSIS.md`, `PROJECT_IMPLEMENTATION_PLAN.md`, `MODEL_AND_DECISION_ENGINE_PLAN.md`
 - **Visual Storyboards & Narrated Demos:** `PRESENTATION_DEMO.html`, `DEMO_SIMPLE_WITH_AUDIO.pptx`, `DEMO_TECHNICAL_WITH_AUDIO.pptx`, `VIRTUAL_DEMO_WITH_AUDIO.pptx`
+
+---
+
+## Data Attribution & Credits
+
+The base Kolkata bus route and stop network backbone in this project (`routes.csv`, `stops.csv`, `route_stops.csv`, and `stop_aliases.csv`) is derived from the **`data/bus/`** dataset of **[arkodeepg/calcutta-transport](https://github.com/arkodeepg/calcutta-transport)**, made available under the **[Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**.
+
+### What Was Adapted & Extended Locally
+- **`stop_aliases.csv`** (`25` aliases) and base bus topology (`data/bus/routes.csv`, `data/bus/stops.csv`, `data/bus/route_stops.csv`) originate from `arkodeepg/calcutta-transport`.
+- Built upon upstream data locally by enriching `route_stops.csv` with precomputed/estimated OSRM stop-to-stop road distances and travel times (`scripts/enrich_route_stops_from_osrm.py`), integrating `15` expanded Esplanade/IT Park routes via `scripts/integrate_newdata.py` (`603` $\rightarrow$ `618` total routes across `2,373` stops and `23,908` directed stop legs), and pairing with primary commuter survey priors (`400` responses) and DRT operational datasets (`datasets/*.csv`).
+
+### Upstream Sources Credited by `calcutta-transport`
+- **Bus Route Catalogues:** **Kolkata Bus-O-Pedia Foundation** (private & government route catalogues) and **West Bengal Transport Corporation (WBTC)** (`wbtconline.in` city bus routes).
+- **Maps, Coordinates & Place Names:** **© OpenStreetMap contributors** ([ODbL 1.0](https://www.openstreetmap.org/copyright), accessed via Overpass API, Nominatim, and Geofabrik), **GeoNames** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), **Wikidata** ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)), and **Wikipedia contributors** ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), place alias facts).
+- **Road Routing Service:** **FOSSGIS OSRM Routing Service** (`routing.openstreetmap.de`, OpenStreetMap data) used for road leg geometry and stop-to-stop travel distance/time caching.
+
