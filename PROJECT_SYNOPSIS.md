@@ -4,7 +4,7 @@
 
 **Project Type:** Demand-Responsive Transit Decision Support System  
 **Core Theme:** Live passenger demand, feasibility analysis, detour estimation, and operator-assisted allocation  
-**Primary Focus Area:** **Esplanade Bus Stop (`bus_esplanade`, 22.56503°N, 88.35072°E — hub of 233 Kolkata bus routes)**  
+**Primary Focus Area:** **Esplanade Bus Stop (`bus_esplanade`, 22.56503°N, 88.35072°E — hub of 246 Kolkata bus routes across a 618-route, 2,373-stop catalog)**  
 **Prepared For:** Academic Project Synopsis
 
 ---
@@ -44,7 +44,7 @@ The core problem is that passenger demand is dynamic, but public bus allocation 
 
 ## 5. Scope of the Project
 
-The scope of the project covers **all 233 Kolkata bus routes crossing or starting from Esplanade Bus Stop (`bus_esplanade`)** (within the broader 605-route network), with an emphasis on dynamic multi-route feasibility, multi-bus sizing, and split-route allocation rather than complete real-time vehicle tracking. *(Specific routes such as Route 78 or Route 3 are used purely as illustrative examples; the engine evaluates all feasible Esplanade corridors uniformly.)* The system assumes that route sequences, stop-to-stop segments, and capacity profiles are known in advance (`routes.csv`, `route_stops.csv`, `stops.csv`, `stop_aliases.csv`, `stop_to_stop_segments.csv`). It also assumes that occupancy is time-dependent, with **office hours** treated as near-full occupancy (`93–99%`) and **normal hours** treated as very low occupancy (`1–2%` baseline). The project is therefore suitable for operator-assisted route recommendation and bus sizing, not for automatic bus control.
+The scope of the project covers **all 246 Kolkata bus routes crossing or starting from Esplanade Bus Stop (`bus_esplanade`)** (within the broader `618`-route, `2,373`-stop, `23,908`-leg network), with an emphasis on dynamic multi-route feasibility, multi-bus sizing, split-route allocation, and peak depot relief-bus advisories rather than automatic GPS preemption. *(Specific routes such as Route 78 or Route 3 are used purely as illustrative examples; the engine evaluates all feasible Esplanade corridors uniformly.)* The system assumes that route sequences, stop-to-stop segments, and capacity profiles are known in advance (`routes.csv`, `route_stops.csv`, `stops.csv`, `stop_aliases.csv`, `stop_to_stop_segments.csv`). It also assumes that occupancy is time-dependent, with **office hours** treated as near-full occupancy (`93–99%`) and **normal hours** treated as very low occupancy (`1–2%` baseline, `1–6%` range). The project is therefore suitable for operator-assisted route recommendation and bus sizing, not for automatic bus control.
 
 ---
 
@@ -59,7 +59,7 @@ If feasible, the system sends a **Stage-1 notification** to the operator and pas
 ```mermaid
 flowchart LR
     P["Passengers (Mobile / Web App)"] -->|"Live request: source, dest, pax, preferred time (Office/Normal)"| SYS["Hybrid DRT Decision-Support Engine"]
-    RDB["Static Kolkata Route Backbone (Esplanade Hub: 233 Routes)"] -->|"Route order & stop-to-stop segments"| SYS
+    RDB["Static Kolkata Route Backbone (Esplanade Hub: 246 / 618 Routes)"] -->|"Route order & stop-to-stop segments"| SYS
     OCC["Occupancy Profiles (Office ~100% vs Normal 1-2%)"] -->|"Time-slot seat headroom"| SYS
     SYS -->|"Stage 1: Route feasible & Bus 78 contacted"| P
     SYS -->|"Feasibility, detour cost & buses needed"| OP["Bus Operators / Owners Dashboard"]
@@ -104,7 +104,7 @@ flowchart TB
         NS["Two-Stage Notification Service"]
     end
 
-    subgraph Backend["Application & Engine Layer (FastAPI / Flask)"]
+    subgraph Backend["Application & Engine Layer (FastAPI — 9 REST Endpoints + 5-Min SLA)"]
         API["REST API Router"]
         AGG["Validation, Alias & Clustering Service"]
         FEA["Feasibility, Bus Sizing & Candidate Ranking"]
@@ -113,13 +113,13 @@ flowchart TB
         LOG["Decision History & Adaptive Learning"]
     end
 
-    subgraph ML["AI / ML Analytics Layer (Python)"]
-        M_DS["Demand Scoring Model (XGBoost / RF)"]
-        M_FP["Feasibility & Impact Models (LightGBM / Sklearn)"]
-        M_DR["Detour Regression & Route Ranker"]
+    subgraph ML["AI / ML Analytics Layer (Python — 83 -> 36 Selected Features)"]
+        M_DS["Demand Scoring Model (XGBRegressor / LogReg)"]
+        M_FP["Feasibility & Impact Models (LogReg / RandomForest)"]
+        M_DR["Detour Regression (Ridge) & Route Ranker (LogReg)"]
     end
 
-    subgraph Data["Data Persistence Layer (PostgreSQL / MySQL)"]
+    subgraph Data["Data Persistence Layer (14-Table SQLite DB / PostgreSQL-ready)"]
         RM["Route Master, Stops, Aliases & Segments"]
         OPR["Requests, Clusters, Feasibility & Detours"]
         HIST["Operator Decisions & Historical Demand"]
@@ -170,9 +170,9 @@ The project combines **4 existing static Kolkata route backbone files** with **1
 | # | Dataset Name | Workspace File | Records | Columns | Primary Key | Role in System |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
 | 1 | **Passenger Request Dataset** | `datasets/passenger_requests.csv` | **1,013** | 16 | `request_id` | Zero-duplicate live requests (source, dest, pax, preferred detour time, Office/Normal flag; **459** Esplanade-linked) |
-| 2 | **Route Master & Stop Sequence** | `routes.csv`, `route_stops.csv`, `stops.csv`, `stop_aliases.csv` | **605** routes / **23,688** links / **2,362** stops / **25** aliases | — | `route_id` / `stop_id` | Static Kolkata bus route topology with real OpenStreetMap OSRM stop distances & bus travel times |
+| 2 | **Route Master & Stop Sequence** | `routes.csv`, `route_stops.csv`, `stops.csv`, `stop_aliases.csv` | **618** routes / **23,908** links / **2,373** stops / **25** aliases | — | `route_id` / `stop_id` | Static Kolkata bus route topology with real OpenStreetMap OSRM stop distances & bus travel times |
 | 3 | **Stop-to-Stop Segment Dataset** | `datasets/stop_to_stop_segments.csv` | **850** | 12 | `segment_id` | Consecutive stop pairs with real OSRM map distance (km) and bus travel time (min) |
-| 4 | **Static Route and Capacity Profile** | `datasets/static_route_capacity_profiles.csv` | **605** | 21 | `profile_route_id` | Seating/total capacity, bus number, schedule profile, OSRM route length, and time across all 605 routes |
+| 4 | **Static Route and Capacity Profile** | `datasets/static_route_capacity_profiles.csv` | **618** | 31 | `profile_route_id` | Seating/total capacity, bus number, arterial class, OSRM route length, and time across all 618 routes |
 | 5 | **Occupancy Profile Dataset** | `datasets/occupancy_profiles.csv` | **480** | 13 | `profile_id` | Time-slot load assumptions across 40 routes (`93–99%` office hours vs. `1–6%` normal hours, `1–2%` baseline) |
 | 6 | **Demand Cluster Dataset** | `datasets/demand_clusters.csv` | **450** | 17 | `cluster_id` | Aggregated corridor-window clusters (**202** Esplanade-linked) with `destination_breakdown` & score |
 | 7 | **Feasibility Output Dataset** | `datasets/feasibility_results.csv` | **726** | 21 | `feasibility_id` | Feasibility checks (`Feasible`: 455, `Not Feasible`: 271), `buses_needed_estimate`, Stage-1 msg |
@@ -383,9 +383,9 @@ Upon operator confirmation, passengers receive the **Stage-2 allotment message**
 
 ## 14. Technology Stack
 
-- **Frontend:** React / Next.js or Flutter (Passenger Request App + Operator Approval Dashboard)
-- **Backend:** Python FastAPI (or Flask) for REST APIs, two-stage notifications, and model inference
-- **Database:** PostgreSQL (or MySQL)
+- **Frontend:** Interactive FastAPI Swagger UI (`/docs`) + Visual Storyboards (`PRESENTATION_DEMO.html`, `*.pptx`) *(React / Flutter optional next phase)*
+- **Backend:** Python FastAPI (`backend/app.py` — `9` REST endpoints, two-stage notifications, `5`-min SLA check, auto-retraining hook)
+- **Database:** SQLite 3 (`engine/storage.py` — `14` relational tables: `13` seeded domain tables + `notifications`; PostgreSQL-ready)
 - **Machine Learning & Data:** `pandas`, `numpy`, `scikit-learn`, `xgboost`, `lightgbm`
 - **Route Utilities:** OpenStreetMap / OSRM / precomputed `stop_to_stop_segments.csv`
 - **Deployment:** Docker containers behind an HTTPS reverse proxy

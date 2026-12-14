@@ -6,7 +6,7 @@
 
 ## 1. Purpose & Engineering Scope
 
-This document translates [full_project_implementation_document.docx](file:///d:/VS%20CODE/Final%20year%20Project/full_project_implementation_document.docx) and the 10-step operational workflow into an executable engineering blueprint covering **all 233 Kolkata bus routes crossing or starting from Esplanade Bus Stop (`bus_esplanade`, 22.56503°N, 88.35072°E)** (with Route 78 / Route 3 used purely as illustrative sample cases). It defines the workspace layout, technology stack, relational database schema, behavioral & structural diagrams, ML training pipeline, two-stage notification protocol, dynamic multi-bus and split-route allocation logic, REST APIs, testing matrix, deployment topology, and phased roadmap.
+This document translates [full_project_implementation_document.docx](file:///d:/VS%20CODE/Final%20year%20Project/full_project_implementation_document.docx) and the operational workflow into an executed engineering blueprint covering **all 246 Kolkata bus routes crossing or starting from Esplanade Bus Stop (`bus_esplanade`, 22.56503°N, 88.35072°E)** across the `618`-route, `2,373`-stop catalog (with Route 78 / Route 3 used purely as illustrative sample cases). It defines the workspace layout, technology stack, `14`-table SQLite database schema, behavioral & structural diagrams, feature selection & ML training pipeline, two-stage notification & `5`-min SLA protocol, dynamic multi-bus / split-route / depot relief-bus logic, `9` FastAPI endpoints, and `18`-test verification suite.
 
 ---
 
@@ -14,19 +14,19 @@ This document translates [full_project_implementation_document.docx](file:///d:/
 
 ```text
 Final year Project/
-├── routes.csv                                  # 605 static Kolkata routes (incl. bus_78, bus_ac20, bus_3)
-├── route_stops.csv                             # 23,688 ordered route-stop links with OSRM map distances & times
-├── stops.csv                                   # 2,362 stop definitions & coordinates
+├── routes.csv                                  # 618 static Kolkata routes (246 Esplanade hub, incl. IT/Express additions)
+├── route_stops.csv                             # 23,908 ordered route-stop links with OSRM map distances & times
+├── stops.csv                                   # 2,373 stop definitions & coordinates
 ├── stop_aliases.csv                            # 25 canonical stop-alias mappings
 ├── full_project_implementation_document.docx   # Base specification document
 ├── PROJECT_SYNOPSIS.md                         # Executive synopsis & core diagrams
 ├── PROJECT_IMPLEMENTATION_PLAN.md              # Engineering plan & behavioral diagrams
 ├── MODEL_AND_DECISION_ENGINE_PLAN.md           # Decision engine & ML specification
 ├── requirements.txt                            # Pinned runtime & ML dependencies
-├── datasets/                                   # 10 operational & survey datasets (400-1,013 rows each)
-│   ├── stop_to_stop_segments.csv               # 850 consecutive OSRM map stop-to-stop segments
+├── datasets/                                   # 10 zero-duplicate datasets (400-1,013 rows each)
+│   ├── stop_to_stop_segments.csv               # 850 consecutive OSRM map stop-to-stop segments (48 routes)
 │   ├── passenger_requests.csv                  # 1,013 zero-duplicate rows (459 Esplanade-linked)
-│   ├── static_route_capacity_profiles.csv      # 605 rows (OSRM map totals)
+│   ├── static_route_capacity_profiles.csv      # 618 rows (OSRM map totals & arterial classes)
 │   ├── occupancy_profiles.csv                  # 480 rows
 │   ├── demand_clusters.csv                     # 450 rows (202 Esplanade-linked)
 │   ├── feasibility_results.csv                 # 726 rows
@@ -34,11 +34,11 @@ Final year Project/
 │   ├── operator_decisions.csv                  # 450 rows
 │   ├── historical_demand.csv                   # 433 rows
 │   └── commuter_survey_responses.csv           # 400 rows (aligned to Google Form survey schema)
-├── ml_pipeline/                                # Preprocessing, feature selection, 5-fold CV & retrain
-├── engine/                                     # Core decision engine, rolling horizon & SQLite store
-├── backend/                                    # FastAPI REST service (7 endpoints)
-├── artifacts/                                  # Versioned .joblib models, feature reports & metrics
-├── tests/                                      # Pytest verification suite (10 passing tests)
+├── ml_pipeline/                                # Preprocessing, feature selection (83->36), 5-fold CV & retrain
+├── engine/                                     # Core decision engine, rolling horizon & 14-table SQLite store
+├── backend/                                    # FastAPI REST service (9 endpoints + SLA + auto-retrain)
+├── artifacts/v1/                               # Serialized .joblib models, selected_features & metrics_report
+├── tests/                                      # Pytest verification suite (18 passing tests)
 └── scripts/
     ├── fetch_osrm_distances.py                 # Real OpenStreetMap (OSRM) route & detour fetcher
     ├── enrich_route_stops_from_osrm.py         # Populates route_stops.csv with OSRM distances & bus times
@@ -55,8 +55,8 @@ Final year Project/
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Backend API** | Python 3.11+, FastAPI, Pydantic, Uvicorn | Low-latency REST APIs, two-stage notification triggers, and operator endpoints |
-| **Database** | PostgreSQL 15+ (or MySQL 8+) + SQLAlchemy | Relational persistence across all 11 core tables with strict FK integrity |
+| **Backend API** | Python 3.11+, FastAPI, Pydantic, Uvicorn | `9` REST API endpoints (`/requests`, `/recommendations`, `/decisions`, `/check-sla`, `/analytics`, `/health`) |
+| **Database** | SQLite 3 (`engine/storage.py`, PostgreSQL-ready) | Relational persistence across **14 tables** (`13` seeded domain tables + `notifications` event table) with live EMA priors & FK integrity |
 | **AI / Analytics** | Pandas, NumPy, Scikit-Learn, XGBoost / LightGBM, Joblib | Cleaning, multi-destination clustering, demand scoring, detour regression, adaptive retraining |
 | **Passenger UI** | React / Next.js (or Flutter Web/Mobile) | Live trip submission (including Office vs. Normal detour time) and Stage-1/Stage-2 alerts |
 | **Operator Dashboard** | React + Tailwind + Leaflet / Recharts | Ranked detour queue, bus-count calculator (`2x Route 78` or `1x 78 + 1x 3`), final approval controls |
@@ -77,9 +77,9 @@ sequenceDiagram
     participant VAL as Normalizer & Validator
     participant CLU as Clustering & Demand Scorer
     participant FEA as Feasibility & Bus Sizing Engine
-    participant DB as PostgreSQL DB
+    participant DB as SQLite 14-Table DB
     actor OP as Bus Operators (All Esplanade Routes)
-    participant OUI as Operator Dashboard
+    participant OUI as Operator Dashboard / SLA
 
     P->>UI: Submit live request (Esplanade to Destinations D1..Dk + Office/Normal time)
     UI->>API: POST /api/v1/requests
@@ -94,7 +94,7 @@ sequenceDiagram
         API->>DB: Save request_status = pending
         API->>CLU: Aggregate source-to-multi-destination demand and score priority
         CLU->>DB: Upsert demand_clusters (destination_breakdown, demand_score)
-        CLU->>FEA: Evaluate all feasible Esplanade routes (233 routes crossing/starting at Esplanade)
+        CLU->>FEA: Evaluate all feasible Esplanade routes (246 routes crossing/starting at Esplanade)
         FEA->>DB: Fetch static_route_capacity_profiles and occupancy_profiles
         FEA->>FEA: Check Office (~100%) vs Normal (1-2%) load, OSRM detour cost & split-route options
         FEA->>DB: Save feasibility_results and detour_costs
@@ -217,10 +217,10 @@ flowchart TB
     GW --> API["FastAPI Backend Service (Uvicorn Workers)"]
     API --> WORKER["ML & Adaptive Learning Worker (Scikit-Learn / XGBoost)"]
     API --> NOTIF["Two-Stage Push / SMS Notification Worker"]
-    API --> PG[("Managed PostgreSQL Database")]
-    WORKER --> PG
-    WORKER --> REG["Versioned Model Artifact Store (joblib / MLflow)"]
-    PG --> RETRAIN["Scheduled Adaptive Retraining Job"]
+    API --> SQL[("14-Table SQLite DB (PostgreSQL-ready)")]
+    WORKER --> SQL
+    WORKER --> REG["Versioned Model Artifact Store (artifacts/v1 & v1_revK)"]
+    SQL --> RETRAIN["50-Decision Auto-Retraining Pipeline (6 Gates)"]
     RETRAIN --> REG
 ```
 
@@ -256,20 +256,23 @@ All 12 tables (the 11 core tables from [full_project_implementation_document.doc
 | 11 | `operator_decisions` | `decision_id` | `cluster_id`, `feasibility_id` | `datasets/operator_decisions.csv` |
 | 12 | `historical_demand` | `history_id` | `source_stop_id`, `destination_stop_id`, `recommended_route_id` | `datasets/historical_demand.csv` |
 | 13 | `commuter_survey_responses` | `response_id` | — | `datasets/commuter_survey_responses.csv` (Google Form schema) |
+| 14 | `notifications` | `notification_id` | `cluster_id`, `request_id` | Stage-1 Contact, SLA Escalation & Stage-2 Allotment event stream |
 
 ---
 
-## 6. REST API Endpoints Blueprint
+## 6. REST API Endpoints Blueprint (`backend/app.py` — 9 Implemented Endpoints)
 
 | Method | Endpoint | Responsibility |
 | :--- | :--- | :--- |
+| `GET` | `/api/v1/health` | Report total routes (`618`), Esplanade routes (`246`), and row counts across all 14 SQLite tables |
 | `GET` | `/api/v1/stops/search?q=...` | Autocomplete stops using canonical names + `stop_aliases.csv` |
-| `POST` | `/api/v1/requests` | Submit live request (`source`, `destination`, `passengers`, `preferred_detour_time`, `office_or_normal_time`) |
-| `GET` | `/api/v1/requests/{request_id}` | Fetch live status, Stage-1 contact alert, and Stage-2 allotment confirmation |
-| `POST` | `/api/v1/pipeline/cluster-and-evaluate` | Group requests by source/window, compute feasibility, detour cost, bus count, and fire Stage-1 notifications |
-| `GET` | `/api/v1/operator/recommendations` | Fetch ranked pending recommendations (`allocation_summary`, `buses_needed_estimate`, `destination_breakdown`) |
-| `POST` | `/api/v1/operator/decisions` | Record `Approved`, `Modified & Approved` (multi-bus / split-route), or `Rejected`; fire Stage-2 notice & update `historical_demand` |
-| `GET` | `/api/v1/analytics/corridors` | Return recurring OD patterns, office vs. normal acceptance rates, and adaptive learning metrics |
+| `POST` | `/api/v1/requests` | Submit live request (`source`, `destination`, `passengers`, `preferred_detour_time`, `office_or_normal_time`) & trigger Stage-1 alert |
+| `GET` | `/api/v1/requests/{request_id}` | Fetch live status, cluster assignment, operator decision, and Stage-1/Stage-2 notification history |
+| `POST` | `/api/v1/pipeline/cluster-and-evaluate` | Group requests by source/window (with optional DBSCAN feeder merge), compute feasibility, detour cost & fire Stage-1 alerts |
+| `GET` | `/api/v1/operator/recommendations` | Fetch ranked pending recommendations (Single-Route, Split-Route & peak Depot Relief-Bus options) |
+| `POST` | `/api/v1/operator/decisions` | Record `Approved`, `Modified & Approved`, or `Rejected`; fire Stage-2 notice, update SQLite `historical_demand` EMA & trigger auto-retrain at `50` decisions |
+| `POST` | `/api/v1/operator/check-sla` | Escalate unacknowledged operator recommendations beyond `sla_minutes` (`5` min default) to backup option |
+| `GET` | `/api/v1/analytics/corridors` | Return recurring OD patterns, feasibility breakdowns, and approval telemetry |
 
 ---
 

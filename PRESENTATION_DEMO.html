@@ -256,15 +256,15 @@
 
     <div class="grid-4 anim d4">
       <div class="kpi-card">
-        <div class="kpi-val" data-count="605">0</div>
+        <div class="kpi-val" data-count="618">0</div>
         <div class="kpi-lbl">Static Kolkata Bus Routes</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-val" data-count="233">0</div>
+        <div class="kpi-val" data-count="246">0</div>
         <div class="kpi-lbl">Esplanade-Connected Routes</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-val" data-count="23688">0</div>
+        <div class="kpi-val" data-count="23908">0</div>
         <div class="kpi-lbl">OSRM-Enriched Route Stops</div>
       </div>
       <div class="kpi-card">
@@ -331,7 +331,7 @@
   <section class="slide">
     <div>
       <div class="tag anim d1">02 · Primary Focus Hub &amp; Real Map Routing</div>
-      <h2 class="anim d2">Esplanade Bus Stop (233 Routes) &amp; OpenStreetMap OSRM</h2>
+      <h2 class="anim d2">Esplanade Bus Stop (246 Routes) &amp; OpenStreetMap OSRM</h2>
       <p class="subtitle anim d2">Real driving distances &amp; Kolkata bus travel times queried via OSRM across 836 directional routes (0 failures).</p>
     </div>
 
@@ -362,7 +362,7 @@
           <circle cx="210" cy="185" r="16" fill="none" stroke="#38bdf8" stroke-width="2" class="hub-ring"/>
           <circle cx="210" cy="185" r="13" fill="#0ea5e9" stroke="#fff" stroke-width="2.5"/>
           <text x="150" y="216" fill="#fff" font-size="13" font-weight="700">ESPLANADE HUB</text>
-          <text x="148" y="232" fill="#94a3b8" font-size="10.5">(233 Routes · 22.565°N)</text>
+          <text x="148" y="232" fill="#94a3b8" font-size="10.5">(246 Routes · 22.565°N)</text>
 
           <!-- Peripheral Nodes -->
           <circle cx="290" cy="35" r="7" fill="#38bdf8"/><text x="302" y="39" fill="#e2e8f0" font-size="11.5">Sodepur / Barrackpore (30.99 km)</text>
@@ -407,7 +407,7 @@
       <div class="flow-step"><div class="flow-num">2</div><h4>Stop Validation</h4><p>Alias lookup, pax 1..60, 5-min duplicate guard</p></div>
       <div class="flow-step"><div class="flow-num">3</div><h4>Rolling Horizon</h4><p>30-min moving window + DBSCAN clustering</p></div>
       <div class="flow-step"><div class="flow-num">4</div><h4>Demand Scorer</h4><p>XGBRegressor scores priority (Low/Med/High)</p></div>
-      <div class="flow-step"><div class="flow-num">5</div><h4>Feasibility Gate</h4><p>Checks all 233 Esplanade routes &amp; occupancy</p></div>
+      <div class="flow-step"><div class="flow-num">5</div><h4>Feasibility Gate</h4><p>Checks all 246 Esplanade routes &amp; occupancy</p></div>
     </div>
     <div class="flow-row anim d4" id="flowRow2">
       <div class="flow-step"><div class="flow-num">6</div><h4>OSRM Detour</h4><p>Extra km, extra min, Ridge cost &amp; Impact class</p></div>
@@ -438,7 +438,7 @@
           <div class="bar-row"><div class="bar-head"><span>passenger_requests.csv</span><span>1,013 rows (0 dups)</span></div><div class="bar-track"><div class="bar-fill" data-width="100"></div></div></div>
           <div class="bar-row"><div class="bar-head"><span>stop_to_stop_segments.csv (OSRM)</span><span>850 rows</span></div><div class="bar-track"><div class="bar-fill" data-width="84"></div></div></div>
           <div class="bar-row"><div class="bar-head"><span>feasibility_results &amp; detour_costs</span><span>726 rows each</span></div><div class="bar-track"><div class="bar-fill" data-width="72"></div></div></div>
-          <div class="bar-row"><div class="bar-head"><span>static_route_capacity_profiles</span><span>605 routes</span></div><div class="bar-track"><div class="bar-fill" data-width="60"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>static_route_capacity_profiles</span><span>618 routes</span></div><div class="bar-track"><div class="bar-fill" data-width="62"></div></div></div>
           <div class="bar-row"><div class="bar-head"><span>occupancy_profiles (40 routes)</span><span>480 rows</span></div><div class="bar-track"><div class="bar-fill" data-width="48"></div></div></div>
           <div class="bar-row"><div class="bar-head"><span>demand_clusters &amp; operator_decisions</span><span>450 rows each</span></div><div class="bar-track"><div class="bar-fill" data-width="45"></div></div></div>
           <div class="bar-row"><div class="bar-head"><span>historical_demand &amp; survey</span><span>433 / 400 rows</span></div><div class="bar-track"><div class="bar-fill" data-width="43"></div></div></div>
@@ -511,7 +511,7 @@
     <div>
       <div class="tag anim d1">06 · Generalized Multi-Route &amp; Rolling Horizon Demo</div>
       <h2 class="anim d2">Live Wave 1 → Wave 2 Re-Optimization &amp; Split-Route Sizing</h2>
-      <p class="subtitle anim d2">Evaluated dynamically across all 233 Esplanade routes—no route-specific hardcoding.</p>
+      <p class="subtitle anim d2">Evaluated dynamically across all 246 Esplanade routes—no route-specific hardcoding.</p>
     </div>
 
     <div class="btn-group anim d3">
@@ -542,7 +542,7 @@
           </div>
           <div class="notif-box stage2" id="waveOpt2" style="display:none;"></div>
         </div>
-        <div class="footer-note"><span id="waveFooter">Evaluates Single-Route Multi-Bus vs Pairwise Split-Route across 233 Esplanade routes</span></div>
+        <div class="footer-note"><span id="waveFooter">Evaluates Single-Route Multi-Bus vs Pairwise Split-Route across 246 Esplanade routes</span></div>
       </div>
     </div>
   </section>
@@ -632,7 +632,7 @@
   <section class="slide">
     <div>
       <div class="tag anim d1">09 · Verification &amp; Future Roadmap</div>
-      <h2 class="anim d2">10/10 Automated Tests Passing · Ready for Next Phase</h2>
+      <h2 class="anim d2">18/18 Automated Tests Passing · Full Decision Support Ready</h2>
       <p class="subtitle anim d2">Complete backend decision intelligence, SQLite persistence, OSRM routing, and ML retraining verified end-to-end.</p>
     </div>
 
@@ -642,7 +642,7 @@
           <h3>Verified Deliverables</h3>
           <ul>
             <li><strong>Data Integrity:</strong> 10 datasets (400–1,013 rows), 0 duplicate passenger requests, 100% FK &amp; OSRM arithmetic checks passed.</li>
-            <li><strong>Core Engine &amp; API:</strong> <code>pytest -v</code> <strong>10 / 10 passed</strong> (Esplanade 233-route coverage, Rolling Horizon, 14-table SQLite, FastAPI <code>TestClient</code>, auto-retrain).</li>
+            <li><strong>Core Engine &amp; API:</strong> <code>pytest -v</code> <strong>18 / 18 passed</strong> (Esplanade 246-route coverage, Rolling Horizon, 14-table SQLite, FastAPI <code>TestClient</code>, 5-min SLA escalation, Relief-Bus peak guard, Best/Average/Worst stress tests).</li>
             <li><strong>Live Trace Verified:</strong> Multi-wave Esplanade demands validated end-to-end across Normal &amp; Office hours.</li>
           </ul>
         </div>
