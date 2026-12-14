@@ -366,5 +366,51 @@
       "impact": "RandomForestClassifier",
       "operator_ranker": "LogisticRegression"
     }
+  },
+  {
+    "timestamp": "2026-12-14 13:16:17",
+    "version_tag": "v1_rev17",
+    "triggered_by_new_decisions": 1,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "RandomForestClassifier",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
+  },
+  {
+    "timestamp": "2026-12-14 13:16:28",
+    "version_tag": "v1_rev18",
+    "triggered_by_new_decisions": 50,
+    "promoted": true,
+    "gates": {
+      "demand_rmse_ok": true,
+      "demand_roc_auc_ok": true,
+      "feasibility_f1_ok": true,
+      "detour_mae_ok": true,
+      "impact_f1_ok": true,
+      "ranker_auc_ok": true,
+      "all_passed": true
+    },
+    "selected_models": {
+      "demand_score": "XGBRegressor",
+      "demand_priority": "LogisticRegression",
+      "feasibility": "LogisticRegression",
+      "detour_cost": "Ridge",
+      "impact": "RandomForestClassifier",
+      "operator_ranker": "LogisticRegression"
+    }
   }
 ]

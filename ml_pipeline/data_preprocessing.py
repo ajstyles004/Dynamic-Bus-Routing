@@ -60,15 +60,16 @@ def load_and_preprocess_all(
     db_path: Optional[Path] = None,
 ) -> PreprocessedDatasets:
     data_dir = base_dir / "datasets"
+    backbone_dir = base_dir / "backbone" if (base_dir / "backbone").exists() else base_dir
 
     # ------------------------------------------------------------------
     # STAGE 1: DATA COLLECTION (All 4 backbone + All 10 created datasets)
     #          Reads live operational tables from SQLite when `db_path` exists.
     # ------------------------------------------------------------------
-    routes = pd.read_csv(base_dir / "routes.csv")
-    stops = pd.read_csv(base_dir / "stops.csv")
-    route_stops = pd.read_csv(base_dir / "route_stops.csv")
-    aliases = pd.read_csv(base_dir / "stop_aliases.csv")
+    routes = pd.read_csv(backbone_dir / "routes.csv")
+    stops = pd.read_csv(backbone_dir / "stops.csv")
+    route_stops = pd.read_csv(backbone_dir / "route_stops.csv")
+    aliases = pd.read_csv(backbone_dir / "stop_aliases.csv")
 
     if db_path is not None and Path(db_path).exists():
         with sqlite3.connect(db_path) as conn:

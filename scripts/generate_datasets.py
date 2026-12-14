@@ -116,11 +116,12 @@ def estimate_route_length_km(stop_ids: list[str], stops_map: dict) -> float:
 def main() -> None:
     rng = random.Random(SEED)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    backbone_dir = BASE_DIR / "backbone" if (BASE_DIR / "backbone").exists() else BASE_DIR
 
-    routes = pd.read_csv(BASE_DIR / "routes.csv")
-    stops = pd.read_csv(BASE_DIR / "stops.csv")
-    route_stops = pd.read_csv(BASE_DIR / "route_stops.csv")
-    aliases = pd.read_csv(BASE_DIR / "stop_aliases.csv")
+    routes = pd.read_csv(backbone_dir / "routes.csv")
+    stops = pd.read_csv(backbone_dir / "stops.csv")
+    route_stops = pd.read_csv(backbone_dir / "route_stops.csv")
+    aliases = pd.read_csv(backbone_dir / "stop_aliases.csv")
 
     stops_map = stops.set_index("stop_id").to_dict("index")
     stop_name_to_id = {

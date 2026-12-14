@@ -54,8 +54,9 @@ def query_osrm_route(coord_pairs: list[tuple[float, float]], retries: int = 3) -
 
 
 def main() -> None:
-    stops = pd.read_csv(BASE_DIR / "stops.csv").set_index("stop_id")
-    rs = pd.read_csv(BASE_DIR / "route_stops.csv").sort_values(["route_id", "direction", "seq"])
+    backbone_dir = BASE_DIR / "backbone" if (BASE_DIR / "backbone").exists() else BASE_DIR
+    stops = pd.read_csv(backbone_dir / "stops.csv").set_index("stop_id")
+    rs = pd.read_csv(backbone_dir / "route_stops.csv").sort_values(["route_id", "direction", "seq"])
 
     cache: dict[str, dict] = {}
     if CACHE_PATH.exists():

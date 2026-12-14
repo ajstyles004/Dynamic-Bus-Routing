@@ -56,8 +56,14 @@ Quantitative feature selection (`ml_pipeline/feature_selection.py`) removes near
 │   ├── feature_selection.py            # VarianceThreshold + |r|>0.96 pruning + MI & RF ranking
 │   ├── train_models.py                 # 5-fold CV benchmarking & serialized artifact export
 │   └── retrain_pipeline.py             # 6-gate automated promotion & versioned artifact archiving
+├── backbone/                           # Base Kolkata transit topology & integrated route sources
+│   ├── routes.csv                      # 618 total routes (246 serving Esplanade hub)
+│   ├── route_stops.csv                 # 23,908 directed OSRM-enriched route-stop legs
+│   ├── stops.csv                       # 2,373 canonical stops with coordinates
+│   ├── stop_aliases.csv                # 25 normalized colloquial Kolkata stop aliases
+│   ├── esplanade_bus_routes_50.csv     # Expanded 50-route Esplanade integration CSV
+│   └── esplanade_bus_routes_50.json    # Structured JSON Esplanade route sequences & priors
 ├── datasets/                           # 10 verified zero-duplicate datasets + commuter survey (400 rows)
-├── newdata/                            # Expanded Esplanade route integrations & schema docs
 ├── artifacts/v1/                       # Trained .joblib models, selected_features.json & metrics_report.json
 ├── scripts/
 │   ├── integrate_newdata.py            # Merges expanded 618-route / 2,373-stop catalog
@@ -70,7 +76,12 @@ Quantitative feature selection (`ml_pipeline/feature_selection.py`) removes near
 │   ├── test_decision_engine.py
 │   ├── test_rolling_horizon_db_api_retrain.py
 │   └── test_three_demand_scenarios.py
-├── routes.csv / route_stops.csv / stops.csv / stop_aliases.csv
+├── docs/
+│   ├── MODEL_AND_DECISION_ENGINE_PLAN.md
+│   ├── PROJECT_IMPLEMENTATION_PLAN.md
+│   ├── PROJECT_SYNOPSIS.md
+│   ├── ESPLANADE_DATASET_SCHEMA.md
+│   └── ESPLANADE_OPERATIONAL_PLAN.md
 ├── presentations/
 │   ├── DEMO_SIMPLE_WITH_AUDIO.pptx     # General narrated PowerPoint storyboard demo
 │   └── DEMO_TECHNICAL_WITH_AUDIO.pptx  # Technical narrated architecture & ML demo
@@ -136,7 +147,7 @@ Open **`http://127.0.0.1:8000/docs`** in a browser to submit live commuter reque
 
 - **Interactive Notebook Report:** `reports/VALIDATION_AND_TESTING_REPORT.ipynb`
 - **Technical Manuscript & Testing Reports:** `reports/Project Report.docx`, `reports/Validation and Testing.docx`, `reports/SYSTEM_IMPLEMENTATION_REPORT.docx`
-- **Planning & Architecture Notes:** `PROJECT_SYNOPSIS.md`, `PROJECT_IMPLEMENTATION_PLAN.md`, `MODEL_AND_DECISION_ENGINE_PLAN.md`
+- **Planning & Architecture Notes:** `docs/PROJECT_SYNOPSIS.md`, `docs/PROJECT_IMPLEMENTATION_PLAN.md`, `docs/MODEL_AND_DECISION_ENGINE_PLAN.md`
 - **Narrated PowerPoint Presentations:** `presentations/DEMO_SIMPLE_WITH_AUDIO.pptx`, `presentations/DEMO_TECHNICAL_WITH_AUDIO.pptx`
 
 ---

@@ -24,7 +24,11 @@ from typing import Any, Dict, List, Tuple
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-NEW_CSV = BASE_DIR / "newdata" / "data" / "esplanade_bus_routes_50.csv"
+NEW_CSV = (
+    BASE_DIR / "backbone" / "esplanade_bus_routes_50.csv"
+    if (BASE_DIR / "backbone" / "esplanade_bus_routes_50.csv").exists()
+    else BASE_DIR / "newdata" / "data" / "esplanade_bus_routes_50.csv"
+)
 
 
 def norm_key(text: object) -> str:
@@ -117,10 +121,11 @@ DEFAULT_PRIORS_BY_TYPE: Dict[str, Dict[str, Any]] = {
 
 
 def main() -> None:
-    routes_df = pd.read_csv(BASE_DIR / "routes.csv")
-    stops_df = pd.read_csv(BASE_DIR / "stops.csv")
-    route_stops_df = pd.read_csv(BASE_DIR / "route_stops.csv")
-    aliases_df = pd.read_csv(BASE_DIR / "stop_aliases.csv")
+    backbone_dir = BASE_DIR / "backbone" if (BASE_DIR / "backbone").exists() else BASE_DIR
+    routes_df = pd.read_csv(backbone_dir / "routes.csv")
+    stops_df = pd.read_csv(backbone_dir / "stops.csv")
+    route_stops_df = pd.read_csv(backbone_dir / "route_stops.csv")
+    aliases_df = pd.read_csv(backbone_dir / "stop_aliases.csv")
     srp_df = pd.read_csv(BASE_DIR / "datasets" / "static_route_capacity_profiles.csv")
     new_df = pd.read_csv(NEW_CSV, encoding="utf-8-sig")
 
@@ -368,9 +373,9 @@ def main() -> None:
     for k, vals in enrich_cols.items():
         srp_df[k] = vals
 
-    routes_df.to_csv(BASE_DIR / "routes.csv", index=False)
-    stops_df.to_csv(BASE_DIR / "stops.csv", index=False)
-    route_stops_df.to_csv(BASE_DIR / "route_stops.csv", index=False)
+    routes_df.to_csv(backbone_dir / "routes.csv", index=False)
+    stops_df.to_csv(backbone_dir / "stops.csv", index=False)
+    route_stops_df.to_csv(backbone_dir / "route_stops.csv", index=False)
     srp_df.to_csv(BASE_DIR / "datasets" / "static_route_capacity_profiles.csv", index=False)
 
     esp_count = route_stops_df.loc[route_stops_df["stop_id"] == "bus_esplanade", "route_id"].nunique()

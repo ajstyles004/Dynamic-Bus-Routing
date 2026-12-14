@@ -127,7 +127,8 @@ def compute_group_metrics(
 
 def main() -> None:
     cache = json.loads(CACHE_PATH.read_text(encoding="utf-8"))
-    rs = pd.read_csv(BASE_DIR / "route_stops.csv")
+    backbone_dir = BASE_DIR / "backbone" if (BASE_DIR / "backbone").exists() else BASE_DIR
+    rs = pd.read_csv(backbone_dir / "route_stops.csv")
     rs = rs[["route_id", "direction", "seq", "stop_id"]].sort_values(["route_id", "direction", "seq"]).reset_index(drop=True)
 
     d_prev_col = []
@@ -158,7 +159,7 @@ def main() -> None:
     rs["osrm_drive_min_from_start"] = osrm_min_col
     rs["distance_source"] = src_col
 
-    out_path = BASE_DIR / "route_stops.csv"
+    out_path = backbone_dir / "route_stops.csv"
     rs.to_csv(out_path, index=False)
     print(f"Updated {out_path}: {len(rs)} rows x {len(rs.columns)} cols")
     print("Distance source breakdown:", rs["distance_source"].value_counts().to_dict())

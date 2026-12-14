@@ -17,13 +17,14 @@ from pathlib import Path
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+BACKBONE_DIR = BASE_DIR / "backbone" if (BASE_DIR / "backbone").exists() else BASE_DIR
 DATA_DIR = BASE_DIR / "datasets"
 
 
 def main() -> None:
-    routes = pd.read_csv(BASE_DIR / "routes.csv")
-    stops = pd.read_csv(BASE_DIR / "stops.csv")
-    rs = pd.read_csv(BASE_DIR / "route_stops.csv")
+    routes = pd.read_csv(BACKBONE_DIR / "routes.csv")
+    stops = pd.read_csv(BACKBONE_DIR / "stops.csv")
+    rs = pd.read_csv(BACKBONE_DIR / "route_stops.csv")
 
     assert rs["dist_km_from_start"].notna().all(), "Missing dist_km_from_start in route_stops.csv"
     assert rs["travel_min_from_start"].notna().all(), "Missing travel_min_from_start in route_stops.csv"

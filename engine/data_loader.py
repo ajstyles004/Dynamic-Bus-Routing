@@ -68,15 +68,16 @@ class TransitContext:
 
 def load_transit_context(base_dir: Path = BASE_DIR) -> TransitContext:
     data_dir = base_dir / "datasets"
+    backbone_dir = base_dir / "backbone" if (base_dir / "backbone").exists() else base_dir
     art_dir = base_dir / "artifacts" / "v1"
     cache_path = base_dir / "scripts" / "osrm_route_cache.json"
 
-    routes_df = pd.read_csv(base_dir / "routes.csv")
-    stops_df = pd.read_csv(base_dir / "stops.csv")
-    route_stops_df = pd.read_csv(base_dir / "route_stops.csv").sort_values(
+    routes_df = pd.read_csv(backbone_dir / "routes.csv")
+    stops_df = pd.read_csv(backbone_dir / "stops.csv")
+    route_stops_df = pd.read_csv(backbone_dir / "route_stops.csv").sort_values(
         ["route_id", "direction", "seq"]
     )
-    aliases_df = pd.read_csv(base_dir / "stop_aliases.csv")
+    aliases_df = pd.read_csv(backbone_dir / "stop_aliases.csv")
     static_cap_df = pd.read_csv(data_dir / "static_route_capacity_profiles.csv")
     occupancy_df = pd.read_csv(data_dir / "occupancy_profiles.csv")
     historical_df = pd.read_csv(data_dir / "historical_demand.csv")

@@ -14,14 +14,17 @@ This document translates [full_project_implementation_document.docx](file:///d:/
 
 ```text
 Final year Project/
-├── routes.csv                                  # 618 static Kolkata routes (246 Esplanade hub, incl. IT/Express additions)
-├── route_stops.csv                             # 23,908 ordered route-stop links with OSRM map distances & times
-├── stops.csv                                   # 2,373 stop definitions & coordinates
-├── stop_aliases.csv                            # 25 canonical stop-alias mappings
-├── full_project_implementation_document.docx   # Base specification document
-├── PROJECT_SYNOPSIS.md                         # Executive synopsis & core diagrams
-├── PROJECT_IMPLEMENTATION_PLAN.md              # Engineering plan & behavioral diagrams
-├── MODEL_AND_DECISION_ENGINE_PLAN.md           # Decision engine & ML specification
+├── backbone/                                   # Static Kolkata route & stop topology CSVs
+│   ├── routes.csv                              # 618 static Kolkata routes (246 Esplanade hub)
+│   ├── route_stops.csv                         # 23,908 ordered route-stop links with OSRM distances
+│   ├── stops.csv                               # 2,373 stop definitions & coordinates
+│   └── stop_aliases.csv                        # 25 canonical stop-alias mappings
+├── docs/
+│   ├── PROJECT_SYNOPSIS.md                     # Executive synopsis & core diagrams
+│   ├── PROJECT_IMPLEMENTATION_PLAN.md          # Engineering plan & behavioral diagrams
+│   └── MODEL_AND_DECISION_ENGINE_PLAN.md       # Decision engine & ML specification
+├── presentations/                              # Narrated audio presentations
+├── reports/                                    # Final DOCX reports & executed evaluation notebook
 ├── requirements.txt                            # Pinned runtime & ML dependencies
 ├── datasets/                                   # 10 zero-duplicate datasets (400-1,013 rows each)
 │   ├── stop_to_stop_segments.csv               # 850 consecutive OSRM map stop-to-stop segments (48 routes)

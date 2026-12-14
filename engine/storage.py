@@ -263,12 +263,13 @@ class TransitDatabase:
     def seed_from_csvs(self, base_dir: Path = BASE_DIR) -> Dict[str, int]:
         """Populate all 13 tables from workspace CSVs if currently empty."""
         data_dir = base_dir / "datasets"
+        backbone_dir = base_dir / "backbone" if (base_dir / "backbone").exists() else base_dir
         with self._connect() as conn:
             existing = conn.execute("SELECT COUNT(*) FROM route_master").fetchone()[0]
             if existing > 0:
                 return self.table_counts()
 
-            routes = pd.read_csv(base_dir / "routes.csv")
+            routes = pd.read_csv(backbone_dir / "routes.csv")
             srp = pd.read_csv(data_dir / "static_route_capacity_profiles.csv")
             rm = routes[["route_id", "route_name", "mode", "operator", "origin", "destination"]].merge(
                 srp[["route_id", "route_type", "corridor_zone", "total_capacity", "seating_capacity", "estimated_route_length_km", "estimated_route_time_min"]],
@@ -277,15 +278,15 @@ class TransitDatabase:
             )
             rm.to_sql("route_master", conn, if_exists="append", index=False)
 
-            stops = pd.read_csv(base_dir / "stops.csv")[["stop_id", "stop_name", "lat", "lon", "coord_confidence"]]
+            stops = pd.read_csv(backbone_dir / "stops.csv")[["stop_id", "stop_name", "lat", "lon", "coord_confidence"]]
             stops.to_sql("stops", conn, if_exists="append", index=False)
 
-            rs = pd.read_csv(base_dir / "route_stops.csv")[
+            rs = pd.read_csv(backbone_dir / "route_stops.csv")[
                 ["route_id", "direction", "seq", "stop_id", "travel_min_from_start", "dist_km_from_prev", "dist_km_from_start", "osrm_drive_min_from_start", "distance_source"]
             ]
             rs.to_sql("route_stops", conn, if_exists="append", index=False)
 
-            aliases = pd.read_csv(base_dir / "stop_aliases.csv")[["stop_name", "alias", "reason"]]
+            aliases = pd.read_csv(backbone_dir / "stop_aliases.csv")[["stop_name", "alias", "reason"]]
             aliases.to_sql("stop_aliases", conn, if_exists="append", index=False)
 
             pd.read_csv(data_dir / "stop_to_stop_segments.csv").to_sql("stop_to_stop_segments", conn, if_exists="append", index=False)
