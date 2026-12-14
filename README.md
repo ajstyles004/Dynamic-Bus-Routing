@@ -71,10 +71,14 @@ Quantitative feature selection (`ml_pipeline/feature_selection.py`) removes near
 │   ├── test_rolling_horizon_db_api_retrain.py
 │   └── test_three_demand_scenarios.py
 ├── routes.csv / route_stops.csv / stops.csv / stop_aliases.csv
-├── VALIDATION_AND_TESTING_REPORT.ipynb # Executed evaluation & stress-testing Jupyter notebook
-├── SYSTEM_IMPLEMENTATION_REPORT.docx   # Full code listings, DB/API specs & start-to-end flowcharts
-├── Validation and Testing.docx         # Full evaluation metrics, ROC curves & heatmaps report
-├── Project Report.docx                 # Complete manuscript report
+├── presentations/
+│   ├── DEMO_SIMPLE_WITH_AUDIO.pptx     # General narrated PowerPoint storyboard demo
+│   └── DEMO_TECHNICAL_WITH_AUDIO.pptx  # Technical narrated architecture & ML demo
+├── reports/
+│   ├── Project Report.docx             # Full academic manuscript report
+│   ├── Validation and Testing.docx     # Model evaluation metrics, ROC curves & heatmaps
+│   ├── SYSTEM_IMPLEMENTATION_REPORT.docx # Working code listings, schema & flowcharts
+│   └── VALIDATION_AND_TESTING_REPORT.ipynb # Executed evaluation & testing notebook
 └── requirements.txt
 ```
 
@@ -130,10 +134,10 @@ Open **`http://127.0.0.1:8000/docs`** in a browser to submit live commuter reque
 
 ## Included Documentation & Presentations
 
-- **Interactive Notebook Report:** `VALIDATION_AND_TESTING_REPORT.ipynb`
-- **Technical Manuscript & Testing Reports:** `Project Report.docx`, `Validation and Testing.docx`, `SYSTEM_IMPLEMENTATION_REPORT.docx`
+- **Interactive Notebook Report:** `reports/VALIDATION_AND_TESTING_REPORT.ipynb`
+- **Technical Manuscript & Testing Reports:** `reports/Project Report.docx`, `reports/Validation and Testing.docx`, `reports/SYSTEM_IMPLEMENTATION_REPORT.docx`
 - **Planning & Architecture Notes:** `PROJECT_SYNOPSIS.md`, `PROJECT_IMPLEMENTATION_PLAN.md`, `MODEL_AND_DECISION_ENGINE_PLAN.md`
-- **Visual Storyboards & Narrated Demos:** `PRESENTATION_DEMO.html`, `DEMO_SIMPLE_WITH_AUDIO.pptx`, `DEMO_TECHNICAL_WITH_AUDIO.pptx`, `VIRTUAL_DEMO_WITH_AUDIO.pptx`
+- **Narrated PowerPoint Presentations:** `presentations/DEMO_SIMPLE_WITH_AUDIO.pptx`, `presentations/DEMO_TECHNICAL_WITH_AUDIO.pptx`
 
 ---
 

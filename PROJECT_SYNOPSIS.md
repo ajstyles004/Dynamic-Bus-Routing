@@ -383,7 +383,7 @@ Upon operator confirmation, passengers receive the **Stage-2 allotment message**
 
 ## 14. Technology Stack
 
-- **Frontend:** Interactive FastAPI Swagger UI (`/docs`) + Visual Storyboards (`PRESENTATION_DEMO.html`, `*.pptx`) *(React / Flutter optional next phase)*
+- **Frontend:** Interactive FastAPI Swagger UI (`/docs`) + Narrated PowerPoint Demos (`presentations/*.pptx`) *(React / Flutter optional next phase)*
 - **Backend:** Python FastAPI (`backend/app.py` — `9` REST endpoints, two-stage notifications, `5`-min SLA check, auto-retraining hook)
 - **Database:** SQLite 3 (`engine/storage.py` — `14` relational tables: `13` seeded domain tables + `notifications`; PostgreSQL-ready)
 - **Machine Learning & Data:** `pandas`, `numpy`, `scikit-learn`, `xgboost`, `lightgbm`
